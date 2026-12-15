@@ -40,7 +40,7 @@ export class Stage {
     this.wall = add(R, new THREE.CylinderGeometry(7.5, 7.5, 11, 64, 1, true, Math.PI * 0.6, Math.PI * 0.8), new THREE.MeshStandardMaterial({ map: w.map, bumpMap: w.bump, bumpScale: 5, roughness: 0.7, side: THREE.BackSide }), 0, 5.4, 2); this.wall.castShadow = false;
     this.ground = add(R, new THREE.CircleGeometry(24.9, 64), std("#8fc971", 0.95), 0, 0.025, 0) as never; this.ground.rotation.x = -Math.PI / 2; this.ground.castShadow = false; // open-air rooms: no brain walls
     this.dome = new THREE.MeshBasicMaterial({ side: THREE.BackSide }); R.add(new THREE.Mesh(new THREE.SphereGeometry(25, 40, 24), this.dome));
-    add(R, new THREE.CylinderGeometry(2.9, 2.9, 0.03, 64), std(look.disc, 0.95), 0, 0.03, 1.9).castShadow = false;
+    const disc = add(R, new THREE.CylinderGeometry(2.9, 2.9, 0.03, 64), std(look.disc, 0.95), 0, 0.03, 1.9); disc.castShadow = false; this.tick.push((_, S) => { disc.visible = ring.visible = !this.open[S.room]; });
     const ring = add(R, new THREE.TorusGeometry(2.65, 0.05, 8, 64), std("#fff3dc"), 0, 0.03, 1.9); ring.rotation.x = Math.PI / 2; ring.scale.z = 0.3;
     this.cv.width = 840; this.cv.height = 550; this.tex = new THREE.CanvasTexture(this.cv); this.tex.colorSpace = THREE.SRGBColorSpace; this.tex.anisotropy = 8;
     this.frame.position.set(0, 3.75, -3.7); R.add(this.frame); add(this.frame, new RoundedBoxGeometry(4.3, 2.9, 0.25, 4, 0.12), std("#f6b53d", 0.5)).castShadow = false;
