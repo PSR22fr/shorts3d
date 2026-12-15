@@ -1,0 +1,65 @@
+# Renders the Short on GitHub: parallel jobs draw chunks of frames, the last job joins them and adds the sound.
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      max_frames:
+        description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"
+        default: "0"
+permissions:
+  contents: read
+concurrency:
+  group: render
+  cancel-in-progress: true
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: true
+      matrix:
+        chunk: ${{ fromJSON(inputs.max_frames == '0' && '[0,1,2,3,4,5,6,7,8,9,10,11]' || '[5]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Headless Chrome libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libgbm1 libasound2t64 libxrandr2 libxkbcommon0 libxfixes3 libxcomposite1 libxdamage1 libpango-1.0-0 libcairo2 libcups2t64
+      - run: npm ci
+      - name: Render chunk
+        env:
+          REMOTION_GL: swangle
+        run: node tools/chunk.mjs ${{ matrix.chunk }} 12 ${{ inputs.max_frames }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: out/chunks/*.mp4
+          retention-days: 3
+  join:
+    if: inputs.max_frames == '0'
+    needs: frames
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: chunks
+          pattern: chunk-*
+          merge-multiple: true
+      - name: Join and add sound
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          for f in chunks/*.mp4; do echo "file '$f'"; done > list.txt
+          cat list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i public/mix.m4a -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart short.mp4
+          ffprobe -v error -count_frames -show_entries stream=codec_type,width,height,r_frame_rate,nb_read_frames,duration -of compact short.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: short.mp4
+          retention-days: 30
