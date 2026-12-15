@@ -7,12 +7,20 @@ on:
         description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"
         default: "0"
 permissions:
-  contents: read
+  contents: write   # pieces and the finished video go to a release (Actions artifact storage is full)
+env:
+  GH_TOKEN: ${{ github.token }}
+  TAG: render-${{ github.run_number }}
 concurrency:
   group: render
   cancel-in-progress: true
 jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$TAG" --notes "Automatic render"
   frames:
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -34,11 +42,8 @@ jobs:
         env:
           REMOTION_GL: swangle
         run: node tools/chunk.mjs ${{ matrix.chunk }} 12 ${{ inputs.max_frames }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: chunk-${{ matrix.chunk }}
-          path: out/chunks/*.mp4
-          retention-days: 3
+      - name: Save chunk
+        run: for t in 1 2 3; do gh release upload "$TAG" out/chunks/*.mp4 --clobber && exit 0; sleep 10; done; exit 1
   join:
     if: inputs.max_frames == '0'
     needs: frames
@@ -46,11 +51,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          path: chunks
-          pattern: chunk-*
-          merge-multiple: true
+      - run: gh release download "$TAG" -D chunks -p '[0-9][0-9].mp4' && test "$(ls chunks | wc -l)" = 12
       - name: Join and add sound
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -58,8 +59,7 @@ jobs:
           cat list.txt
           ffmpeg -v error -f concat -safe 0 -i list.txt -i public/mix.m4a -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart short.mp4
           ffprobe -v error -count_frames -show_entries stream=codec_type,width,height,r_frame_rate,nb_read_frames,duration -of compact short.mp4
-      - uses: actions/upload-artifact@v4
-        with:
-          name: short
-          path: short.mp4
-          retention-days: 30
+      - name: Save the video, drop the pieces
+        run: |
+          gh release upload "$TAG" short.mp4 --clobber
+          for f in chunks/*.mp4; do gh release delete-asset "$TAG" "$(basename "$f")" -y; done
