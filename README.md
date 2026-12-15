@@ -1,9 +1,14 @@
 # shorts3d
-Paper-cutout 3D Shorts, rendered on GitHub Actions. First video: why coffee works.
+Paper-cutout 3D Shorts, rendered on GitHub Actions.
 
-- `script.txt` -> `python tools/voice.py` (Gemini voice + Groq word timings) -> `src/words.json`
-- `src/story.ts` shots, `src/world.ts` set, `src/card.ts` characters, `tools/audio.py` music + effects
-- Check frames: `node tools/stills.mjs 30,200 0.35` then `python tools/sheet.py`
-- Render: `gh workflow run render.yml`, then `gh release download render-N -p short.mp4`
+| Video | Script and sources | Shots |
+|---|---|---|
+| Coffee: why coffee works | `episodes/coffee` | `src/story.ts`, `src/world.ts` |
+| Memory: why you cringe at 2 a.m. memories | `episodes/memory` | `src/memory.ts` |
 
-`src/lib` comes from fahniazz/claude-shorts-skills (MIT, see LICENSE-claude-shorts-skills), with a nightcap added.
+1. `python tools/voice.py <episode>`: Gemini voice + Groq word timings
+2. `python episodes/<episode>/audio.py`: music, effects and voice into `public/<Video>.m4a`
+3. `COMP=<Video> node tools/stills.mjs 30,200 0.35`, then `python tools/sheet.py`: check frames
+4. `gh workflow run render.yml -f video=<Video>`, then `gh release download render-N -p short.mp4`
+
+`src/lib` comes from fahniazz/claude-shorts-skills (MIT, see LICENSE-claude-shorts-skills), with extra hats added.

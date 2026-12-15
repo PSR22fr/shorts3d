@@ -914,7 +914,7 @@ const faceSide = (p: Pen, hx: number, hy: number, W: number, exprIn: ExprIn, lid
 
 // ---------------- hats ----------------
 /** hats whose brim sits low on the forehead (brows drawn lower) */
-const BRIM = new Set(["shako", "shako_tall", "tophat", "helm", "caping", "police", "bowler", "straw", "rail", "nightcap"]);
+const BRIM = new Set(["shako", "shako_tall", "tophat", "helm", "caping", "police", "bowler", "straw", "rail", "nightcap", "peak", "puff"]);
 const GOLD = "#e3b23c", GOLD_D = "#a8781e";
 const BONNET = "#e9cf8f", BONNET_BRIM = "#d6b46a";
 /** parts of a hat that sit behind the head (bonnet) */
@@ -1168,6 +1168,21 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
       if (side) p.poly(R([[cx + 0.3 * W, yb], [cx + 0.5 * W, yb - 0.06 * HH], [cx + 0.32 * W, yb + 0.03 * HH]]), "#1c2a4a", 2.5 * u);
       else p.ell(bx, by, 0.34 * W, 0.04 * HH, "#1c2a4a", 2.5 * u, 180, 360, deg);
     } else p.ell(bx, by, (o.hat === "straw" ? 0.72 : 0.5) * W, 0.05 * HH, o.hat === "straw" ? "#d6b064" : shade(col, 0.8), ow * 0.8, 0, 360, deg);
+  } else if (o.hat === "peak") { // added for shorts3d: a chunky baseball cap
+    const yb = edge + 1 * u, col = o.cap ?? "#f6b53d", deg = (a * 180) / Math.PI, dome: P2[] = [];
+    for (let i = 0; i <= 18; i++) { const t = Math.PI * (i / 18); dome.push([cx - Math.cos(t) * 0.5 * W, yb - Math.sin(t) * 0.44 * HH]); }
+    const body = R(dome); p.shadedFill(body, col, mul(col, SH_FELT), light, 0.5 * W, 0.4); p.poly(body, null, ow);
+    p.stroke(R([[cx, yb - 0.43 * HH], [cx, yb - 0.04 * HH]]), 1.6 * u, shade(col, 0.7));
+    const s = facing || 1, [bx, by] = R([[cx + s * 0.16 * W, yb]])[0], [tx, ty] = R([[cx, yb - 0.44 * HH]])[0];
+    p.ell(bx, by, 0.46 * W, 0.07 * HH, shade(col, 0.82), ow * 0.8, 0, 360, deg); p.ell(tx, ty, 4 * u, 3 * u, shade(col, 0.82), ow * 0.6);
+  } else if (o.hat === "puff") { // added for shorts3d: big soft hair made of curls, with an optional bun
+    const yb = edge + 1 * u, col = o.hair ?? "#6b4424", P: [number, number, number][] = [[-0.42, 0.0, 0.13], [0.42, 0.0, 0.13], [-0.33, 0.17, 0.16], [0.33, 0.17, 0.16], [-0.14, 0.27, 0.17], [0.14, 0.27, 0.17]];
+    if (o.hairdo === "bun") P.push([0, 0.5, 0.15]);
+    const C = P.map(([x, y, r]) => [...R([[cx + x * W, yb - y * HH]])[0], r * W]);
+    for (const [x, y, r] of C) p.ell(x, y, r + 3.4 * u, r + 3.4 * u, INK, 0);
+    const base = R([[cx - 0.42 * W, yb + 2 * u], [cx - 0.42 * W, yb - 0.16 * HH], [cx + 0.42 * W, yb - 0.16 * HH], [cx + 0.42 * W, yb + 2 * u]]); p.poly(base, INK, 3 * u);
+    for (const [x, y, r] of C) p.ell(x, y, r, r, col, 0); p.poly(R([[cx - 0.4 * W, yb], [cx - 0.4 * W, yb - 0.18 * HH], [cx + 0.4 * W, yb - 0.18 * HH], [cx + 0.4 * W, yb]]), col, 0);
+    for (const [x, y, r] of C) p.arc(x, y, r * 0.62, r * 0.6, 200, 310, 2 * u, mix(col, "#ffffff", 0.28));
   } else if (o.hat === "nightcap") { // added for shorts3d: a floppy sleeping cap with a pompom
     const yb = edge - 2 * u, col = o.cap ?? "#5b57b8", deg = (a * 180) / Math.PI;
     const body = R([[cx - 0.46 * W, yb], [cx - 0.43 * W, yb - 0.24 * HH], [cx - 0.22 * W, yb - 0.5 * HH], [cx + 0.1 * W, yb - 0.62 * HH], [cx + 0.42 * W, yb - 0.56 * HH],

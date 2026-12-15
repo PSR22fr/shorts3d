@@ -1,4 +1,4 @@
-"""Original music + sound effects + voice -> public/mix.m4a. Effects peak exactly on their picture frame.
+"""Original music + sound effects + voice -> public/Coffee.m4a. Effects peak exactly on their picture frame.
 SFX: Earshot library (royalty-free, commercial use OK). Music: generated here, no licence needed."""
 import json, re, subprocess, numpy as np
 SR = 48000; LIB = "C:/Users/rauna/Code/sfx/library/earshot/"
@@ -57,11 +57,11 @@ while b * B / 2 < end:
         if q % 2: noise(t, .018, .03)
     elif q % 4 == 0: pluck(t, c[1 + q // 4] + 12, .10, 3, .1)
 for i, m in enumerate((57, 64, 69, 72)): pluck(end - .75 + i * .05, m, .18, 3)
-voice = load("audio/voice.wav"); voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
+voice = load("episodes/coffee/voice.wav"); voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
 env = np.convolve(np.abs(voice), np.ones(4800) / 4800, "same"); duck = 1 - .5 * np.clip(env / .05, 0, 1)
 mus *= .42 * duck; mix = voice * 1.0 + mus + sfx * .85
 fo = int(.15 * SR); mix[-fo:] *= np.linspace(1, 0, fo)
 np.clip(mix * .7, -1, 1).astype(np.float32).tofile("out/mix.f32")
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "out/mix.f32", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "256k", "public/mix.m4a"], check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "out/mix.f32", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "256k", "public/Coffee.m4a"], check=True)
 db = lambda x: round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1)
 print("cues", len(cues), "| RMS voice", db(voice), "music", db(mus), "sfx", db(sfx * .85), "| len", N / SR)

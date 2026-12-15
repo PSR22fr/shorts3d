@@ -3,6 +3,11 @@ name: render
 on:
   workflow_dispatch:
     inputs:
+      video:
+        description: "Which video"
+        type: choice
+        options: [Memory, Coffee]
+        default: Memory
       max_frames:
         description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"
         default: "0"
@@ -11,6 +16,7 @@ permissions:
 env:
   GH_TOKEN: ${{ github.token }}
   TAG: render-${{ github.run_number }}
+  COMP: ${{ inputs.video }}
 concurrency:
   group: render
   cancel-in-progress: true
@@ -18,7 +24,7 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     steps:
-      - run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$TAG" --notes "Automatic render"
+      - run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$COMP ($TAG)" --notes "Automatic render"
   frames:
     needs: prepare
     runs-on: ubuntu-latest
@@ -57,7 +63,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           for f in chunks/*.mp4; do echo "file '$f'"; done > list.txt
           cat list.txt
-          ffmpeg -v error -f concat -safe 0 -i list.txt -i public/mix.m4a -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart short.mp4
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i "public/$COMP.m4a" -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart short.mp4
           ffprobe -v error -count_frames -show_entries stream=codec_type,width,height,r_frame_rate,nb_read_frames,duration -of compact short.mp4
       - name: Save the video, drop the pieces
         run: |

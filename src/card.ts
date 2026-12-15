@@ -12,6 +12,28 @@ const GEO = (() => {
 export const ADENO: Outfit = { jacket: "#8d86e0", pants: "#6a63c4", boots: "#fff6e6", hat: "nightcap", cap: "#5b57c0", buttons: "#fff6e6", build: "kid" };
 export const CAFF: Outfit = { jacket: "#a3592a", pants: "#6b3518", boots: "#fff6e6", hat: "nightcap", cap: "#e8702a", buttons: "#ffd23d", build: "kid" };
 
+/** everyone who can appear, by kind */
+export const CAST: Record<string, Outfit> = {
+  A: ADENO, C: CAFF,
+  W: { jacket: "#3f7fd0", pants: "#2c4f86", boots: "#fff6e6", hat: "peak", cap: "#f6b53d", buttons: "#fff6e6", build: "kid" }, // night shift
+  B: { jacket: "#4a4f66", pants: "#33374a", boots: INK, hat: "puff", hair: "#6b6f7d", tie: "#e2453c", glasses: true, build: "adult" }, // the sensible part
+  YOU: { jacket: "#f08a2c", pants: "#3b5b9a", boots: "#f4f1ea", hat: "puff", hair: "#6b4424", build: "kid" },
+  T: { jacket: "#ff7ac0", pants: "#3b5b9a", boots: "#f4f1ea", hat: "puff", hair: "#6b4424", build: "kid" }, // the T-shirt student
+  TEACH: { jacket: "#8d62c9", pants: "#4b3570", boots: INK, hat: "puff", hairdo: "bun", hair: "#8a3b24", glasses: true, build: "adult" },
+  P0: { jacket: "#27a08f", pants: "#33374a", boots: INK, hat: "puff", hair: "#2b2026", build: "kid" },
+  P1: { jacket: "#e2b13c", pants: "#4b3570", boots: INK, hat: "puff", hair: "#c9803a", build: "kid" },
+  P2: { jacket: "#7aa6e8", pants: "#33374a", boots: INK, hat: "puff", hairdo: "bun", hair: "#5a2f20", build: "kid" },
+  P3: { jacket: "#c9566a", pants: "#2c4f86", boots: INK, hat: "peak", cap: "#2c4f86", build: "kid" },
+  P4: { jacket: "#8fbf6a", pants: "#5a4632", boots: INK, hat: "puff", hair: "#e0b860", build: "kid" },
+  P5: { jacket: "#b9a3e8", pants: "#33374a", boots: INK, hat: "puff", hair: "#2b2026", glasses: true, build: "kid" },
+};
+/** the embarrassing T-shirt: a giant smiling sun */
+const shirt = (p: Pen) => {
+  const x = 300, y = 682; p.ol = 5;
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2; p.line([[x + Math.cos(a) * 40, y + Math.sin(a) * 40], [x + Math.cos(a) * 54, y + Math.sin(a) * 54]], "#ffe45c", 8, false); }
+  p.ell(x, y, 36, 36, "#ffe45c", 5); for (const s of [-1, 1]) p.ell(x + s * 12, y - 7, 5, 7, INK, 0); p.ell(x, y + 5, 17, 14, "#e2453c", 4, 0, 180);
+};
+
 /** our own lab rat */
 const rat = (p: Pen, o: FrontOpts) => {
   const G = "#b9b4c4", P = "#f2a7b4", a = ((o.lean ?? 0) * Math.PI) / 180, up = o.armK ?? 0;
@@ -42,13 +64,13 @@ export class Card {
     this.mesh = new THREE.Mesh(GEO, this.mat); CARD_K.uPx.value = 1;
     this.mesh.receiveShadow = true; this.mesh.castShadow = true; parent.add(this.mesh);
   }
-  draw(kind: "A" | "C" | "R", opts: FrontOpts) {
+  draw(kind: string, opts: FrontOpts) {
     const key = kind + JSON.stringify(opts);
     if (key === this.key) return;
     this.key = key;
     const { K } = this, g = this.cv.getContext("2d")!, t = this.tmp.getContext("2d")!, W = this.cv.width, H = this.cv.height;
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); g.setTransform(K, 0, 0, K, 50 * K, TOP * K);
-    if (kind === "R") rat(new Pen(g), opts); else bodyFront(new Pen(g), kind === "A" ? ADENO : CAFF, opts);
+    if (kind === "R") rat(new Pen(g), opts); else { bodyFront(new Pen(g), CAST[kind], opts); if (kind === "T" && opts.mode === "stand") shirt(new Pen(g)); }
     g.setTransform(1, 0, 0, 1, 0, 0);
     t.globalCompositeOperation = "source-over"; t.clearRect(0, 0, W, H); t.drawImage(this.cv, 0, 0);
     t.globalCompositeOperation = "source-in"; t.fillStyle = "#fffaf0"; t.fillRect(0, 0, W, H);

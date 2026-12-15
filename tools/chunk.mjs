@@ -9,7 +9,7 @@ const [i, n, max] = process.argv.slice(2).map(Number), gl = process.env.REMOTION
 fs.mkdirSync("out/chunks", { recursive: true });
 await ensureBrowser();
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.tsx") });
-const o = { serveUrl, id: "Coffee", chromiumOptions: { gl }, timeoutInMilliseconds: 240000 };
+const o = { serveUrl, id: process.env.COMP || "Coffee", chromiumOptions: { gl }, timeoutInMilliseconds: 240000 };
 const composition = await selectComposition(o), F = composition.durationInFrames;
 const a = Math.floor((i * F) / n), b = Math.min(Math.floor(((i + 1) * F) / n), max ? a + max : F) - 1;
 console.log(`chunk ${i}/${n}: frames ${a}-${b} of ${F}, ${os.cpus().length} cores, gl=${gl}`);

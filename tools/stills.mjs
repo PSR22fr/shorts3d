@@ -8,7 +8,7 @@ const frames = process.argv[2].split(",").map(Number), scale = Number(process.ar
 fs.rmSync("out/stills", { recursive: true, force: true }); fs.mkdirSync("out/stills", { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.tsx") });
 const puppeteerInstance = await openBrowser("chrome", { chromiumOptions: { gl } });
-const o = { serveUrl, id: "Coffee", puppeteerInstance, chromiumOptions: { gl }, timeoutInMilliseconds: 180000 };
+const o = { serveUrl, id: process.env.COMP || "Coffee", puppeteerInstance, chromiumOptions: { gl }, timeoutInMilliseconds: 180000 };
 const composition = await selectComposition(o);
 console.log("frames in video:", composition.durationInFrames);
 for (const f of frames) {

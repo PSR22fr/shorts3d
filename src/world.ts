@@ -7,12 +7,12 @@ const vn = (x: number, y: number) => {
   const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, a = u * u * (3 - 2 * u), b = v * v * (3 - 2 * v);
   return (hash(i, j) * (1 - a) + hash(i + 1, j) * a) * (1 - b) + (hash(i, j + 1) * (1 - a) + hash(i + 1, j + 1) * a) * b;
 };
-const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void) => {
+export const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void) => {
   const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d")!);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
 };
 /** brain folds: contour bands of warped noise -> soft ridges with dark grooves */
-const folds = (N: number, sc: number, lo: number[], hi: number[]) => {
+export const folds = (N: number, sc: number, lo: number[], hi: number[]) => {
   const height = document.createElement("canvas"); height.width = height.height = N;
   const hg = height.getContext("2d")!, him = hg.createImageData(N, N);
   const map = canvasTex(N, N, (g) => {
@@ -31,8 +31,8 @@ const folds = (N: number, sc: number, lo: number[], hi: number[]) => {
   for (const t of [map, bump]) t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
   return { map, bump };
 };
-const std = (color: string, rough = 0.75, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: rough, ...extra });
-const add = (p: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) => {
+export const std = (color: string, rough = 0.75, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: rough, ...extra });
+export const add = (p: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) => {
   const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o;
 };
 
@@ -41,7 +41,7 @@ export const TIER = [0, 0.8, 1.75];
 export const SLOT: [number, number, number][] = [[-0.86, 0, 0.5], [0.86, 0, 0.5], [-0.9, 1, -1.3], [0.9, 1, -1.3], [-1.5, 2, -3.1], [0, 2, -3.1], [1.5, 2, -3.1]];
 export const seat = (i: number): [number, number, number] => [SLOT[i][0], TIER[SLOT[i][1]] + 0.36, SLOT[i][2] + 0.46];
 
-const makeChair = () => {
+export const makeChair = () => {
   const g = new THREE.Group(), a = std("#1fa8a0"), b = std("#27c2b4"), w = std("#f6c453", 0.5);
   add(g, new RoundedBoxGeometry(1.12, 0.46, 0.95, 4, 0.12), b, 0, 0.36, 0);
   add(g, new RoundedBoxGeometry(1.2, 1.5, 0.3, 4, 0.14), a, 0, 0.92, -0.42);
