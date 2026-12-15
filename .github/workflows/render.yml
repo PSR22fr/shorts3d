@@ -6,7 +6,7 @@ on:
       video:
         description: "Which video"
         type: choice
-        options: [Memory, Coffee]
+        options: [Tickle, Earworm, Doorway, Tongue, Spicy, Memory, Coffee]
         default: Memory
       max_frames:
         description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"
@@ -19,7 +19,7 @@ env:
   COMP: ${{ inputs.video }}
 concurrency:
   group: render
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   prepare:
     runs-on: ubuntu-latest

@@ -1,0 +1,31 @@
+comp Doorway
+music 104 bouncy
+quiet 15
+0 idea pop
+1 now sigh 0.3
+2 plan pop
+3 tidy ding
+4 plan thud
+4 get pop
+5 door slide
+5 new hit
+6 sweeps whoosh
+6 box slam 0.2
+7 forgot error
+7 than pop
+8 fault thud
+8 fast pop
+9 nothing pop
+10 much tick
+10 win slam
+11 desk tick
+11 desk tick 0.15
+11 desk tick 0.3
+11 desk tick 0.45
+11 full hit
+13 say ding
+14 scissors tick
+14 scissors:1 tick
+14 scissors:2 tick
+15 banana boing
+15 banana pop -0.2

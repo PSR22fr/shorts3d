@@ -15,6 +15,10 @@ export const CAFF: Outfit = { jacket: "#a3592a", pants: "#6b3518", boots: "#fff6
 /** everyone who can appear, by kind */
 export const CAST: Record<string, Outfit> = {
   A: ADENO, C: CAFF,
+  ORA: { jacket: "#7b3fb5", pants: "#4b2470", boots: INK, hat: "puff", hairdo: "bun", hair: "#d9d3e6", dress: "#7b3fb5", pearls: true, build: "adult" }, // fortune teller
+  DJ: { jacket: "#ff5fa2", pants: "#2b2450", boots: "#fff6e6", hat: "peak", cap: "#3fb5a8", build: "kid" },
+  SCI: { jacket: "#f4f6fa", pants: "#4a4f66", boots: INK, hat: "puff", hair: "#b5562e", glasses: true, tie: "#27a08f", build: "adult" },
+  FIRE: { jacket: "#e2352b", pants: "#7a1d1d", boots: INK, hat: "peak", cap: "#ffd23d", buttons: "#ffd23d", build: "kid" }, // the alarm guard
   W: { jacket: "#3f7fd0", pants: "#2c4f86", boots: "#fff6e6", hat: "peak", cap: "#f6b53d", buttons: "#fff6e6", build: "kid" }, // night shift
   B: { jacket: "#4a4f66", pants: "#33374a", boots: INK, hat: "puff", hair: "#6b6f7d", tie: "#e2453c", glasses: true, build: "adult" }, // the sensible part
   YOU: { jacket: "#f08a2c", pants: "#3b5b9a", boots: "#f4f1ea", hat: "puff", hair: "#6b4424", build: "kid" },

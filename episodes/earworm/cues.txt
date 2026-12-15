@@ -1,0 +1,25 @@
+comp Earworm
+music 116 club
+quiet 4,14-15
+0 eight pop
+1 like hit2
+2 who pop
+3 dj scratch
+3 dj hit
+5 showtime scratch -0.2
+5 showtime hit
+6 quick pop
+6 easy pop
+7 three thud
+8 faster pop
+9 rhyme pop
+10 stop thud
+10 turns scratch
+11 chew pop 0 3
+12 loses whoosh
+12 microphone thud
+13 worse error
+14 him off 0.3
+15 oh slide
+15 another scratch
+15 another insert

@@ -1,0 +1,25 @@
+comp Tickle
+music 108 bouncy
+quiet 7
+0 wait pop -0.3
+1 floor hit
+1 * laugh 0.9
+3 fortune ding
+4 * ding 0.4
+5 boring error
+6 turns click
+6 turns slide 0.2
+7 hand whoosh -0.1
+7 nobody hit2
+8 alarm alarm 0 3
+8 goat hit 0 2
+9 robot slam
+10 stick click
+11 instantly tick
+11 boring error
+12 fifth ding
+13 tickled laugh 0 2
+14 wrong error
+15 slow pop
+16 cheaper pop
+16 * whoosh 0.1

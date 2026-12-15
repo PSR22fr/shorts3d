@@ -10,7 +10,7 @@ import { CHAR } from "./lib/shade";
 import { BaseShot, FPS, lerp, Phrase, Word } from "./anim";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export type Episode = { world: () => { root: THREE.Object3D; update: (f: number, S: any) => void }; shotAt: (f: number) => BaseShot; words: Word[]; phrases: Phrase[] };
+export type Episode = { world: () => { root: THREE.Object3D; update: (f: number, S: any) => void }; shotAt: (f: number) => BaseShot; words: Word[]; phrases: Phrase[]; lift?: number; capTop?: number };
 
 const Scene: React.FC<{ ep: Episode }> = ({ ep }) => {
   const f = useCurrentFrame(), { camera } = useThree();
@@ -19,7 +19,7 @@ const Scene: React.FC<{ ep: Episode }> = ({ ep }) => {
   world.update(f, S);
   cam.position.set(S.cam.p[0] + Math.sin(f * 2.9) * sh, S.cam.p[1] + Math.cos(f * 3.7) * sh, S.cam.p[2]);
   cam.lookAt(S.cam.l[0], S.cam.l[1], S.cam.l[2]); cam.rotateZ(Math.sin(f * 2.3) * sh * 0.12); cam.fov = S.cam.fov;
-  cam.setViewOffset(1080, 1920, 0, 215, 1080, 1920); cam.updateProjectionMatrix(); // the subject sits above the captions
+  cam.setViewOffset(1080, 1920, 0, ep.lift ?? 215, 1080, 1920); cam.updateProjectionMatrix(); // the subject sits above the captions
   CHAR.uCharTint.value.set(lerp(0.74, 1, k), lerp(0.74, 0.97, k), lerp(1.08, 0.94, k)); CHAR.uCharShade.value = 0.84; CARD_K.uGain.value = S.gain ?? lerp(0.72, 1.02, k);
   // drawings change on twos, like paper animation; the nearest actors get the sharpest cards
   const two = f - (f % 2), T = two === f ? S : ep.shotAt(two), same = T.actors.length === S.actors.length;
@@ -38,7 +38,7 @@ const Captions: React.FC<{ ep: Episode }> = ({ ep }) => {
   const W = ep.words, t = useCurrentFrame() / FPS, p = ep.phrases.find((q) => t >= q.s && t < q.e);
   if (!p) return null;
   return (
-    <div style={{ position: "absolute", left: 60, right: 130, top: 1310, textAlign: "center", fontFamily: "Inter", fontWeight: 800, fontSize: 62, lineHeight: 1.32, opacity: Math.min(1, (t - p.s) / 0.1 + 0.35) }}>
+    <div style={{ position: "absolute", left: 60, right: 130, top: ep.capTop ?? 1310, textAlign: "center", fontFamily: "Inter", fontWeight: 800, fontSize: 62, lineHeight: 1.32, opacity: Math.min(1, (t - p.s) / 0.1 + 0.35) }}>
       {W.slice(p.i0, p.i1 + 1).map((w, j) => {
         const i = p.i0 + j, on = t >= w.s && (i === p.i1 || t < W[i + 1].s);
         return <span key={i} style={{ display: "inline-block", margin: "0 5px", padding: "0 11px", borderRadius: 16, background: on ? "#ffd23d" : "transparent", color: on ? "#1c1320" : "#fff", textShadow: on ? "none" : OUTLINE }}>{w.w}</span>;

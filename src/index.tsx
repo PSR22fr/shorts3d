@@ -5,10 +5,22 @@ import { World } from "./world";
 import * as coffee from "./story";
 import * as memory from "./memory";
 import { phrases } from "./anim";
+import tickle from "./ep-tickle";
+import earworm from "./ep-earworm";
+import doorway from "./ep-doorway";
+import tongue from "./ep-tongue";
+import spicy from "./ep-spicy";
+
+const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
 const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Coffee: { frames: coffee.FRAMES, ep: { world: () => new World(), shotAt: coffee.shotAt, words: coffee.W, phrases: phrases(coffee.W) } },
   Memory: { frames: memory.FRAMES, ep: { world: () => new memory.MemoryWorld(), shotAt: memory.shotAt, words: memory.WORDS, phrases: memory.PHRASES } },
+  Tickle: staged(tickle),
+  Earworm: staged(earworm),
+  Doorway: staged(doorway),
+  Tongue: staged(tongue),
+  Spicy: staged(spicy),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

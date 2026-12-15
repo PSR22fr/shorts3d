@@ -1,0 +1,26 @@
+comp Tongue
+music 98 sneaky
+quiet 14
+0 thing pop
+1 b pop
+2 can't pop
+3 two ding
+4 means pop
+4 sounds pop
+5 rope slide
+6 meaning thud
+6 snapped slam 0 2
+7 brian pop
+7 brian:1 error
+8 once ding
+9 stuck hit2
+10 ten tick
+10 thirty ding
+11 stuck error
+12 practising ding
+13 look click
+13 say ding
+14 three tick
+15 barry hit 0 2
+15 barry:1 hit2
+15 wait error

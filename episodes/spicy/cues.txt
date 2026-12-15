@@ -1,0 +1,32 @@
+comp Spicy
+music 112 bouncy
+quiet 5
+0 * hit 0.1
+0 except off
+1 liar slam
+2 how pop
+3 alarms thud
+3 hot pop
+4 key insert
+5 click insert 0 2
+5 alarm alarm 0 3
+5 fire hit
+6 sweat pop
+6 tears pop
+6 open pop
+7 room ding
+8 eat pop
+9 key insert
+9 fit error
+10 fly whoosh
+10 drop tick 0.2
+10 drop tick 0.4
+11 you hit
+12 fizzy pop
+12 worst error
+13 milk pop
+13 best ding
+13 skimmed pop
+14 safe ding
+15 one slide
+15 mouth hit 0 2
