@@ -29,6 +29,11 @@ export const CAST: Record<string, Outfit> = {
   P2: { jacket: "#7aa6e8", pants: "#33374a", boots: INK, hat: "puff", hairdo: "bun", hair: "#5a2f20", build: "kid" },
   P3: { jacket: "#c9566a", pants: "#2c4f86", boots: INK, hat: "peak", cap: "#2c4f86", build: "kid" },
   P4: { jacket: "#8fbf6a", pants: "#5a4632", boots: INK, hat: "puff", hair: "#e0b860", build: "kid" },
+  CHEF: { jacket: "#ffffff", pants: "#4a4f66", boots: INK, hat: "puff", hair: "#e07a2c", buttons: "#e2453c", tie: "#e2453c", build: "adult" },
+  COLD: { jacket: "#4aa3ee", pants: "#2c4f86", boots: "#fff6e6", hat: "nightcap", cap: "#2f7fd0", buttons: "#fff6e6", build: "kid" }, // the cold guard
+  WET: { jacket: "#58c4f5", pants: "#2f7fd0", boots: "#dff3ff", hat: "nightcap", cap: "#4aa3ee", buttons: "#ffffff", build: "kid" }, // the water drop
+  RED: { jacket: "#e2453c", pants: "#7a1d1d", boots: "#fff6e6", hat: "peak", cap: "#ff8fa0", build: "kid" }, // onion ingredient one
+  GRN: { jacket: "#4fc06c", pants: "#2a6b45", boots: "#fff6e6", hat: "peak", cap: "#b8f08a", build: "kid" }, // onion ingredient two
   P5: { jacket: "#b9a3e8", pants: "#33374a", boots: INK, hat: "puff", hair: "#2b2026", glasses: true, build: "kid" },
 };
 /** the embarrassing T-shirt: a giant smiling sun */

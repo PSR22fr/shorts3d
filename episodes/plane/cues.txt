@@ -1,0 +1,37 @@
+comp Plane
+music 102 bouncy
+quiet 8
+0 delicious ding
+0 plane whoosh
+0 personality sigh 0.2
+1 chef pop
+2 pasta's ding
+2 you hit
+3 sweet tog
+3 salty tog
+3 sour tog
+3 bitter tog
+3 savoury tog
+4 somebody click
+4 knobs tog
+5 desert pop
+5 dries error
+6 chewy boing
+7 drops thud
+7 fake pop
+7 salt off
+7 sugar off
+8 noise slam
+9 tasted pop
+10 down off
+10 up ding
+11 tomato hit
+12 never error
+12 need pop
+13 tomato pop
+13 cheese pop
+13 mushrooms pop
+14 headphones insert
+14 thank ding
+15 not slam
+15 pasta boing

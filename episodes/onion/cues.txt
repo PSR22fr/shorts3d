@@ -1,0 +1,27 @@
+comp Onion
+music 108 bouncy
+quiet 9-10
+0 nobody pop
+0 soup thud
+1 what pop
+2 run pop
+2 trap slam
+3 separate pop
+3 separate pop 0.17
+4 calm sigh 0.2
+5 knife insert
+6 wall slam
+6 mix boing
+7 floats whoosh
+8 stings error
+9 wash alarm 0 -2
+9 tears pop
+10 rinsed whoosh
+11 scientists ding
+12 squashed hit
+12 sprayed pop
+13 less ding
+14 help error -0.4
+15 sharp insert
+15 one ding
+15 now boing

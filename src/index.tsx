@@ -10,6 +10,11 @@ import earworm from "./ep-earworm";
 import doorway from "./ep-doorway";
 import tongue from "./ep-tongue";
 import spicy from "./ep-spicy";
+import onion from "./ep-onion";
+import mint from "./ep-mint";
+import popcorn from "./ep-popcorn";
+import mosquito from "./ep-mosquito";
+import plane from "./ep-plane";
 
 const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
@@ -21,6 +26,11 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Doorway: staged(doorway),
   Tongue: staged(tongue),
   Spicy: staged(spicy),
+  Onion: staged(onion),
+  Mint: staged(mint),
+  Popcorn: staged(popcorn),
+  Mosquito: staged(mosquito),
+  Plane: staged(plane),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

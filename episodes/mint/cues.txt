@@ -1,0 +1,28 @@
+comp Mint
+music 104 bouncy
+quiet 2
+0 breathe whoosh
+0 antarctica hit
+1 pocket pop
+2 who's pop
+3 guard ding
+4 hits thud 0.1
+4 cold hit
+5 menthol pop
+5 hit thud 0.07
+6 sunny ding
+6 screaming slam
+7 believes pop
+8 mice pop
+8 button error
+9 ran whoosh
+9 these pop
+10 colder hit2
+11 sip tick
+11 panics alarm 0 -3
+12 insects boing
+13 spray whoosh
+13 brush scratch
+13 teeth error
+14 fine ding
+15 treat ding

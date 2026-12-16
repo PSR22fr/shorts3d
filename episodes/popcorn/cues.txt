@@ -1,0 +1,34 @@
+comp Popcorn
+music 116 bouncy
+quiet 7
+0 explosions slam
+1 boring pop
+1 blow boing
+2 water pop
+2 locked insert
+3 tough thud 0.1
+3 nothing pop
+4 heat click
+4 steam whoosh
+5 isn't error
+6 pushes thud
+6 pushes:1 hit
+7 hundred tick
+7 shell crash
+8 boom slam 0 3
+8 boom hit 0.05 3
+8 sets ding
+9 stuck tick
+10 scientists pop
+10 leg boing
+11 kicks boing
+11 gymnast ding
+12 pop pop 0 4
+12 steam whoosh
+13 bottom tick
+13 bottom tick 0.1
+13 bottom tick 0.2
+14 leak pop
+14 sneaks whoosh
+15 lazy error
+15 remember hit

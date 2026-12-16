@@ -1,0 +1,31 @@
+comp Mosquito
+music 106 sneaky
+quiet 6
+0 mosquito whoosh
+0 you hit
+1 again slam
+2 her pop
+2 bite ding
+2 eggs pop
+3 choose pop
+4 step pop
+4 bell ding
+4 bell ding 0.25
+5 step pop
+5 warm whoosh
+6 step pop
+6 lose slam
+7 nylon pop
+8 favourite whoosh
+9 hundred ding
+9 least error
+10 greasy pop
+11 winning ding
+12 sweet pop
+12 cheesy boing
+13 ideal error
+14 repellent whoosh
+14 terrible boing
+15 friend pop
+15 perfect ding
+15 except hit

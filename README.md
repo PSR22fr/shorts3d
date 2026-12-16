@@ -5,7 +5,7 @@ Paper-cutout 3D Shorts, rendered on GitHub Actions.
 |---|---|---|
 | Coffee: why coffee works | `episodes/coffee` | `src/story.ts`, `src/world.ts` |
 | Memory: why you cringe at 2 a.m. memories | `episodes/memory` | `src/memory.ts` |
-| Tickle, Earworm, Doorway, Tongue, Spicy | `episodes/<name>` | `src/ep-<name>.ts` on `src/stage.ts` and `src/art.ts` |
+| Tickle, Earworm, Doorway, Tongue, Spicy, Onion, Mint, Popcorn, Mosquito, Plane | `episodes/<name>` | `src/ep-<name>.ts` on `src/stage.ts` and `src/art.ts` |
 
 1. `python tools/voice.py <episode>`: Gemini voice + Groq word timings
 2. `python episodes/<episode>/audio.py`: music, effects and voice into `public/<Video>.m4a` (newer episodes: write `cues.txt`, run `python tools/mix.py <episode>`)
