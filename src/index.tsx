@@ -25,6 +25,7 @@ import growl from "./ep-growl";
 import numbfoot from "./ep-numbfoot";
 import hangry from "./ep-hangry";
 import deja from "./ep-deja";
+import yawn2 from "./ep-yawn2";
 
 const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
@@ -51,6 +52,7 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Numbfoot: staged(numbfoot),
   Hangry: staged(hangry),
   Deja: staged(deja),
+  Yawn2: staged(yawn2),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

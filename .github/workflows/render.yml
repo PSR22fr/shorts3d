@@ -6,7 +6,7 @@ on:
       video:
         description: "Which video"
         type: choice
-        options: [Yawn, Hiccup, Freeze, Goosebump, Sneeze, Prune, Growl, Numbfoot, Hangry, Deja, Onion, Mint, Popcorn, Mosquito, Plane, Tickle, Earworm, Doorway, Tongue, Spicy, Memory, Coffee]
+        options: [Yawn2, Yawn, Hiccup, Freeze, Goosebump, Sneeze, Prune, Growl, Numbfoot, Hangry, Deja, Onion, Mint, Popcorn, Mosquito, Plane, Tickle, Earworm, Doorway, Tongue, Spicy, Memory, Coffee]
         default: Memory
       max_frames:
         description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"

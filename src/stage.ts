@@ -54,6 +54,15 @@ export class Stage {
     const s = this.sun; s.position.set(-4.5, 9, 8); s.target.position.set(0, 0.8, 0); s.castShadow = true; s.shadow.mapSize.set(2048, 2048); Object.assign(s.shadow.camera, { left: -7, right: 7, top: 8, bottom: -7, near: 0.5, far: 28 }); s.shadow.bias = -0.0006; s.shadow.normalBias = 0.03; s.shadow.radius = 5;
     this.glow.position.set(0, 3.4, -1.6); this.red.position.set(0, 3.4, 1.2); R.add(s, s.target, this.hemi, this.glow, this.red);
   }
+  /** a big painted set piece (backdrop flat) standing in a room: ART drawing at 2x resolution, size w x w */
+  flat(room: THREE.Group, k: string, x: number, y: number, z: number, w: number, t = "", ry = 0) {
+    const c = document.createElement("canvas"); c.width = c.height = 1024; const g = c.getContext("2d")!; g.scale(2, 2);
+    g.lineWidth = 13; g.lineJoin = g.lineCap = "round"; g.strokeStyle = "#241726"; g.textAlign = "center"; g.textBaseline = "middle";
+    if (!ART[k]) throw new Error("no art: " + k); ART[k](g, t);
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w), new THREE.MeshLambertMaterial({ map: tex, alphaTest: 0.5, side: THREE.DoubleSide, emissive: "#ffffff", emissiveIntensity: 0.25, emissiveMap: tex }));
+    m.position.set(x, y, z); m.rotation.y = ry; m.receiveShadow = true; room.add(m); return m;
+  }
   get(k: string, t?: string) { const id = k + "|" + (t ?? ""); return (this.art[id] ??= cutout(k, t)); }
   paint(s: Screen) {
     const key = JSON.stringify(s); if (key === this.key) return; this.key = key;
@@ -77,7 +86,7 @@ export class Stage {
   }
 }
 
-export type D = { S: Shot; f: number; a: number; b: number; put: (kind: string, p: V3, o: FrontOpts, x?: Partial<Actor>) => void; it: (k: string, p: V3, s?: number, rz?: number, t?: string) => void; pop: (f0: number, k: string, p: V3, s?: number, t?: string, rz?: number) => void; scr: (s: Screen) => void; wide: (push?: number) => void; mid: (x?: number, y?: number) => void; close: (x?: number, y?: number) => void; shake: (f0: number, k?: number) => void; puff: (p: V3, f0: number, s?: number) => void };
+export type D = { S: Shot; f: number; a: number; b: number; put: (kind: string, p: V3, o: FrontOpts, x?: Partial<Actor>) => void; it: (k: string, p: V3, s?: number, rz?: number, t?: string) => void; pop: (f0: number, k: string, p: V3, s?: number, t?: string, rz?: number) => void; scr: (s: Screen) => void; wide: (push?: number) => void; mid: (x?: number, y?: number) => void; close: (x?: number, y?: number) => void; insert: (x?: number, y?: number, z?: number) => void; crane: (x?: number) => void; shake: (f0: number, k?: number) => void; puff: (p: V3, f0: number, s?: number) => void };
 /** one function per spoken line; each one fills in the shot */
 export const direct = (data: { duration: number; words: unknown }, room: string, awake: number, shots: (at: (l: number, w: string, n?: number) => number, L: number[]) => ((d: D) => void)[]) => {
   const words = data.words as Word[], { at, L, frames } = timing({ duration: data.duration, words }), list = shots(at, L);
@@ -93,6 +102,8 @@ export const direct = (data: { duration: number; words: unknown }, room: string,
       scr: (x) => { S.screen = x; },
       wide: (push = 0.5) => { S.cam = cam(f, a, b, [0, 2.7, 10], [0, 2.6, 10 - push], [0, 2.15, -0.5], [0, 2.1, -0.5], 41); },
       mid: (x = 0, y = 1.25) => { S.cam = cam(f, a, b, [x, y + 0.6, 9.2], [x, y + 0.5, 8.6], [x, y, 0.5], [x, y, 0.5], 40); },
+      insert: (x = 0, y = 1.3, z = 2.2) => { S.cam = cam(f, a, b, [x, y + 0.1, z + 3.3], [x, y + 0.05, z + 2.7], [x, y, z], [x, y, z], 36); },
+      crane: (x = 0) => { S.cam = cam(f, a, b, [x, 5.2, 11.5], [x, 3.6, 9.8], [x, 1.0, -0.5], [x, 1.3, 0], 44); },
       close: (x = 0, y = 1.15) => { S.cam = cam(f, a, b, [x, y + 0.45, 7.9], [x, y + 0.35, 7.0], [x, y, 1.5], [x, y - 0.05, 1.5], 39); },
       shake: (f0, k = 1) => { S.shake = Math.max(S.shake, hit(f, f0, k)); }, puff: (p, f0, sz = 1) => S.puffs.push({ p, t: (f - f0) / 16, s: sz }),
     });
