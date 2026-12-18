@@ -1,0 +1,26 @@
+comp Hangry
+music 112 club
+0 lunch tick
+0 everyone:1 crash
+1 hangry pop
+1 dictionary thud
+2 sugar ding
+3 fifth pop
+4 drop off
+5 panics alarm
+5 chemicals pop
+6 fight hit
+6 flight whoosh
+7 sandwich slam
+8 calm sigh 0 -3
+8 tired off
+9 costs tick
+9 isn't error
+10 phones pop
+10 weeks tick
+11 hungrier tick
+11 angrier crash
+11 time ding
+12 dramatic error
+13 eat pop
+14 sorry sigh 0 -3

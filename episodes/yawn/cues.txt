@@ -1,0 +1,28 @@
+comp Yawn
+music 96 sneaky
+quiet 2
+0 sorry pop
+0 already whoosh
+1 spread boing
+1 reading tick
+2 why pop
+3 computer click
+3 hot crash
+4 cool whoosh
+4 blood pop
+5 window slide
+5 face hit
+6 cooler ding
+7 catch pop
+8 smiles tick
+8 frowns tick
+8 yawns whoosh
+9 love ding
+10 family pop
+10 friends pop
+10 strangers pop
+11 owners boing
+12 love ding
+13 boring error
+14 twice pop
+14 welcome ding

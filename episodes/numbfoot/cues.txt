@@ -1,0 +1,27 @@
+comp Numbfoot
+music 104 bouncy
+0 stand pop
+0 gone error
+1 fizzy scratch
+2 asleep boing
+2 cut scratch
+3 nerves click
+3 messages pop
+4 squash thud
+4 hose insert
+5 through error
+5 blood tick
+6 silence off
+7 pressure's whoosh
+8 wake ding
+8 shouting crash
+9 pins scratch
+9 mixed scratch
+10 chat pop
+10 offline ding
+11 calm whoosh
+11 back ding
+12 harmless tick
+13 doctor ding
+14 wiggle boing
+14 calm ding

@@ -1,0 +1,27 @@
+comp Hiccup
+music 112 bouncy
+quiet 5
+0 hic slam
+1 diaphragm pop
+2 smooth whoosh
+3 poked tick
+3 fizzy pop
+4 twitches boing
+4 yanks whoosh
+5 slams slam
+5 hic hit
+6 slam slam -0 -4
+6 every slam 0 -4
+6 time slam 0 -4
+7 hiccup pop
+8 fish boing
+9 snapping slam 0 -3
+9 just hit 0.1
+10 burp pop
+10 milk tick
+11 minutes ding
+12 years hit
+13 birthday ding
+13 photos pop 0.3
+14 panic tick
+14 hi boing

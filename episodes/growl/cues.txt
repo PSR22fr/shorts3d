@@ -1,0 +1,27 @@
+comp Growl
+music 92 sneaky
+quiet 0
+0 exam tick
+0 grrrrr crash
+1 looks tick
+1 thanks sigh 0 -3
+2 noise pop
+2 angry error
+3 cleaning whoosh
+4 waves boing
+5 squish pop
+5 squish:1 pop
+6 kicks boing
+7 half ding
+7 sweeps whoosh
+8 grrrrr crash
+9 air whoosh
+9 juice pop
+10 echoes boing
+10 shouting hit
+11 full pop
+11 muffles tick
+12 borborygmi ding
+13 tidying whoosh
+14 loudly crash
+14 worst laugh 0 -2

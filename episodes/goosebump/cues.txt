@@ -1,0 +1,26 @@
+comp Goosebump
+music 100 sneaky
+0 wind whoosh
+0 scary scratch
+0 song ding
+0 bumpy pop
+1 muscle tick
+2 pull boing
+2 stand pop
+3 thousands pop
+4 fur error
+5 lots boing
+6 puffed whoosh
+6 coat ding
+7 bigger boing
+7 cat scratch
+8 chicken pop
+9 quite ding
+10 wake ding
+10 grow pop
+11 cold whoosh
+11 hair pop
+12 song ding
+12 switch click
+13 lost whoosh
+14 put pop

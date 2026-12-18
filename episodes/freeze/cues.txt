@@ -1,0 +1,26 @@
+comp Freeze
+music 104 bouncy
+quiet 0
+0 boom slam
+0 fire crash
+1 twist pop
+1 pain error
+2 roof whoosh
+3 vessels tick
+4 snowball hit
+5 squeeze insert
+6 wide boing
+6 fast whoosh
+7 nerve scratch
+7 message pop
+8 directions error
+9 forehead hit
+9 isn't error
+10 freezing whoosh
+11 straw pop
+12 open boing
+12 hit ding
+13 tongue pop
+13 roof ding
+14 slower tick
+14 who's pop

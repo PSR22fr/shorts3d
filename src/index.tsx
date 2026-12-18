@@ -15,6 +15,16 @@ import mint from "./ep-mint";
 import popcorn from "./ep-popcorn";
 import mosquito from "./ep-mosquito";
 import plane from "./ep-plane";
+import yawn from "./ep-yawn";
+import hiccup from "./ep-hiccup";
+import freeze from "./ep-freeze";
+import goosebump from "./ep-goosebump";
+import sneeze from "./ep-sneeze";
+import prune from "./ep-prune";
+import growl from "./ep-growl";
+import numbfoot from "./ep-numbfoot";
+import hangry from "./ep-hangry";
+import deja from "./ep-deja";
 
 const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
@@ -31,6 +41,16 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Popcorn: staged(popcorn),
   Mosquito: staged(mosquito),
   Plane: staged(plane),
+  Yawn: staged(yawn),
+  Hiccup: staged(hiccup),
+  Freeze: staged(freeze),
+  Goosebump: staged(goosebump),
+  Sneeze: staged(sneeze),
+  Prune: staged(prune),
+  Growl: staged(growl),
+  Numbfoot: staged(numbfoot),
+  Hangry: staged(hangry),
+  Deja: staged(deja),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

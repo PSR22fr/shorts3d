@@ -1,0 +1,30 @@
+comp Sneeze
+music 108 bouncy
+quiet 9
+0 sneeze hit
+0 every pop
+1 four pop
+1 broken error
+2 photic ding
+3 aristotle pop
+3 years tick
+4 nose pop
+4 looking error
+5 nerves scratch
+5 next slide
+6 eyes tick
+6 nose tick
+7 hits whoosh
+7 shouts crash
+8 hears pop
+8 turn ding
+9 achoo slam
+10 crossed scratch
+10 mail pop
+11 parent pop
+11 chance ding
+12 funny pop
+13 pilots whoosh
+13 sun ding
+14 bless error
+14 nice ding
