@@ -1,0 +1,21 @@
+comp Jerk
+music 92 sneaky
+quiet 2
+0 falling whoosh
+0 jolt slam
+1 kicks hit
+1 great sigh
+2 everyone pop
+3 limp slide
+4 control click
+5 messy alarm
+5 once crash
+6 trees ding
+7 panics alarm
+8 yanks hit2
+9 coffee pop
+10 fast thud
+11 dramatic boing
+12 jolt slam
+12 tree scratch
+13 probably tick

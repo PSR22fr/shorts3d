@@ -1,0 +1,21 @@
+comp Knuckles
+music 100 sneaky
+quiet 2
+0 crack crash
+0 flinches whoosh
+1 promise ding
+2 fluid slide
+3 quietly tick
+4 pull slide
+5 drops whoosh
+5 crack crash
+6 really boing
+7 twenty tick
+8 soak slide
+9 yes slam
+10 left click
+10 sixty tick
+11 either ding
+12 prize ding
+12 kind error
+13 exam alarm

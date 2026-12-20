@@ -1,0 +1,23 @@
+comp Funnybone
+music 104 bouncy
+quiet 1
+0 bump slam
+0 lightning crash
+1 clearly sigh
+2 bone error
+2 nerve ding
+3 ulnar pop
+3 fingers whoosh
+4 deep slide
+5 groove pop
+5 padding pop
+6 cable insert
+7 squash hit
+8 zap crash
+8 pinky tick
+9 turf ding
+10 pun boing
+11 humorous tog
+12 hilarious laugh
+13 laughing scratch
+13 elbow thud

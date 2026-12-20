@@ -1,0 +1,24 @@
+comp Butterflies
+music 104 sneaky
+quiet 2
+0 stage whoosh
+0 stomach boing
+1 except pop
+1 sadly sigh
+2 really click
+3 panic alarm
+4 fight hit
+4 run whoosh
+5 arms pop
+5 legs pop
+6 stomach slide
+7 important error
+7 tiger crash
+8 squeeze insert
+8 flutter boing
+9 millions tick
+10 second ding
+11 line click
+12 panics hit2
+13 breath sigh
+13 play laugh

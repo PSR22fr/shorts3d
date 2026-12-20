@@ -1,0 +1,18 @@
+comp Grey
+music 92 sneaky
+quiet 2
+0 grey ding
+0 panic crash
+2 follicle pop
+3 machines click
+4 squeeze slide
+5 helper pop
+6 run whoosh
+7 color off
+8 trick tick
+9 looks whoosh
+10 parents laugh
+11 scare hit
+12 stress alarm
+13 plucking pop
+13 grey error

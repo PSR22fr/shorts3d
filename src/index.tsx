@@ -26,6 +26,21 @@ import numbfoot from "./ep-numbfoot";
 import hangry from "./ep-hangry";
 import deja from "./ep-deja";
 import yawn2 from "./ep-yawn2";
+import sore from "./ep-sore";
+import grey from "./ep-grey";
+import voice from "./ep-voice";
+import coldhands from "./ep-coldhands";
+import butterflies from "./ep-butterflies";
+import blush from "./ep-blush";
+import bruise from "./ep-bruise";
+import breath from "./ep-breath";
+import floaters from "./ep-floaters";
+import stitch from "./ep-stitch";
+import funnybone from "./ep-funnybone";
+import headrush from "./ep-headrush";
+import jerk from "./ep-jerk";
+import knuckles from "./ep-knuckles";
+import earpop from "./ep-earpop";
 
 const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
@@ -53,6 +68,21 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Hangry: staged(hangry),
   Deja: staged(deja),
   Yawn2: staged(yawn2),
+  Sore: staged(sore),
+  Grey: staged(grey),
+  Voice: staged(voice),
+  Coldhands: staged(coldhands),
+  Butterflies: staged(butterflies),
+  Blush: staged(blush),
+  Bruise: staged(bruise),
+  Breath: staged(breath),
+  Floaters: staged(floaters),
+  Stitch: staged(stitch),
+  Funnybone: staged(funnybone),
+  Headrush: staged(headrush),
+  Jerk: staged(jerk),
+  Knuckles: staged(knuckles),
+  Earpop: staged(earpop),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

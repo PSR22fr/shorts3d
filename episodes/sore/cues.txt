@@ -1,0 +1,18 @@
+comp Sore
+music 110 club
+quiet 2
+0 monday tick
+0 sit hit
+1 why pop
+2 lactic error
+3 hour tick
+4 damage crash
+5 tears hit2
+6 team pop
+7 nerves insert
+8 peaks thud
+9 stairs slam
+10 stretching slide
+11 stronger ding
+12 barely boing
+13 ow hit

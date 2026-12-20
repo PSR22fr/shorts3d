@@ -1,0 +1,23 @@
+comp Earpop
+music 104 bouncy
+quiet 2
+0 pop pop
+0 rude scratch
+1 room ding
+2 matches tick
+3 climbs whoosh
+3 thinner slide
+4 memo error
+5 balloon boing
+5 ow hit
+6 tube slide
+7 swallow click
+7 opens slide
+8 rushes whoosh
+8 pop pop
+9 landing thud
+10 crying alarm
+11 snot slam
+12 gum pop
+12 yawn whoosh
+13 next laugh

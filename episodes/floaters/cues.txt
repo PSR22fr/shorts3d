@@ -1,0 +1,24 @@
+comp Floaters
+music 96 sneaky
+quiet 2
+0 squiggles whoosh
+1 swim slide
+1 rude error
+2 floaters pop
+2 inside hit
+3 jelly boing
+3 balloon pop
+4 threads tick
+5 clump insert
+6 float whoosh
+7 light ding
+7 shadows slide
+8 shadows pop
+9 blue pop
+9 white pop
+10 sloshes whoosh
+11 everyone pop
+11 harmless ding
+12 flashes alarm
+12 doctor slam
+13 screensaver boing

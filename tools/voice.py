@@ -13,7 +13,7 @@ if "--align" not in sys.argv:
     w=wave.open(EP+"/raw.wav","wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
     # trim ends, shorten long pauses, speed up slightly if slow
     subprocess.run(["ffmpeg","-y","-v","error","-i",EP+"/raw.wav","-af","silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.32:stop_threshold=-42dB,loudnorm=I=-16:TP=-1.5","-ar","48000","-ac","1",EP+"/voice.wav"],check=True)
-g=requests.post("https://api.groq.com/openai/v1/audio/transcriptions",headers={"Authorization":"Bearer "+os.environ["GROQ_API_KEY"]},files={"file":open(EP+"/voice.wav","rb")},data={"model":"whisper-large-v3","response_format":"verbose_json","timestamp_granularities[]":"word","language":"en"},timeout=120)
+g=requests.post("https://api.groq.com/openai/v1/audio/transcriptions",headers={"Authorization":"Bearer "+os.environ["GROQ_API_KEY"]},files={"file":open(EP+"/voice.wav","rb")},data={"model":os.environ.get("WHISPER","whisper-large-v3"),"response_format":"verbose_json","timestamp_granularities[]":"word","language":"en"},timeout=120)
 g.raise_for_status(); g=g.json(); hw=g["words"]; print("HEARD:",g["text"]); print("DUR",g["duration"])
 n=lambda s:re.sub(r"[^a-z0-9]","",s.lower()); sw=text.split()
 m=[None]*len(sw)

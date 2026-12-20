@@ -1,0 +1,27 @@
+comp Stitch
+music 112 bouncy
+quiet 2
+0 running whoosh
+0 stab hit
+1 argue error
+2 strongest ding
+3 lining pop
+3 bag pop
+4 smoothly slide
+5 bounces boing
+5 down boing
+6 full pop
+6 stretched scratch
+7 nerves tick
+7 hurts hit2
+8 meal pop
+8 drink pop
+9 kids whoosh
+9 older slide
+10 two tick
+11 slow slide
+11 breathe sigh
+11 push click
+12 fades ding
+13 forever thud
+13 call laugh

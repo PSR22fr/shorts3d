@@ -1,0 +1,25 @@
+comp Coldhands
+music 96 bouncy
+quiet 2
+0 fingers pop
+0 ice ding
+1 freeze whoosh
+2 warm ding
+3 heart pop
+3 brain pop
+3 belly pop
+4 extras error
+5 squeeze insert
+6 more slide
+7 off click
+7 use pop
+8 meat boing
+9 pan thud
+10 test alarm
+10 why pop
+11 blue tick
+11 doctor ding
+12 gloves pop
+12 neck slide
+13 scream crash
+13 works ding

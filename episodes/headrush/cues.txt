@@ -1,0 +1,27 @@
+comp Headrush
+music 100 bouncy
+quiet 1
+0 stand whoosh
+0 fuzzy boing
+0 stars ding
+1 it error
+2 heavy thud
+3 evenly pop
+4 gravity slide
+4 legs thud
+5 brain pop
+6 picture scratch
+7 fix ding
+8 sensors click
+8 shout alarm
+9 faster tick
+9 squeeze insert
+9 climbs whoosh
+10 seconds tick
+11 thirsty pop
+11 hot pop
+11 lying pop
+12 water pop
+12 slowly slide
+13 pizza ding
+13 worth laugh

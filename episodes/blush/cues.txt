@@ -1,0 +1,22 @@
+comp Blush
+music 100 bouncy
+quiet 2
+0 name pop
+0 tomato boing
+1 hide slide
+1 thanks sigh
+2 going click
+3 alarm alarm
+4 adrenaline insert
+4 scared crash
+5 open pop
+5 wide whoosh
+6 cheeks ding
+7 closer click
+8 elbow error
+9 nobody scratch
+10 apology crash
+11 mad sigh
+12 trust ding
+13 weird pop
+13 trustworthy ding

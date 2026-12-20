@@ -1,0 +1,19 @@
+comp Voice
+music 100 bouncy
+quiet 2
+0 video pop
+0 who scratch
+1 yes laugh
+2 two tick
+3 air whoosh
+4 skull thud
+4 shakes boing
+5 deep hit2
+6 richer ding
+7 air whoosh
+8 squeaky boing
+9 everyone pop
+10 hates error
+11 strangers ding
+12 relax sigh
+13 tell scratch

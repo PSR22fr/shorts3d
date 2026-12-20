@@ -1,0 +1,22 @@
+comp Bruise
+music 100 bouncy
+quiet 2
+0 bang crash
+0 purple pop
+1 sunset ding
+2 break hit
+3 leaks slide
+3 stuck thud
+4 red pop
+4 purple pop
+5 crew whoosh
+6 breaking tick
+7 green pop
+8 yellow pop
+9 away whoosh
+9 normal ding
+10 healing ding
+11 older pop
+12 weeks tick
+13 show boing
+13 leg laugh
