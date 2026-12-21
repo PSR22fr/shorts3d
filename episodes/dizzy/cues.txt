@@ -1,0 +1,21 @@
+comp Dizzy
+music 100 sneaky
+quiet 2
+0 spin whoosh
+0 stop thud
+0 spinning boing
+1 moving scratch
+2 going click
+3 loops ding
+4 sloshes whoosh
+5 brain click
+6 spinning whoosh
+7 stopped off
+8 stop thud
+8 going whoosh
+9 spinning alarm
+10 twitch tick
+11 turning boing
+12 spot ding
+13 never pop
+13 lying ding

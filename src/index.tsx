@@ -32,6 +32,16 @@ import voice from "./ep-voice";
 import coldhands from "./ep-coldhands";
 import butterflies from "./ep-butterflies";
 import blush from "./ep-blush";
+import sweat from "./ep-sweat";
+import runny from "./ep-runny";
+import burp from "./ep-burp";
+import dizzy from "./ep-dizzy";
+import foodcoma from "./ep-foodcoma";
+import staticEp from "./ep-static";
+import twitch from "./ep-twitch";
+import snore from "./ep-snore";
+import shiver from "./ep-shiver";
+import itch from "./ep-itch";
 import bruise from "./ep-bruise";
 import breath from "./ep-breath";
 import floaters from "./ep-floaters";
@@ -74,6 +84,16 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Coldhands: staged(coldhands),
   Butterflies: staged(butterflies),
   Blush: staged(blush),
+  Sweat: staged(sweat),
+  Runny: staged(runny),
+  Burp: staged(burp),
+  Dizzy: staged(dizzy),
+  Foodcoma: staged(foodcoma),
+  Static: staged(staticEp),
+  Twitch: staged(twitch),
+  Snore: staged(snore),
+  Shiver: staged(shiver),
+  Itch: staged(itch),
   Bruise: staged(bruise),
   Breath: staged(breath),
   Floaters: staged(floaters),

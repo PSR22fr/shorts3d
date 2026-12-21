@@ -1,0 +1,22 @@
+comp Burp
+music 104 bouncy
+quiet 2
+0 soda pop
+0 burp crash
+0 turns whoosh
+1 rude sigh
+2 going click
+3 gulp pop
+4 fizzy pop
+4 dioxide insert
+5 bubble boing
+6 tight error
+7 ring click
+8 relaxes tog
+9 shoots whoosh
+9 burp crash
+10 balloon whoosh
+11 pat tick
+12 worst error
+13 sorry sigh
+13 venting ding

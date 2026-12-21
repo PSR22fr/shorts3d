@@ -1,0 +1,22 @@
+comp Shiver
+music 98 bouncy
+quiet 2
+0 pool whoosh
+0 shake boing
+1 rattle scratch
+1 thanks sigh
+2 going click
+3 thermostat tick
+4 panic alarm
+5 squeeze pop
+5 fast whoosh
+6 happens error
+7 heat ding
+8 five crash
+9 chatter scratch
+10 hair pop
+11 energy sigh
+12 towel whoosh
+12 stops ding
+13 weak error
+13 furnace ding

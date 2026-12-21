@@ -1,0 +1,20 @@
+comp Snore
+music 96 sneaky
+quiet 2
+0 chainsaw crash
+0 don't error
+1 asleep sigh
+2 going click
+3 open pop
+4 floppy boing
+5 narrow slide
+6 squeezes whoosh
+6 shakes scratch
+7 flag whoosh
+8 back thud
+9 blocks hit
+10 stuffy pop
+11 alone ding
+12 side whoosh
+12 drops ding
+13 earplugs pop

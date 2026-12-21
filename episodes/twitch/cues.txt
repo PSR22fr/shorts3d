@@ -1,0 +1,22 @@
+comp Twitch
+music 104 bouncy
+quiet 2
+0 jumping boing
+0 everyone pop
+1 tiny click
+1 nuts sigh
+2 going click
+3 ring whoosh
+4 wires insert
+5 fire crash
+6 twitch boing
+6 over pop
+7 you ding
+8 sleep sigh
+8 stress alarm
+9 coffee pop
+9 screen click
+10 harmless ding
+11 days whoosh
+12 coffee error
+13 nap ding

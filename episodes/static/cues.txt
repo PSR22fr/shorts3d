@@ -1,0 +1,26 @@
+comp Static
+music 104 bouncy
+quiet 2
+0 doorknob click
+0 zap crash
+0 bites boing
+1 yours sigh
+2 going click
+3 atoms pop
+3 electrons ding
+4 shuffle scratch
+4 socks whoosh
+5 pile pop
+5 charge insert
+6 winter whoosh
+6 leak sigh
+7 finger tick
+7 knob click
+8 jump whoosh
+9 spark crash
+9 volts alarm
+10 stings error
+11 key click
+12 hits crash
+13 evil boing
+13 battery ding

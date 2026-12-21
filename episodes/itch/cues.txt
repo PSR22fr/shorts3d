@@ -1,0 +1,20 @@
+comp Itch
+music 102 sneaky
+quiet 2,8
+0 mosquito whoosh
+0 spot pop
+1 scratch scratch
+1 more boing
+1 thanks sigh
+2 going click
+3 doorbell ding
+4 spine whoosh
+5 pain hit
+6 blocked crash
+7 light ding
+8 trap thud
+9 serotonin insert
+10 up alarm
+11 again scratch
+12 cold ding
+13 pranking laugh

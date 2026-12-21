@@ -1,0 +1,24 @@
+comp Foodcoma
+music 96 bouncy
+quiet 2
+0 giant boing
+0 closing sigh
+1 left error
+1 chat pop
+2 going click
+3 digest insert
+4 go tick
+4 chill whoosh
+5 busy scratch
+6 hormones pop
+6 relax sigh
+7 serotonin ding
+8 clock tick
+8 dips slide
+9 double crash
+10 awake alarm
+11 protein pop
+11 pasta boing
+12 walk whoosh
+13 won crash
+13 fight ding

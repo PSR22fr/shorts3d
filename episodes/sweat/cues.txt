@@ -1,0 +1,24 @@
+comp Sweat
+music 104 sneaky
+quiet 2
+0 test crash
+0 soaking pop
+1 worse error
+1 rude sigh
+2 why click
+3 two ding
+4 salty pop
+4 cool whoosh
+5 barely tick
+6 armpits slide
+6 stressed alarm
+7 thick insert
+8 smell error
+9 bacteria pop
+9 buffet ding
+10 chew crash
+10 stink boing
+11 nervous scratch
+12 contagious pop
+13 luck click
+13 deodorant ding

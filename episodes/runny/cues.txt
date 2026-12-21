@@ -1,0 +1,21 @@
+comp Runny
+music 100 bouncy
+quiet 2
+0 winter whoosh
+0 tap pop
+1 cold error
+2 inside click
+3 job ding
+4 mucus insert
+5 freezing whoosh
+5 dry scratch
+6 panics alarm
+7 extra pop
+8 drips boing
+9 second click
+10 cold tick
+11 drops pop
+11 window ding
+12 skier's crash
+13 broken error
+13 overtime ding
