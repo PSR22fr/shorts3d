@@ -6,7 +6,7 @@ on:
       video:
         description: "Which video"
         type: choice
-        options: [Earpop, Knuckles, Jerk, Headrush, Funnybone, Stitch, Floaters, Breath, Bruise, Blush, Butterflies, Coldhands, Voice, Grey, Sore, Yawn2, Yawn, Hiccup, Freeze, Goosebump, Sneeze, Prune, Growl, Numbfoot, Hangry, Deja, Onion, Mint, Popcorn, Mosquito, Plane, Tickle, Earworm, Doorway, Tongue, Spicy, Memory, Coffee, Shiver, Itch, Twitch, Snore, Static, Foodcoma, Burp, Dizzy, Sweat, Runny, Timefly, Laugh, Cramp, Rubeyes, Happytears, Chalkboard, Sleeptalk, Babymem]
+        options: [Shower, Earpop, Knuckles, Jerk, Headrush, Funnybone, Stitch, Floaters, Breath, Bruise, Blush, Butterflies, Coldhands, Voice, Grey, Sore, Yawn2, Yawn, Hiccup, Freeze, Goosebump, Sneeze, Prune, Growl, Numbfoot, Hangry, Deja, Onion, Mint, Popcorn, Mosquito, Plane, Tickle, Earworm, Doorway, Tongue, Spicy, Memory, Coffee, Shiver, Itch, Twitch, Snore, Static, Foodcoma, Burp, Dizzy, Sweat, Runny, Timefly, Laugh, Cramp, Rubeyes, Happytears, Chalkboard, Sleeptalk, Babymem, Lint, Ring, Carsick, Voicecrack, Legbounce, Lips]
         default: Memory
       max_frames:
         description: "Frames per chunk (0 = the whole video; 20 = speed test on one chunk)"

@@ -1,0 +1,21 @@
+comp Voicecrack
+music 100 bouncy
+quiet 2
+0 speech click
+0 squeaks boing
+1 heard error
+1 swallow slide
+2 going click
+3 cords pop
+4 shake whoosh
+5 high ding
+5 deep thud
+6 fast whoosh
+7 learning scratch
+8 slip crash
+8 up boing
+9 tired sigh
+10 control error
+11 catches ding
+12 update insert
+13 again tog

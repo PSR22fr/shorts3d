@@ -1,0 +1,20 @@
+comp Shower
+music 100 bouncy
+quiet 2
+0 nothing error
+1 shower slide
+1 boom crash
+1 genius ding
+2 why scratch
+3 narrow click
+4 over:1 tick
+5 warm whoosh
+6 wander whoosh
+7 default insert
+8 bump pop
+9 click tog
+9 idea ding
+10 boring sigh
+11 laundry pop
+12 phone error
+13 shampoo boing

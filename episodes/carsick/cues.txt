@@ -1,0 +1,22 @@
+comp Carsick
+music 100 bouncy
+quiet 2
+0 reading click
+0 flips boing
+1 watery pop
+1 pale sigh
+1 oh error
+2 going click
+3 sensor tick
+4 sloshes whoosh
+4 moving alarm
+5 book slide
+6 nope error
+7 match crash
+8 poisoned alarm
+9 scramble scratch
+10 throw crash
+11 window whoosh
+12 agree ding
+13 boring pop
+13 sick ding

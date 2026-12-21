@@ -1,0 +1,18 @@
+comp Lips
+music 100 bouncy
+quiet 2
+0 freezing whoosh
+0 crack crash
+1 great sigh
+2 apart scratch
+3 oil pop
+4 glands error
+5 thin click
+6 pulls whoosh
+7 heater tick
+8 lick pop
+9 fast whoosh
+10 enzymes insert
+11 breaking crash
+12 balm ding
+13 smile ding

@@ -1,0 +1,18 @@
+comp Ring
+music 104 bouncy
+quiet 2
+0 concert crash
+0 ringing ding
+1 tv error
+2 noise scratch
+3 snail pop
+4 dance boing
+5 signal click
+6 stampede crash
+7 bent thud
+8 volume tick
+9 tinnitus ding
+10 morning sigh
+11 forever slam
+12 earplugs pop
+13 dancing ding

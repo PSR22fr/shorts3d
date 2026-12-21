@@ -1,0 +1,24 @@
+comp Lint
+music 100 bouncy
+quiet 3
+0 shirt whoosh
+0 fluff pop
+0 again sigh
+1 where scratch
+2 scientist click
+2 lint ding
+3 found click
+4 thief alarm
+5 hooks tick
+6 rubs whoosh
+7 pull pop
+7 middle slide
+8 pit thud
+8 ball pop
+9 hairy boing
+10 worst crash
+11 shaved whoosh
+11 stopped ding
+11 back boing
+12 fluff pop
+13 shirt ding

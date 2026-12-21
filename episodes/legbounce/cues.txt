@@ -1,0 +1,28 @@
+comp Legbounce
+music 104 sneaky
+quiet 3
+0 test click
+0 bouncing boing
+0 machine tick
+1 shaking crash
+1 staring scratch
+2 didn't sigh
+3 going click
+4 danger alarm
+5 adrenaline insert
+5 run whoosh
+6 fuel pop
+6 blood pop
+6 go ding
+7 stuck thud
+8 sprint whoosh
+8 bubbles tick
+9 leaks slide
+9 leg boing
+10 calm sigh
+10 focus ding
+11 protects ding
+12 burn pop
+13 rude error
+14 run whoosh
+14 you ding

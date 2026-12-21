@@ -32,6 +32,13 @@ import voice from "./ep-voice";
 import coldhands from "./ep-coldhands";
 import butterflies from "./ep-butterflies";
 import blush from "./ep-blush";
+import carsick from "./ep-carsick";
+import voicecrack from "./ep-voicecrack";
+import ring from "./ep-ring";
+import lips from "./ep-lips";
+import shower from "./ep-shower";
+import lint from "./ep-lint";
+import legbounce from "./ep-legbounce";
 import sleeptalk from "./ep-sleeptalk";
 import babymem from "./ep-babymem";
 import happytears from "./ep-happytears";
@@ -92,6 +99,13 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Coldhands: staged(coldhands),
   Butterflies: staged(butterflies),
   Blush: staged(blush),
+  Carsick: staged(carsick),
+  Voicecrack: staged(voicecrack),
+  Ring: staged(ring),
+  Lips: staged(lips),
+  Shower: staged(shower),
+  Lint: staged(lint),
+  Legbounce: staged(legbounce),
   Sleeptalk: staged(sleeptalk),
   Babymem: staged(babymem),
   Happytears: staged(happytears),
