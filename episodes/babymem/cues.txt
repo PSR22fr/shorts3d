@@ -1,0 +1,22 @@
+comp Babymem
+music 100 bouncy
+quiet 2
+0 baby pop
+1 nothing scratch
+1 everyone ding
+2 going click
+3 amnesia crash
+4 three pop
+4 four pop
+5 faces pop
+5 walk boing
+6 fine ding
+6 doesn't error
+7 hippocampus insert
+8 fast whoosh
+9 scramble crash
+10 file slide
+11 find scratch
+12 pile thud
+13 sand boing
+13 forever whoosh

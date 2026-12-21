@@ -32,6 +32,14 @@ import voice from "./ep-voice";
 import coldhands from "./ep-coldhands";
 import butterflies from "./ep-butterflies";
 import blush from "./ep-blush";
+import sleeptalk from "./ep-sleeptalk";
+import babymem from "./ep-babymem";
+import happytears from "./ep-happytears";
+import chalkboard from "./ep-chalkboard";
+import cramp from "./ep-cramp";
+import rubeyes from "./ep-rubeyes";
+import timefly from "./ep-timefly";
+import laugh from "./ep-laugh";
 import sweat from "./ep-sweat";
 import runny from "./ep-runny";
 import burp from "./ep-burp";
@@ -84,6 +92,14 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Coldhands: staged(coldhands),
   Butterflies: staged(butterflies),
   Blush: staged(blush),
+  Sleeptalk: staged(sleeptalk),
+  Babymem: staged(babymem),
+  Happytears: staged(happytears),
+  Chalkboard: staged(chalkboard),
+  Cramp: staged(cramp),
+  Rubeyes: staged(rubeyes),
+  Timefly: staged(timefly),
+  Laugh: staged(laugh),
   Sweat: staged(sweat),
   Runny: staged(runny),
   Burp: staged(burp),

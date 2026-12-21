@@ -1,0 +1,18 @@
+comp Laugh
+music 100 bouncy
+quiet 2
+0 nothing laugh
+0 too laugh
+1 stop boing
+2 catchy ding
+3 spot click
+4 face pop
+5 replay whoosh
+6 tracks laugh
+7 thirty ding
+8 friends pop
+9 team ding
+10 rats boing
+11 words ding
+12 giggling laugh
+13 friend boing

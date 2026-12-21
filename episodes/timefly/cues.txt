@@ -1,0 +1,22 @@
+comp Timefly
+music 100 bouncy
+quiet 2
+0 games pop
+0 minutes whoosh
+1 math thud
+1 rude sigh
+2 brain ding
+3 guesses scratch
+4 counting click
+5 tick tick
+5 yawn sigh
+6 piles thud
+7 game pop
+8 zips whoosh
+9 flips boing
+10 memories ding
+11 shrinks slide
+12 summer pop
+12 huge ding
+13 clock tick
+13 new ding

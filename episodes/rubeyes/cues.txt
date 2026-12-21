@@ -1,0 +1,27 @@
+comp Rubeyes
+music 100 bouncy
+quiet 2
+0 rub scratch
+0 show ding
+1 swirls whoosh
+1 checkers pop
+1 blobs pop
+1 free ding
+2 closed click
+2 coming scratch
+3 cells pop
+4 hits ding
+4 something click
+5 smart error
+6 squish crash
+6 fire insert
+7 light ding
+8 push hit
+8 colors whoosh
+9 phosphenes ding
+10 greeks slide
+11 hard error
+12 gentle ding
+12 mashing crash
+13 honestly sigh
+13 movie ding

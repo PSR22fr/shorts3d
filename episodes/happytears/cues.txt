@@ -1,0 +1,21 @@
+comp Happytears
+music 96 bouncy
+quiet 2
+0 dog pop
+0 crying sigh
+1 leaking boing
+2 going click
+3 amygdala alarm
+4 feelings pop
+5 joy ding
+5 sadness sigh
+6 button insert
+6 tears pop
+7 calms whoosh
+8 slows tick
+9 valve whoosh
+10 message ding
+11 lot pop
+12 hug laugh
+13 hide slide
+13 room ding

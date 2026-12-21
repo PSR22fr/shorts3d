@@ -1,0 +1,21 @@
+comp Chalkboard
+music 100 sneaky
+quiet 2
+0 nails scratch
+0 cringes crash
+1 jump boing
+1 sound error
+2 going click
+3 recorded tog
+3 pieces insert
+4 middle ding
+5 screaming alarm
+6 louder whoosh
+7 hard hit
+8 fear alarm
+9 sweat pop
+10 ancestors sigh
+11 run whoosh
+12 nobody scratch
+13 dramatic pop
+13 job ding

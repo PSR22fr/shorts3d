@@ -1,0 +1,27 @@
+comp Cramp
+music 100 bouncy
+quiet 1
+0 stretch whoosh
+0 rock crash
+1 scream error
+1 pray sigh
+2 happened click
+3 squeeze pop
+4 squeezes pop
+4 go whoosh
+5 still tick
+6 toes slide
+6 shorter boing
+7 fires insert
+7 stop alarm
+8 stuck crash
+8 cramp hit
+9 worse error
+10 argue scratch
+10 nobody sigh
+11 toes ding
+12 calm whoosh
+12 melts ding
+13 panic alarm
+13 toes pop
+13 go ding

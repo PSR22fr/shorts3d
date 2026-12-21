@@ -1,0 +1,24 @@
+comp Sleeptalk
+music 92 sneaky
+quiet 2
+0 yelled crash
+0 pancakes boing
+1 remember scratch
+1 rude sigh
+2 going click
+3 stages whoosh
+4 lock click
+5 switch tog
+5 slip slide
+6 wakes ding
+6 talks pop
+7 snoring sigh
+8 recorded error
+9 mumbles pop
+9 rude laugh
+10 no ding
+11 two pop
+11 three pop
+12 fever alarm
+13 pancakes boing
+13 recording error
