@@ -31,7 +31,7 @@ export class C {
   crowd(kinds: string[], e: string[], m?: Who["m"], arm?: string, z = 0.5) { kinds.forEach((k, i) => { const n = kinds.length, x = lerp(-2, 2, n > 1 ? i / (n - 1) : 0.5); this.who(k, Math.abs(x) < 0.45 ? x + 0.5 : x, e[i % e.length], { z: z - (i % 2) * 0.5, m, arm }); }); return this; }
   /** a big prop with an entrance and living motion */
   big(k: string, o: Big = {}) {
-    const { f } = this, m = o.m ?? "bob", en = o.from ?? "pop", q = back(this.k / 9), r = 1 - ease(this.k / 9), s = o.s ?? 0.95, x0 = this.cx + (o.x ?? 0), y0 = o.y ?? 1.25;
+    const { f } = this, m = o.m ?? "bob", en = o.from ?? "pop", q = back(this.k / 9), r = 1 - ease((this.k + 3) / 10), s = o.s ?? 0.95, x0 = this.cx + (o.x ?? 0), y0 = o.y ?? 1.25;
     const x = (o.to ? lerp(x0, this.cx + o.to[0], this.e) : x0) + (en === "l" ? -2.2 * r : en === "r" ? 2.2 * r : 0) + (m === "shake" ? Math.sin(f * 1.7) * 0.02 : 0);
     const y = (o.to ? lerp(y0, o.to[1], this.e) : y0) + (en === "t" ? 2 * r : en === "b" ? -2 * r : 0) + (m === "bob" ? Math.sin(f * 0.17) * 0.025 : 0);
     const rz = (o.rz ?? 0) + (m === "spin" ? f * 0.12 : m === "tilt" ? Math.sin(f * 0.22) * 0.12 : m === "shake" ? Math.sin(f * 1.3) * 0.04 : m === "bob" ? Math.sin(f * 0.11) * 0.03 : 0);
