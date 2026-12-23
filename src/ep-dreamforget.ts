@@ -11,7 +11,7 @@ export default make(data, { disc: "#ddd4f8", day: "#d0d4f4" }, { bed: ["bedside"
   [["", c => c.room("dream").ins().big("filmreel", { m: "spin" })], ["nobody", c => c.room("dream").ins().big("camera5", { t: "off" }).pop("record", "cross")]],
   [["", c => c.room("lab").ins().big("mouse", {}).pop("mice", "moon")], ["cells", c => c.room("brain").ins().big("eraser", { m: "shake" }).pop("erase", "photo").hit("erase", 0.6)]],
   [["", c => c.room("bed").ins().big("bootpc", {}).pop("minutes", "clock")]],
-  [["", c => c.room("bed").ins().big("phone", { t: "99+" }).hit("phone", 0.5)], ["dream", c => c.room("dream").ins().big("dreamcloud", { t: "", x: 0, to: [0.85, 1.75], from: "no" }).pop("out", "dooropen", "l")]],
+  [["", c => c.room("bed").ins().big("phone", { t: "99+" }).hit("phone", 0.5)], ["dream", c => c.room("dream").ins().big("dreamcloud", { t: "", x: 0, to: [0.55, 1.6], from: "no" }).pop("out", "dooropen", "l")]],
   [["", c => c.room("bed").mid().who("YOU", 0, "relief", { m: "lie" }).pop("move", "lock")], ["play", c => c.room("dream").ins().big("filmreel", { m: "spin", from: "no" }).pop("back", "spin5")]],
   [["", c => c.room("bed").ins().big("note5", { t: "FLYING CHEESE" }).pop("sense", "q")]],
   [["", c => c.room("bed").ins().big("alarmclock", { t: "3:00" }).pop("more", "dreamcloud")]],

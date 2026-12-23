@@ -43,7 +43,7 @@ export class C {
     this.d.pop(this.w(word) + dly, k, [this.cx + sg * P[0], P[1] - n * P[3] * 1.15 + (sg ? 0 : 0.12), P[2]], z, t); return this;
   }
   /** props flowing along a line, for ever */
-  stream(k: string, o: Stream) { const n = o.n ?? 5; for (let i = 0; i < n; i++) { const q = (((this.f * (o.sp ?? 0.03) + i / n) % 1) + 1) % 1, fd = Math.min(1, q * 6, (1 - q) * 6), j = Math.sin(i * 12.9 + 1) * (o.w ?? 0.15); this.d.it(k, [this.cx + lerp(o.a[0], o.b[0], q) + j, lerp(o.a[1], o.b[1], q) + j * 0.6, o.z ?? 1.72], (o.s ?? 0.16) * fd, o.spin ? this.f * 0.1 + i : Math.sin(this.f * 0.15 + i) * 0.2, o.t); } return this; }
+  stream(k: string, o: Stream) { const n = o.n ?? 5; for (let i = 0; i < n; i++) { const q = (((this.f * (o.sp ?? 0.03) + i / n) % 1) + 1) % 1, fd = Math.min(1, q * 6, (1 - q) * 6), j = Math.sin(i * 12.9 + 1) * Math.min(o.w ?? 0.15, this.mode === "ins" ? 0.4 : 9); this.d.it(k, [this.cx + lerp(o.a[0], o.b[0], q) + j, lerp(o.a[1], o.b[1], q) + j * 0.6, o.z ?? 1.72], (o.s ?? 0.16) * fd, o.spin ? this.f * 0.1 + i : Math.sin(this.f * 0.15 + i) * 0.2, o.t); } return this; }
   hit(word: string, k = 0.6) { this.d.shake(this.w(word), k); return this; }
   puff(word: string, x = 0, y = 1.3, s = 0.7) { this.d.puff([this.cx + x, y, 1.8], this.w(word), s); return this; }
   spot() { this.d.S.spot = 0.8; return this; }

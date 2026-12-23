@@ -7,7 +7,7 @@ export default make(data, { disc: "#d0d8ec", day: "#c4cee8" }, { rain: ["rainywi
   [["", c => c.room("out").ins().big("raincloud", {}).pop("why", "q")]],
   [["", c => c.room("bed").ins().big("bigear", {}).pop("sound", "sound5")], ["blanket", c => c.room("bed").ins().big("bigear", { from: "no" }).pop("blanket", "blanket", "r", "", 1.2)]],
   [["", c => c.room("brain").ins().big("guard", {}).pop("listening", "bigear")]],
-  [["", c => c.room("brain").ins().big("speaker5", {}).pop("loud", "cross")], ["changes", c => c.room("brain").ins().big("bang", {})], ["door", c => c.room("bed").ins().big("door", { m: "shake" }).hit("door", 0.6)], ["bark", c => c.room("bed").ins().big("dog5", { t: "angry" }).hit("bark", 0.5)]],
+  [["", c => c.room("brain").ins().big("speaker5", {}).pop("loud", "cross")], ["changes", c => c.room("brain").ins().big("boom5", {})], ["door", c => c.room("bed").ins().big("door", { m: "shake" }).hit("door", 0.6)], ["bark", c => c.room("bed").ins().big("dog5", { t: "angry" }).hit("bark", 0.5)]],
   [["", c => c.room("rain").ins().stream("drop", { a: [0, 2.4], b: [0, 0.6], s: 0.22, n: 10, w: 1.0 }).pop("over", "spin5")], ["hides", c => c.room("bed").ins().big("blanket", {}).pop("noises", "sound5").pop("hides", "hush5", "l")]],
   [["", c => c.room("brain").ins().big("guard", { from: "no" }).pop("nothing", "tick")], ["safe", c => c.room("brain").ins().big("brain", { m: "pulse" }).pop("safe", "lock", "r", "#3fb56b")]],
   [["", c => c.room("out").ins().big("raincloud", {}).pop("less", "sun").pop("less", "cross", "l")]],

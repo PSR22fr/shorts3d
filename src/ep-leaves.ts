@@ -8,7 +8,7 @@ export default make(data, { disc: "#d8b860", day: "#f0dcc4" }, { wood: ["autumn"
   [["", c => c.room("park").ins().big("leaf5", { m: "pulse", from: "no" }).pop("covers", "paint5")]],
   [["", c => c.room("wood").ins().big("sun", { t: "", s: 0.9 - 0.5 * c.e, from: "no" }).pop("shorter", "clock")], ["cold", c => c.room("wood").ins().big("thermo", {}).pop("cold", "flake")], ["tree", c => c.room("wood").ins().big("tree5", { t: "#5cb84a" }).pop("math", "chart")]],
   [["", c => c.room("lab").ins().big("leaf5", {}).pop("costs", "bang")], ["breaks", c => c.room("wood").ins().big("tree5", { t: "#a8b84a", m: "shake" })], ["saves", c => c.room("wood").ins().big("box", { t: "NEXT YEAR" }).pop("year", "tick")]],
-  [["", c => c.room("wood").ins().big("leaf5", { x: 0, to: [-0.85, 1.75], from: "no" })], ["yellow", c => c.room("wood").ins().big("leaf5", { t: "yellow", m: "pulse" }).hit("finally", 0.4).pop("show", "star")]],
+  [["", c => c.room("wood").ins().big("leaf5", { x: 0, to: [-0.55, 1.6], from: "no" })], ["yellow", c => c.room("wood").ins().big("leaf5", { t: "yellow", m: "pulse" }).hit("finally", 0.4).pop("show", "star")]],
   [["", c => c.room("wood").ins().big("leaf5", { t: "red" }).hit("red", 0.6).pop("fresh", "star")]],
   [["", c => c.room("wood").ins().big("sunscreen", {}).pop("protect", "leaf5", "r", "red")]],
   [["", c => c.room("wood").ins().big("brickwall", {}).pop("wall", "leaf5", "r", "yellow")], ["cuts", c => c.room("wood").ins().big("scissors", { m: "shake" }).hit("cuts", 0.8)]],

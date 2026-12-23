@@ -6,7 +6,7 @@ export default make(data, { disc: "#d8e8c4", day: "#d4e6f4" }, { park: ["parkbg"
   [["", c => c.room("lab").close().who("SCI", 0, "thinking").pop("swing", "pendulum")], ["arms", c => c.room("lab").ins().big("hand", {}).pop("walking", "cross")]],
   [["", c => c.room("lab").mid().who("SCI", -1.0, "smile", { arm: "point" }).who("P3", 0.4, "content", { m: "walk" }).pop("tested", "clock", "t")], ["still", c => c.room("lab").mid().who("P3", 0, "awkward", { arm: "fold" }).pop("still", "lock", "t")]],
   [["", c => c.room("lab").mid().who("P3", 0, "confused", { m: "walk", arm: "up" }).pop("wrong", "spin5", "t")]],
-  [["", c => c.room("lab").ins().big("chart", {}).pop("twelve", "tag", "t", "+12%", 1.1)]],
+  [["", c => c.room("lab").ins().big("fire", {}).pop("twelve", "tag", "t", "+12%", 1.1)]],
   [["", c => c.room("lab").close().who("P3", 0, "overwhelmed").pop("quarter", "tag", "t", "+26%", 1.1).hit("worse", 0.6)]],
   [["", c => c.room("lab").close().who("SCI", 0, "aha", { arm: "up" })], ["stopping", c => c.room("lab").ins().big("spin5", { m: "spin" }).pop("spinning", "cross")]],
   [["", c => c.room("track").ins().big("leg5", {}).pop("twists", "spin5")]],

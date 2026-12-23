@@ -11,7 +11,7 @@ export default make(data, { disc: "#d8ecc8", day: "#cfe6fa" }, { park: ["parkbg"
   [["", c => c.room("park").ins().big("violetwave", {}).pop("violet", "bang")], ["purple", c => c.room("park").close().who("YOU", 0, "confused").pop("purple", "q")]],
   [["", c => c.room("space").ins().big("sun", {}).pop("less", "arrowdown")], ["eyes", c => c.room("lab").ins().big("eye", {}).pop("bad", "violetwave")]],
   [["", c => c.room("sea").ins().big("sunset", {}).pop("way", "cloud")]],
-  [["", c => c.room("sea").ins().big("bluewave", { x: 0, to: [0.85, 1.75], from: "no" })], ["red", c => c.room("sea").ins().big("redwave", {}).pop("make", "tick")]],
+  [["", c => c.room("sea").ins().big("bluewave", { x: 0, to: [0.55, 1.6], from: "no" })], ["red", c => c.room("sea").ins().big("redwave", {}).pop("make", "tick")]],
   [["", c => c.room("space").ins().big("mars", {}).pop("backwards", "spin5")], ["sunset", c => c.room("space").ins().big("mars", { from: "no" }).pop("blue", "bluewave")]],
   [["", c => c.room("park").ins().big("paint5", {}).pop("painted", "cross")]],
   [["", c => c.room("park").ins().big("bluewave", {}).pop("lost", "q")]],

@@ -2,10 +2,10 @@
 import data from "./words-golfball.json";
 import { make, LAB } from "./kit";
 export default make(data, { disc: "#a8d88a", day: "#cfe6fa" }, { golf: ["golfgreen"], lab: LAB, road: ["carsick_road"] }, [
-  [["", c => c.room("golf").ins().big("golfball", {})], ["fly", c => c.room("golf").ins().big("golfball", { x: -0.9, y: 0.7, to: [0.7, 1.9], s: 0.5, m: "spin", from: "no" }).pop("twice", "tag", "t", "ALMOST x2", 1.3)], ["sounds", c => c.room("golf").close().who("YOU", 0, "skeptic").pop("wrong", "q")]],
+  [["", c => c.room("golf").ins().big("golfball", {})], ["fly", c => c.room("golf").ins().big("golfball", { x: -0.6, y: 0.9, to: [0.3, 1.55], s: 0.5, m: "spin", from: "no" }).pop("twice", "tag", "t", "ALMOST x2", 1.3)], ["sounds", c => c.room("golf").close().who("YOU", 0, "skeptic").pop("wrong", "q")]],
   [["", c => c.room("lab").ins().big("golfball", { t: "smooth" }).pop("faster", "q")]],
   [["", c => c.room("golf").mid().who("W", 0, "smug", { arm: "hips" }).pop("smooth", "golfball", "r", "smooth")]],
-  [["", c => c.room("golf").close().who("W", 0, "shock").pop("noticed", "bang")], ["beat", c => c.room("golf").ins().big("golfball", { x: -0.6, to: [0.6, 1.8], s: 0.6, m: "shake", from: "no" }).pop("better", "tick")]],
+  [["", c => c.room("golf").close().who("W", 0, "shock").pop("noticed", "bang")], ["beat", c => c.room("golf").ins().big("golfball", { x: -0.6, to: [0.3, 1.5], s: 0.6, m: "shake", from: "no" }).pop("better", "tick")]],
   [["", c => c.room("golf").mid().who("W", -0.3, "determined", { arm: "fist", m: "shake" }).big("golfball", { x: 0.6, y: 0.9, s: 0.8, m: "shake" }).hit("scratching", 0.6)]],
   [["", c => c.room("lab").ins().big("golfball", {}).stream("breath", { a: [-1.1, 1.9], b: [1.1, 1.8], s: 0.24, n: 5, w: 0.1, z: 1.8 })]],
   [["", c => c.room("lab").ins().big("golfball", { t: "smooth", x: -0.35, s: 0.6 }).pop("early", "bang")], ["leaves", c => c.room("lab").ins().big("golfball", { t: "smooth", x: -0.35, s: 0.6, m: "shake", from: "no" }).big("tornado", { x: 0.35, s: 0.75, rz: 1.57, m: "shake" }).hit("back", 0.6)]],
