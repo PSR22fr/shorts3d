@@ -13,7 +13,8 @@ prep() { e=$1; r=$(node tools/check.mjs $e 2>&1 | grep -E 'frames|rror' | head -
   git add $P && git commit -qm "Voice and mix: $e
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" -- $P && git push -q >> $L 2>&1 || { echo "$e PUSH-FAILED" >> $L; touch out/autofail/$e; return; }
-  grep -q "^$C=" batch100/queue.txt || echo "$C=$T" >> batch100/queue.txt; echo "$e QUEUED $(date '+%d %H:%M')" >> $L; }
+  grep -q "^$C=" batch100/queue.txt || echo "$C=$T" >> batch100/queue.txt; echo "$e QUEUED $(date '+%d %H:%M')" >> $L;
+  [ "$(tail -1 out/batch100.log)" = "RUNNER STOPPED" ] && { nohup bash batch100/runq.sh >/dev/null 2>&1 & }; true; }
 while [ ! -f batch100/STOP ]; do left=0
   for e in $EPS; do [ -f batch100/STOP ] && break; [ -f out/autofail/$e ] && continue; C="$(echo ${e:0:1} | tr a-z A-Z)${e:1}"; grep -q "^$C=" batch100/queue.txt && continue; left=1
     if [ ! -s src/words-$e.json ]; then bash batch100/voices.sh $e >> $L 2>&1
