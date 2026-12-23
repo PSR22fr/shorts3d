@@ -1,0 +1,32 @@
+comp Applebrown
+music 106 bouncy
+quiet 1
+0 hundred thud
+0 old tick
+0 looks whoosh 0 -5
+1 walls slam
+1 happened scratch
+1 broke whoosh 0 -5
+2 cells click
+2 rooms slide 0 -5
+3 enzyme click
+3 phenols click
+3 another whoosh 0 -5
+4 up insert
+4 never error
+5 smashes hit2
+6 oxygen click
+6 melanin click
+6 brown slide 0 -5
+7 skin pop
+7 hair pop
+8 rot error
+8 protect insert
+9 stop scratch
+9 down ding
+9 lemon slide 0 -5
+10 air error
+11 barely ding
+12 gross error
+12 scar pop
+12 just slide 0 -5

@@ -1,9 +1,12 @@
 // node tools/check.mjs <episode...>: runs every frame's shot data; finds missing words, props, characters and expressions; prints frames to look at
 import { build } from "esbuild"; import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
+const EST = { name: "est", setup(b) { b.onResolve({ filter: /words-.*\.json$/ }, (a) => { const r = path.resolve(a.resolveDir, a.path); if (fs.existsSync(r)) return; const e = a.path.match(/words-(.*)\.json/)[1], W = []; let t = 0;
+  fs.readFileSync(`episodes/${e}/script.txt`, "utf8").trim().split(/\n/).forEach((l, i) => { for (const w of l.trim().split(/\s+/)) { W.push({ w, s: t, e: t + 0.27, l: i }); t += 0.285; } t += 0.15; });
+  const o = path.resolve(`out/est-${e}.json`); fs.writeFileSync(o, JSON.stringify({ duration: t, words: W })); console.log(e, "(estimated timings, no voice yet)"); return { path: o }; }); } };
 const T = fs.readFileSync("src/lib/toon.ts", "utf8"), EX = new Set([...T.slice(T.indexOf("type ExprV2"), T.indexOf("export type Expr =")).matchAll(/"([a-z_]+)"/g)].map((m) => m[1]));
 for (const e of process.argv.slice(2)) {
   fs.writeFileSync("out/_c.ts", `export { default as ep } from "../src/ep-${e}"; export { ART } from "../src/art"; export { CAST } from "../src/card";`);
-  await build({ entryPoints: ["out/_c.ts"], bundle: true, format: "esm", platform: "node", outfile: `out/_${e}.mjs`, logLevel: "error" });
+  await build({ entryPoints: ["out/_c.ts"], bundle: true, format: "esm", platform: "node", outfile: `out/_${e}.mjs`, logLevel: "error", plugins: [EST] });
   const { ep, ART, CAST } = await import(pathToFileURL(path.resolve(`out/_${e}.mjs`)).href), bad = new Map(); let cards = 0, items = 0;
   for (let f = 0; f < ep.frames; f++) { let S; try { S = ep.shotAt(f); } catch (x) { bad.set(x.message, f); continue; }
     cards = Math.max(cards, S.actors.length); items = Math.max(items, S.items.length);

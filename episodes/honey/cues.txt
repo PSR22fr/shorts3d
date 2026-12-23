@@ -1,0 +1,29 @@
+comp Honey
+music 106 club
+quiet 2
+0 myth click
+0 that whoosh 0 -5
+1 tasted pop
+1 nobody error
+2 crazy slam
+2 lid insert
+2 never tick
+3 eating pop
+4 none pop
+4 honey whoosh 0 -5
+5 dry thud
+5 sucks whoosh 0 -5
+6 hate error
+6 orange whoosh 0 -5
+7 peroxide thud
+7 stomach pop
+7 enzyme slide 0 -5
+8 cuts pop
+10 lid error
+10 spoil slam
+11 sick hit
+11 never pop
+11 carry slide 0 -5
+12 magic ding
+12 rent click
+12 worst whoosh 0 -5

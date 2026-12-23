@@ -1,0 +1,30 @@
+comp Poprocks
+music 102 sneaky
+quiet 1
+0 war hit
+1 pop hit2
+1 crackle slam
+1 what's scratch
+2 hot pop
+2 melted whoosh 0 -5
+3 fizzy pop
+4 really slam
+4 forty click
+5 cools pop
+5 bubbles insert
+5 trapped whoosh 0 -5
+6 cracks thud
+7 waiting slam
+7 angry slam
+8 pop crash
+8 bursts slide 0 -5
+9 hearing pop
+9 candy error
+9 escape slide
+10 burp hit2
+10 stomach error
+10 rumor click
+11 candy pop
+11 phone whoosh 0 -5
+12 exploding thud
+12 relax ding

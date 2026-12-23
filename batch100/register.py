@@ -1,6 +1,6 @@
 """python batch100/register.py : lists every src/ep-*.ts made with the kit in src/batch.ts and in the render workflow"""
-import glob,re
-eps=sorted(re.sub(r".*ep-(.*)\.ts",r"\1",f.replace("\\","/")) for f in glob.glob("src/ep-*.ts") if 'from "./kit"' in open(f,encoding="utf8").read())
+import glob,os,re
+eps=sorted(re.sub(r".*ep-(.*)\.ts",r"\1",f.replace("\\","/")) for f in glob.glob("src/ep-*.ts") if 'from "./kit"' in open(f,encoding="utf8").read() and os.path.exists(f.replace('ep-','words-').replace('.ts','.json')))  # no voice yet = not built, or every render breaks
 open("src/batch.ts","w",encoding="utf8",newline="\n").write("// written by batch100/register.py\n"+"".join(f'import {e} from "./ep-{e}";\n' for e in eps)+"export const BATCH = { "+", ".join(f"{e.capitalize()}: {e}" for e in eps)+" };\n")
 p="src/index.tsx";s=open(p,encoding="utf8").read()
 if "BATCH" not in s:

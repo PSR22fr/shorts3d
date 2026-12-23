@@ -1,0 +1,27 @@
+comp Microwave
+music 110 sneaky
+0 burrito pop
+0 outside whoosh 0 -5
+0 middle slide 0 -5
+1 seasons pop
+2 invisible whoosh 0 -5
+3 hot pop
+3 wiggling slide 0 -5
+4 deep error
+4 inch click
+5 wait tick
+5 crawl slide
+5 heat slide 0 -5
+6 problem slam
+6 pile whoosh
+6 cancel pop
+7 spins ding
+8 slowly slide
+8 wiggle whoosh 0 -5
+9 fix scratch
+9 hole ding
+9 ring slide 0 -5
+10 stir pop
+10 sit whoosh 0 -5
+11 middle ding
+12 ice pop

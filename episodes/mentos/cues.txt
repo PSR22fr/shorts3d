@@ -1,0 +1,24 @@
+comp Mentos
+music 106 bouncy
+quiet 1
+0 volcano thud
+1 chemical pop
+1 fight error
+1 seat scratch
+2 leave slide
+3 anywhere error
+3 rough whoosh 0 -5
+4 smooth ding
+4 stuck insert
+5 holes slam
+5 zoom whoosh 0 -5
+6 seats click
+8 top hit2
+8 push whoosh 0 -5
+9 great ding
+9 clean pop
+9 sticky slide 0 -5
+10 burp hit
+10 mint pop
+10 cola pop
+12 car slam
