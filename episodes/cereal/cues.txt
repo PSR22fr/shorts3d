@@ -15,7 +15,7 @@ music 98 bouncy
 6 hill ding
 6 climbs whoosh 0 -5
 7 stick hit2
-8 edge whoosh
+8 edge pop
 8 stuck slide 0 -5
 9 land slam
 9 bend whoosh 0 -5
