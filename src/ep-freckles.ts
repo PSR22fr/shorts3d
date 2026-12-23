@@ -4,8 +4,8 @@ import { make, LAB } from "./kit";
 const T: [number, number, number, string, number, number, number] = [2.6, 0.75, 0.8, "#c98a4a", 0, 0.37, 0.1];
 export default make(data, { disc: "#ffe0b4" }, { beach: ["timefly_beach"], skin: ["sweat_skin"], lab: LAB, home: ["laugh_room"], snow: ["lips_snow"] }, [
   [["", c => c.room("home").ins().big("frecklef", {}).pop("dirt", "cross")], ["umbrellas", c => c.room("skin").ins().stream("brolly", { a: [-0.7, 1.0], b: [0.7, 1.7], s: 0.4, n: 6, w: 0.6 })]],
-  [["", c => c.room("beach").ins().big("sunevil", {}).pop("drawing", "brush")]],
-  [["", c => c.room("skin").ins().big("pigment", {}).pop("color", "brush")], ["melanin", c => c.room("skin").ins().big("brolly", {}).pop("sun", "sun").pop("blocks", "cross", "l")]],
+  [["", c => c.room("beach").ins().big("sunevil", {}).pop("drawing", "paint5")]],
+  [["", c => c.room("skin").ins().big("pigment", {}).pop("color", "paint5")], ["melanin", c => c.room("skin").ins().big("brolly", {}).pop("sun", "sun").pop("blocks", "cross", "l")]],
   [["", c => c.room("skin").ins().big("pigment", {}).pop("evenly", "tick")], ["tan", c => c.room("beach").close().who("YOU", 0, "smug").pop("tan", "tag", "r", "TAN", 1.2)]],
   [["", c => c.room("skin").ins().big("pigment", { t: "evil", m: "shake" }).hit("hard", 0.7)], ["rest", c => c.room("skin").ins().big("pigment", { t: "sleep" }).pop("anything", "moon")]],
   [["", c => c.room("home").ins().big("frecklef", {}).hit("dots", 0.4)]],

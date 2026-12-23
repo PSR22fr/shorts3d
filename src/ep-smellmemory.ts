@@ -14,7 +14,7 @@ export default make(data, { disc: "#ffe6c4" }, { home: ["grey_home", T], shop: [
   [["", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "point" })], ["before", c => c.room("lab").ins().big("photo", {}).pop("ten", "tag", "t", "BEFORE 10", 1.2)]],
   [["", c => c.room("lab").ins().big("camera5", {}).pop("older", "clock").pop("words", "book", "l")]],
   [["", c => c.room("lab").ins().big("photo", { m: "tilt" }).pop("correct", "q")], ["feel", c => c.room("home").close().who("YOU", 0, "awe").pop("real", "heart")]],
-  [["", c => c.room("hall").ins().big("spray", {}).stream("stinky", { a: [-0.2, 1.6], b: [0.9, 2.1], s: 0.22, t: "nice", n: 5 }).pop("hotels", "bell", "l")]],
+  [["", c => c.room("hall").ins().big("perfume5", {}).stream("stinky", { a: [-0.2, 1.6], b: [0.9, 2.1], s: 0.22, t: "nice", n: 5 }).pop("hotels", "bell", "l")]],
   [["", c => c.room("home").ins().big("pot", {}).stream("steam", { a: [0, 1.6], b: [0, 2.3], s: 0.25, n: 4, w: 0.4 }).pop("careful", "bang")]],
   [["", c => c.room("home").mid().who("TEACH", 0, "relief").pop("eighty", "tag", "t", "80 YEARS", 1.2).pop("remember", "pot")]],
 ]);

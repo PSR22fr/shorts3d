@@ -3,7 +3,7 @@ import data from "./words-flamingo.json";
 import { make, LAB } from "./kit";
 export default make(data, { disc: "#f2d9a8", day: "#ffe0d0" }, { lake: ["lake"], zoo: ["zoo"], belly: ["foodcoma_inside"], lab: LAB, home: ["breath_kitchen"], stage: ["laugh_studio"] }, [
   [["", c => c.mid().big("flam", { t: "pink", y: 1.35, s: 1.9 })], ["grey", c => c.close().big("flam", { t: "grey", y: 1.15, s: 1.3, from: "b" }).pop("grey", "bang").hit("grey", 0.5)]],
-  [["", c => c.close().who("YOU", -0.45, "puzzled").big("flam", { t: "pink", x: 0.45, y: 1.1, s: 1.2 }).pop("painted", "brush", "l")], ["lunch", c => c.ins().big("shrimp", { from: "t" }).pop("did", "tick")]],
+  [["", c => c.close().who("YOU", -0.45, "puzzled").big("flam", { t: "pink", x: 0.45, y: 1.1, s: 1.2 }).pop("painted", "paint5", "l")], ["lunch", c => c.ins().big("shrimp", { from: "t" }).pop("did", "tick")]],
   [["", c => c.mid().big("flam", { t: "pink", x: -0.4, s: 1.6, y: 1.3 }).stream("shrimp", { a: [1.3, 0.8], b: [0.1, 1.2], s: 0.4, n: 4 })], ["shrimp", c => c.ins().stream("shrimp", { a: [-0.7, 1.4], b: [0.7, 1.3], s: 0.45, n: 5, w: 0.4 })]],
   [["", c => c.room("lab").close().who("SCI", -0.4, "smile", { arm: "point" }).big("shrimp", { x: 0.55, s: 0.8 })], ["carrots", c => c.room("lab").ins().big("carrot", { from: "l" }).pop("orange", "star")]],
   [["", c => c.close().big("flam", { t: "pink", rz: Math.PI * 0.92, y: 1.2, s: 1.3, m: "tilt" })], ["strainer", c => c.ins().big("strainer", { m: "tilt" }).stream("drop", { a: [0, 1.2], b: [0, 0.8], s: 0.13, w: 0.5, n: 6 })]],

@@ -7,7 +7,7 @@ export default make(data, { disc: "#e4d4f8" }, { concert: ["ring_concert"], skin
   [["", c => c.room("skin").ins().big("hairarm", { from: "no", m: "shake" }).pop("goosebumps", "q")]],
   [["", c => c.room("snow").mid().who("YOU", 0, "overwhelmed", { m: "shake" }).pop("cold", "flake")], ["scared", c => c.room("home").ins().big("monster", {})], ["neither", c => c.room("home").ins().big("record", { m: "spin" }).pop("neither", "q")]],
   [["", c => c.room("brain").ins().big("brain", {}).pop("next", "q")], ["song", c => c.room("brain").ins().big("brain", { from: "no" }).pop("song", "phones")]],
-  [["", c => c.room("concert").ins().big("speaker5", { m: "shake" }).hit("drops", 1)], ["voice", c => c.room("concert").ins().big("mic", {}).pop("up", "arrowup")], ["quiet", c => c.room("concert").ins().big("mouthshut", {})]],
+  [["", c => c.room("concert").ins().big("speaker5", { m: "shake" }).hit("drops", 1)], ["voice", c => c.room("concert").ins().big("mic", {}).pop("up", "arrowup")], ["quiet", c => c.room("concert").ins().big("hush5", {})]],
   [["", c => c.room("home").ins().big("box", { t: "?" }).pop("surprise", "star")], ["treat", c => c.room("brain").ins().big("dopa", {}).hit("treat", 0.5)]],
   [["", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "point" }).pop("dopamine", "dopa", "r", "", 1.3)], ["food", c => c.room("lab").ins().big("pizza", {}).pop("food", "dopa")]],
   [["", c => c.room("concert").close().who("YOU", 0, "awe").pop("before", "clock")], ["because", c => c.room("concert").mid().crowd(["P0", "P1", "P2", "P3", "P4"], ["joy", "delighted"], "jump", "up", 0.8).pop("coming", "bang")]],

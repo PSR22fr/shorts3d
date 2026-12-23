@@ -1,6 +1,6 @@
 """python batch100/cues.py <ep...> : writes episodes/<ep>/cues.txt from the picture itself, so every sound lands on what is seen"""
 import re,sys,json
-SND={"cross":"error","q":"scratch","bang":"slam","tick":"ding","heart":"ding","star":"ding","medal":"ding","clock":"tick","alarmclock":"alarm","tag":"click","bubble":"boing","sign":"click","lock":"insert","lightning":"crash","fire":"whoosh","phone":"tog","smokealarm":"alarm","snail":"slide","knife":"slide","bell":"ding","door":"thud","dooropen":"slide"}
+SND={"cross":"error","q":"scratch","bang":"slam","tick":"ding","heart":"ding","star":"ding","medal":"ding","clock":"tick","alarmclock":"alarm","tag":"click","bubble":"boing","sign":"click","lock":"insert","lightning":"crash","fire":"whoosh","phone":"tog","smokealarm":"alarm","snail":"slide","knife":"slide","bell":"ding","door":"thud","dooropen":"slide","spin5":"whoosh","bolt":"crash"}
 HIT=["crash","hit","thud","hit2","slam"]; MOOD=["bouncy","sneaky","bouncy","club"]
 for n,e in enumerate(sys.argv[1:]):
     L=[l for l in open(f"src/ep-{e}.ts",encoding="utf8").read().split("\n") if l.startswith("  [[")]

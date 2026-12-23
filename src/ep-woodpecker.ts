@@ -13,7 +13,7 @@ export default make(data, { disc: "#dcebc8" }, { wood: ["jungle"], lab: LAB, mus
   [["", c => c.room("skull").ins().big("woody", { t: "smile" }).pop("saves", "q")], ["tiny", c => c.room("skull").ins().big("brain", { s: 0.3 }).pop("tiny", "tag", "t", "TINY", 1)]],
   [["", c => c.ins().big("ant", { t: "shock", y: 2.4, s: 0.5, to: [0, 0.9], from: "no" })], ["walks", c => c.ins().big("ant", { x: -0.4, to: [0.8, 1.2], from: "no", s: 0.6 }).pop("away", "tick")]],
   [["", c => c.room("lab").mid().big("brain", { x: -0.6, y: 1.4, s: 1.6 }).big("brain", { x: 0.9, y: 0.8, s: 0.3 })], ["hurt", c => c.room("lab").close().who("YOU", 0, "pained", { arm: "chest" }).pop("hurt", "bang")]],
-  [["", c => c.room("lab").ins().big("tongue", {}).pop("long", "bang")], ["wraps", c => c.room("lab").ins().big("woody", { t: "smile" }).pop("wraps", "loop")]],
+  [["", c => c.room("lab").ins().big("tongue", {}).pop("long", "bang")], ["wraps", c => c.room("lab").ins().big("woody", { t: "smile" }).pop("wraps", "spin5")]],
   [["", c => c.room("lab").ins().big("helmet", {}).pop("helmet", "cross")], ["grabbing", c => c.ins().big("bug", { t: "" }).pop("bugs", "tongue")]],
   [["", c => c.ins().big("woody", { t: "sleep" }).pop("tough", "medal", "l", "TOUGH")], ["small", c => c.ins().big("woody", { t: "evil", x: 0.05 * Math.sin(c.f * 1.2), m: "still", from: "no" }).hit("care", 0.5)]],
 ]);

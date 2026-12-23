@@ -5,7 +5,7 @@ const T: [number, number, number, string, number, number, number] = [2.6, 0.75, 
 export default make(data, { disc: "#ddd4f8", day: "#d0d4f4" }, { bed: ["bedside"], dream: ["dream"], hall: ["darkhall"], brain: ["babymem_brain"], lab: LAB, park: ["parkbg"] }, [
   [["", c => c.room("hall").mid().big("monster", { x: -1.1, y: 1.4, s: 1.8, to: [-0.6, 1.4], from: "no" }).who("YOU", 0.7, "terror", { m: "walk" })], ["legs", c => c.room("dream").ins().big("soupleg", {}).hit("soup", 0.6)]],
   [["", c => c.room("dream").close().who("YOU", 0, "vexed").pop("run", "q")]],
-  [["", c => c.room("bed").mid().who("YOU", 0, "sleepy", { m: "lie" })], ["switched", c => c.room("bed").ins().big("switch5", { t: "off" }).pop("off", "leg").hit("off", 0.6)]],
+  [["", c => c.room("bed").mid().who("YOU", 0, "sleepy", { m: "lie" })], ["switched", c => c.room("bed").ins().big("switch5", { t: "off" }).pop("off", "leg5").hit("off", 0.6)]],
   [["", c => c.room("brain").ins().big("brain", { m: "shake" }).pop("orders", "phone", "r", "RUN!")], ["kick", c => c.room("brain").ins().stream("mail", { a: [-0.9, 1.8], b: [0.8, 0.8], s: 0.32, n: 6 })]],
   [["", c => c.room("brain").ins().big("gate", { m: "still" }).stream("mail", { a: [-0.9, 1.6], b: [-0.2, 1.3], s: 0.2, n: 4, z: 1.8 }).hit("blocks", 0.7)]],
   [["", c => c.room("bed").mid().who("YOU", 0, "shock", { m: "lie" }).pop("paralyzed", "lock", "t")], ["good", c => c.room("bed").ins().big("lock", { t: "#3fb56b" }).pop("good", "tick")]],

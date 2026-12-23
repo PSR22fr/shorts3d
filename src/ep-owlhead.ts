@@ -12,7 +12,7 @@ export default make(data, { disc: "#d9ccb8", day: "#c4cdec" }, { night: ["nighty
   [["", c => c.room("neck").ins().big("heatpipes", { m: "shake", s: 0.9 - 0.3 * c.e, from: "no" }).pop("squeeze", "bang")], ["brain", c => c.room("lab").ins().big("brain", { m: "shake" }).pop("brain", "battery")]],
   [["", c => c.ins().big("owl5", {}).pop("fixed", "tick")], ["holes", c => c.room("lab").ins().big("neckbones", { t: "14", m: "still" }).pop("extra", "tag", "l", "BIG HOLES", 1.1)]],
   [["", c => c.room("neck").ins().big("vessel", {}).pop("wider", "tick")], ["tank", c => c.room("neck").ins().big("bathtub", {}).pop("tank", "drop").pop("blood", "redcell", "l")]],
-  [["", c => c.room("lab").ins().big("brain", { m: "pulse" }).pop("fed", "tick")], ["twist", c => c.ins().big("owl5", { t: "tilt" }).pop("twist", "loop")]],
+  [["", c => c.room("lab").ins().big("brain", { m: "pulse" }).pop("fed", "tick")], ["twist", c => c.ins().big("owl5", { t: "tilt" }).pop("twist", "spin5")]],
   [["", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "point" }).pop("seventy", "tag", "r", "270°", 1.3)]],
   [["", c => c.ins().big("record", { m: "spin" }).pop("movie", "cross")]],
   [["", c => c.mid().who("YOU", 0.4, "nervous", { m: "walk" }).big("owl5", { x: -0.8, y: 1.4, s: 1 })], ["back", c => c.low().spot().big("owl5", { s: 1.3, y: 1.4, m: "still" }).pop("feet", "eye")]],

@@ -9,7 +9,7 @@ export default make(data, { disc: "#cfe4fa", day: "#bcd8f4" }, { sea: ["sea"], l
   [["", c => c.room("brain").ins().big("halfbrain", { from: "no", m: "still" }).pop("sleep", "moon", "l").pop("up", "alarmclock")]],
   [["", c => c.ins().big("dolphin5", { t: "half", x: -0.6, to: [0.3, 1.5], from: "no" }).pop("air", "foam")]],
   [["", c => c.ins().big("eye", {}).pop("open", "tick")], ["friends", c => c.mid().big("dolphin5", { x: -0.6, y: 1.8, s: 1.0 }).big("dolphin5", { x: 0.7, y: 1.1, s: 1.0, t: "half" })], ["sharks", c => c.ins().big("shark5", { from: "r" }).hit("sharks", 0.7)]],
-  [["", c => c.room("brain").ins().big("halfbrain", { m: "tilt" }).pop("switch", "loop", "t")]],
+  [["", c => c.room("brain").ins().big("halfbrain", { m: "tilt" }).pop("switch", "spin5", "t")]],
   [["", c => c.ins().big("dolphin5", {}).pop("time", "clock")]],
   [["", c => c.room("lab").mid().who("SCI", -0.8, "awe", { arm: "reach" }).big("dolphin5", { x: 0.5, y: 1.4, s: 1.2 })], ["fifteen", c => c.room("lab").ins().big("medal", { t: "15 DAYS" })]],
   [["", c => c.mid().big("dolphin5", { x: -0.8, y: 1.9, s: 1.3, to: [0.1, 1.8], from: "no" }).big("dolphin5", { x: -0.9, y: 0.9, s: 0.7, to: [0.2, 0.9], from: "no" }).pop("month", "clock", "t")]],

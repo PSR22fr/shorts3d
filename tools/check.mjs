@@ -5,8 +5,8 @@ const EST = { name: "est", setup(b) { b.onResolve({ filter: /words-.*\.json$/ },
   const o = path.resolve(`out/est-${e}.json`); fs.writeFileSync(o, JSON.stringify({ duration: t, words: W })); console.log(e, "(estimated timings, no voice yet)"); return { path: o }; }); } };
 const T = fs.readFileSync("src/lib/toon.ts", "utf8"), EX = new Set([...T.slice(T.indexOf("type ExprV2"), T.indexOf("export type Expr =")).matchAll(/"([a-z_]+)"/g)].map((m) => m[1]));
 for (const e of process.argv.slice(2)) {
-  fs.writeFileSync("out/_c.ts", `export { default as ep } from "../src/ep-${e}"; export { ART } from "../src/art"; export { CAST } from "../src/card";`);
-  await build({ entryPoints: ["out/_c.ts"], bundle: true, format: "esm", platform: "node", outfile: `out/_${e}.mjs`, logLevel: "error", plugins: [EST] });
+  fs.writeFileSync(`out/_c-${e}.ts`, `export { default as ep } from "../src/ep-${e}"; export { ART } from "../src/art"; export { CAST } from "../src/card";`);
+  await build({ entryPoints: [`out/_c-${e}.ts`], bundle: true, format: "esm", platform: "node", outfile: `out/_${e}.mjs`, logLevel: "error", plugins: [EST] });
   const { ep, ART, CAST } = await import(pathToFileURL(path.resolve(`out/_${e}.mjs`)).href), bad = new Map(); let cards = 0, items = 0;
   for (let f = 0; f < ep.frames; f++) { let S; try { S = ep.shotAt(f); } catch (x) { bad.set(x.message, f); continue; }
     cards = Math.max(cards, S.actors.length); items = Math.max(items, S.items.length);

@@ -5,7 +5,7 @@ const T: [number, number, number, string, number, number, number] = [2.6, 0.75, 
 export default make(data, { disc: "#ccc8e4", day: "#bcc4e8" }, { bed: ["bedside"], hall: ["darkhall"], brain: ["babymem_brain"], lab: LAB, dream: ["dream"] }, [
   [["", c => c.room("bed").mid().who("YOU", 0, "shock", { m: "lie" }).pop("can't", "lock", "t")], ["somebody", c => c.room("hall").low().spot().big("shadowman", { s: 1.3, y: 1.4 }).hit("standing", 0.6).alarm()]],
   [["", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "up" }).pop("panic", "cross")], ["called", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "point" }).pop("paralysis", "tag", "t", "SLEEP PARALYSIS", 1.4)]],
-  [["", c => c.room("dream").ins().big("brain", {})], ["switches", c => c.room("brain").ins().big("switch5", { t: "off" }).pop("muscles", "leg").hit("off", 0.4)]],
+  [["", c => c.room("dream").ins().big("brain", {})], ["switches", c => c.room("brain").ins().big("switch5", { t: "off" }).pop("muscles", "leg5").hit("off", 0.4)]],
   [["", c => c.room("brain").ins().big("switch5", {}).pop("on", "tick")]],
   [["", c => c.room("bed").ins().big("eye", {}).pop("first", "alarmclock")], ["body", c => c.room("bed").ins().big("lock", { m: "shake" }).hit("locked", 0.6)]],
   [["", c => c.room("bed").close().who("YOU", 0, "terror")], ["dream", c => c.room("bed").ins().big("dreamcloud", { m: "pulse" }).pop("leaking", "drop")]],
