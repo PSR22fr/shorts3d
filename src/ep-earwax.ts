@@ -10,7 +10,7 @@ export default make(data, { disc: "#ffe6a8" }, { home: ["grey_home", T], ear: ["
   [["", c => c.room("ear").ins().big("bigear", { t: "wax" }).pop("dry", "cactus").pop("dry", "cross", "l")]],
   [["", c => c.room("lab").close().who("SCI", 0, "delighted", { arm: "up" }).pop("clean", "sponge")]],
   [["", c => c.room("ear").ins().big("snail", {}).pop("slowly", "clock")], ["moving", c => c.room("ear").ins().big("walkway", { m: "still" }).big("wax", { x: -0.5, y: 1.55, s: 0.32, z: 1.8, to: [0.5, 1.55], from: "no" })]],
-  [["", c => c.close().who("YOU", 0, "chew")], ["jaw", c => c.room("ear").ins().big("wax", { t: "shock", to: [1.3, 1.2], from: "no" }).pop("out", "dooropen", "l")]],
+  [["", c => c.close().who("YOU", 0, "chew")], ["jaw", c => c.room("ear").ins().big("wax", { t: "shock", to: [0.5, 1.2], from: "no" }).pop("out", "dooropen", "l")]],
   [["", c => c.room("lab").ins().big("swab", { m: "tilt" }).pop("swabs", "q")], ["push", c => c.room("ear").ins().big("plow", { x: 0.7, to: [-0.15, 1.2], from: "no", m: "shake" }).hit("deeper", 0.6)]],
   [["", c => c.room("ear").ins().big("wax", { t: "evil", s: 1.05, m: "pulse" }).pop("plug", "tag", "t", "PLUG", 1)], ["doctors", c => c.room("doc").close().who("SCI", 0, "stern", { arm: "point" }).pop("don't", "swab").pop("inside", "cross", "l")]],
   [["", c => c.room("lab").ins().big("dna", {}).pop("gene", "tag", "t", "1 GENE", 1)], ["wet", c => c.room("lab").ins().big("wax", { x: -0.27, s: 0.55 }).big("wax", { t: "dry", x: 0.27, s: 0.55 })]],

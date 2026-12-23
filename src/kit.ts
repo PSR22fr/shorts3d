@@ -29,7 +29,7 @@ export class C {
     this.d.put(kind, [X + sx, y, z], F, { s: o.s } as never); return this;
   }
   /** a crowd in two rows behind the lead */
-  crowd(kinds: string[], e: string[], m?: Who["m"], arm?: string, z = 0.5) { kinds.forEach((k, i) => { const n = kinds.length, x = lerp(-2, 2, n > 1 ? i / (n - 1) : 0.5); this.who(k, Math.abs(x) < 0.45 ? x + 0.5 : x, e[i % e.length], { z: z - (i % 2) * 0.5, m, arm }); }); return this; }
+  crowd(kinds: string[], e: string[], m?: Who["m"], arm?: string, z = 0.5) { kinds.forEach((k, i) => { const n = kinds.length, w = n > 4 ? 2 : (this.mode === "close" ? 0.6 : this.mode === "mid" ? [0, 0, 0.7, 0.95, 1.35][n] : 2), x = lerp(-w, w, n > 1 ? i / (n - 1) : 0.5); this.who(k, n > 3 && Math.abs(x) < 0.45 ? x + 0.5 : x, e[i % e.length], { z: z - (i % 2) * 0.5, m, arm }); }); return this; }
   /** a big prop with an entrance and living motion */
   big(k: string, o: Big = {}) {
     const { f } = this, m = o.m ?? "bob", en = o.from ?? "pop", q = back(this.k / 9), r = 1 - ease((this.k + 3) / 10), s = o.s ?? 0.95, x0 = this.cx + (o.x ?? 0), y0 = o.y ?? 1.25;
@@ -41,7 +41,7 @@ export class C {
   /** a small prop that pops up on a word: r/l = beside, t = above; add a digit to stack them */
   pop(word: string, k: string, side = "r", t?: string, s?: number, dly = 0) {
     const P = { ins: [0.6, 1.76, 1.75, 0.28], close: [0.6, 1.82, 1.7, 0.5], mid: [0.9, 2.3, 1.4, 0.66], crane: [1.1, 2.7, 1.2, 0.8] }[this.mode], n = Number(side[1] ?? 0), sg = side[0] === "l" ? -1 : side[0] === "t" ? 0 : 1, z = (s ?? 1) * P[3] * (/^(bubble|tag|sign)$/.test(k) ? 1.55 : 1);
-    this.d.pop(this.w(word) + dly, k, [this.cx + sg * P[0], P[1] - n * P[3] * 1.15 + (sg ? 0 : this.mode === "close" ? 0.34 : 0.12), P[2]], z, t); return this;
+    this.d.pop(this.w(word) + dly, k, [this.cx + sg * P[0], P[1] - n * P[3] * 1.15 + (sg ? (this.mode === "close" && /^(tag|sign)$/.test(k) ? 0.3 : 0) : this.mode === "close" ? 0.34 : 0.12), P[2]], z, t); return this;
   }
   /** props flowing along a line, for ever */
   stream(k: string, o: Stream) { const n = o.n ?? 5; for (let i = 0; i < n; i++) { const q = (((this.f * (o.sp ?? 0.03) + i / n) % 1) + 1) % 1, fd = Math.min(1, q * 6, (1 - q) * 6), j = Math.sin(i * 2.4 + 0.4) * Math.min(o.w ?? 0.15, this.mode === "ins" ? 0.4 : 9); this.d.it(k, [this.cx + lerp(o.a[0], o.b[0], q) + j, lerp(o.a[1], o.b[1], q) + j * 0.6, o.z ?? 1.72], (o.s ?? 0.16) * fd, o.spin ? this.f * 0.1 + i : Math.sin(this.f * 0.15 + i) * 0.2, o.t); } return this; }
