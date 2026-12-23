@@ -1,0 +1,25 @@
+comp Flamingo
+music 98 sneaky
+0 grey crash
+1 painted pop
+1 did ding
+1 lunch whoosh 0 -5
+2 shrimp slide 0 -5
+3 orange ding
+3 carrots whoosh 0 -5
+4 strainer slide 0 -5
+5 feathers ding
+6 years tick
+7 away pop
+7 pale slide 0 -5
+7 zoos whoosh 0 -5
+8 healthy ding
+8 good pop
+9 makeup ding
+9 feathers ding
+9 rub whoosh 0 -5
+10 you scratch
+10 orange pop
+10 eat whoosh 0 -5
+11 eat pop
+12 better whoosh 0 -5

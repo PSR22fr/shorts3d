@@ -1,0 +1,32 @@
+comp Dessert
+music 106 bouncy
+quiet 1
+0 cake pop
+0 somebody slide 0 -5
+1 room pop
+1 how scratch
+2 stomach error
+2 acts pop
+2 brain slide 0 -5
+3 bite pop
+3 little pop
+4 full boing
+4 done slide 0 -5
+5 not error
+5 pasta pop
+5 just slide 0 -5
+6 reset slam
+6 sweet ding
+6 new ding
+7 relax pop
+8 give thud
+8 full boing
+8 sugar pop
+9 healthy ding
+9 vitamins click
+9 different whoosh 0 -5
+10 lose slam
+11 greedy error
+11 real ding
+11 dessert pop
+12 head pop

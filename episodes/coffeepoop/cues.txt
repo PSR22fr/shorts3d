@@ -1,0 +1,30 @@
+comp Coffeepoop
+music 106 bouncy
+quiet 3
+0 now thud
+0 bathroom slam
+1 you error
+1 ten click
+1 study whoosh 0 -5
+2 four hit
+2 minutes pop
+2 kick whoosh 0 -5
+3 stomach pop
+3 how scratch
+4 message whoosh 0 -5
+5 space slam
+5 clear slide 0 -5
+6 squeeze hit
+6 pipe click
+6 gets slide 0 -5
+7 whole click
+7 much slide 0 -5
+8 caffeine crash
+8 does slam
+8 decaf whoosh 0 -5
+9 sure scratch
+9 scientists whoosh 0 -5
+10 mornings pop
+10 do pop
+10 colon slide 0 -5
+12 everybody crash

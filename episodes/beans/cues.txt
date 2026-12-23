@@ -1,0 +1,28 @@
+comp Beans
+music 102 sneaky
+0 trumpet hit
+1 don't error
+1 living slam
+1 something whoosh 0 -5
+2 cut error
+2 tool pop
+2 can't slide 0 -5
+3 untouched slide 0 -5
+4 trillions whoosh 0 -5
+5 pizza pop
+5 free click
+6 gas slide 0 -5
+7 smell error
+8 sulfur click
+8 percent click
+8 less whoosh 0 -5
+9 exit crash
+9 know slide
+10 less error
+10 overnight tick
+10 soak slide 0 -5
+11 up ding
+11 weeks ding
+11 gassy pop
+12 thanks boing
+12 trillion whoosh 0 -5

@@ -1,0 +1,29 @@
+comp Papercut
+music 110 bouncy
+0 bike hit2
+0 done slam
+0 walked slide 0 -5
+1 hurt crash
+2 nerve slide 0 -5
+2 arm whoosh 0 -5
+3 saw hit
+3 zoom whoosh 0 -5
+4 rips slam
+4 clean error
+5 nerves slam
+5 bleeds error
+6 scab error
+6 nerves whoosh 0 -5
+7 opening slam
+7 everything tog
+7 again pop
+8 paper pop
+8 worst pop
+9 can't error
+9 bends error
+9 thin slide 0 -5
+10 magazine thud
+11 brave ding
+11 bandage whoosh 0 -5
+12 teacher pop
+12 dangerous pop

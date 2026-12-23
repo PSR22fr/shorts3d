@@ -4,6 +4,8 @@ import { ART2 } from "./art2";
 import { ART3 } from "./art3";
 import { SETS } from "./sets";
 import { ART4 } from "./art4";
+import { ART5 } from "./art5";
+import { SETS5 } from "./sets5";
 const chilli = (x: X, c: string) => { x.beginPath(); x.moveTo(170, 120); x.bezierCurveTo(330, 70, 400, 190, 350, 320); x.bezierCurveTo(320, 410, 230, 450, 130, 470); x.bezierCurveTo(210, 390, 200, 330, 170, 260); x.bezierCurveTo(150, 210, 140, 150, 170, 120); fs(x, c); x.beginPath(); x.moveTo(165, 135); x.quadraticCurveTo(250, 160, 330, 120); x.quadraticCurveTo(290, 70, 240, 80); x.quadraticCurveTo(240, 40, 280, 20); x.lineTo(245, 12); x.quadraticCurveTo(200, 40, 205, 85); x.quadraticCurveTo(170, 95, 165, 135); fs(x, "#3fa65a"); };
 const bird = (x: X) => { poly(x, [90, 300, 20, 250, 30, 340], "#2f7fd0"); ell(x, 240, 290, 160, 120, "#4aa3ee"); ell(x, 350, 190, 85, 80, "#4aa3ee"); poly(x, [425, 170, 500, 200, 425, 225], "#ffb52e"); dot(x, 370, 175, 14); ell(x, 210, 290, 85, 55, "#2f7fd0", 0.4); line(x, [210, 405, 200, 470], 11); line(x, [270, 405, 275, 470], 11); };
 const door = (x: X, open: boolean) => { box(x, 110, 20, 292, 480, 14, "#7b4527"); x.beginPath(); x.rect(145, 55, 222, 445); fs(x, open ? "#2c1b3d" : "#e08a3c"); if (open) poly(x, [145, 55, 60, 95, 60, 500, 145, 500], "#e08a3c"); else { box(x, 180, 95, 152, 150, 10, "#c9702a"); box(x, 180, 285, 152, 170, 10, "#c9702a"); dot(x, 340, 275, 14, "#ffd23d"); } };
@@ -13,6 +15,8 @@ export const ART: Record<string, (x: X, t: string) => void> = {
   ...ART3,
   ...SETS,
   ...ART4,
+  ...ART5,
+  ...SETS5,
   bubble: (x, t) => { x.beginPath(); x.roundRect(20, 120, 472, 210, 90); fs(x, "#fff"); x.beginPath(); x.moveTo(215, 325); x.lineTo(240, 420); x.lineTo(300, 325); fs(x, "#fff"); x.fillStyle = "#fff"; x.fillRect(212, 300, 92, 22); words(x, t, 256, 224, 400, 96); },
   sign: (x, t) => { box(x, 16, 150, 480, 212, 26, "#fff3dc"); words(x, t, 256, 256, 430, 92); },
   tag: (x, t) => { box(x, 16, 150, 480, 212, 26, "#ffd23d"); words(x, t, 256, 256, 430, 110); },

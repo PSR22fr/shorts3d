@@ -1,0 +1,26 @@
+comp Flyswat
+music 110 bouncy
+0 swing hit2
+0 miss:1 error
+1 slow slide
+1 motion slide
+1 fly whoosh 0 -5
+2 sixty click
+2 steady pop
+2 eyes slide 0 -5
+3 hundred click
+3 every whoosh 0 -5
+4 honey slide 0 -5
+5 sneak boing
+6 worse slam
+6 where pop
+6 coming pop
+7 jumps thud
+7 position pop
+8 second slam
+8 tenth click
+9 win ding
+9 don't slide 0 -5
+10 jump hit
+11 leave whoosh 0 -5
+12 won ding

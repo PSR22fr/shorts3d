@@ -1,0 +1,29 @@
+comp Knead
+music 98 club
+quiet 2
+0 biscuits pop
+1 ouch hit
+1 claws pop
+2 going scratch
+3 milk pop
+3 push whoosh 0 -5
+4 warm pop
+4 safe ding
+4 full pop
+5 mom click
+5 lap whoosh 0 -5
+6 paws slide 0 -5
+7 mine hit2
+8 can't pop
+8 can slam
+8 other whoosh 0 -5
+9 wild pop
+9 bed pop
+10 love ding
+10 safe slide 0 -5
+11 claws pop
+11 mad error
+11 lap ding
+12 property crash
+12 congratulations ding
+12 mom click

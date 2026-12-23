@@ -1,0 +1,29 @@
+comp Pizzaburn
+music 106 sneaky
+quiet 2
+0 hot pop
+0 anyway pop
+0 know whoosh 0 -5
+1 roof slam
+1 goes whoosh
+1 mouth slide 0 -5
+2 spot scratch
+3 bone hit
+3 thin click
+3 skin slide 0 -5
+4 cools pop
+4 crust slide 0 -5
+5 trap hit
+5 safe pop
+6 water pop
+6 holds whoosh 0 -5
+7 lava crash
+7 same tick
+8 sticks thud
+8 cooking slide 0 -5
+9 can't insert
+10 fast ding
+10 week ding
+11 five whoosh 0 -5
+12 does hit2
+12 won't error

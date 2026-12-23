@@ -1,0 +1,29 @@
+comp Birdwire
+music 102 bouncy
+quiet 2
+0 kill slam
+0 bird slide 0 -5
+1 magic ding
+1 feet pop
+1 nope error
+2 go scratch
+2 somewhere slide 0 -5
+3 big click
+3 small click
+4 push click
+5 pointless error
+5 easier ding
+5 metal whoosh 0 -5
+7 touches thud
+7 changes slam
+7 everything whoosh 0 -5
+8 zap slam
+9 wires slam
+9 wings slide 0 -5
+10 covers insert
+10 apart ding
+11 never hit2
+11 ground pop
+11 line crash
+12 special ding
+12 minding whoosh 0 -5

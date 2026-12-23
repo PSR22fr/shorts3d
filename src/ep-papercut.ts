@@ -1,0 +1,18 @@
+// Why paper cuts hurt so much
+import data from "./words-papercut.json";
+import { make, LAB } from "./kit";
+export default make(data, { disc: "#f2dcc0" }, { road: ["carsick_road"], desk: ["knuckles_exam", [2.6, 0.75, 0.8, "#c98a4a", 0, 0.37, 0.1]], skin: ["bruise_skin"], lab: LAB, bath: ["grey_bath"], class: ["classwall"] }, [
+  [["", c => c.mid().who("YOU", -0.6, "dazed", { m: "sit" }).big("bike", { x: 0.7, y: 0.8, s: 1.2, rz: 0.8, from: "t" }).hit("bike", 0.7)], ["walked", c => c.mid().who("YOU", -0.9, "cool", { m: "walk", to: 0.6 })], ["tiny", c => c.room("desk").ins().big("sheet", { from: "l" })], ["you're", c => c.room("desk").close().who("YOU", 0, "terror", { m: "shake" }).pop("done", "finger", "r", "cut", 1.4).hit("done", 0.9)]],
+  [["", c => c.room("lab").ins().big("lens", {}).big("finger", { x: -0.09, y: 1.33, s: 0.42, z: 1.75, t: "cut" })], ["hurt", c => c.room("desk").close().who("YOU", 0, "cry").pop("hurt", "lightning")]],
+  [["", c => c.room("skin").ins().big("finger", { from: "b" })], ["nerve", c => c.room("skin").ins().big("finger", { from: "no" }).stream("spark", { a: [0, 0.9], b: [0, 1.9], s: 0.15, w: 0.45, n: 9, t: "shock" })], ["arm", c => c.room("lab").close().who("YOU", 0, "neutral", { arm: "up" }).stream("spark", { a: [0.5, 1.0], b: [0.5, 1.6], s: 0.14, n: 2 })]],
+  [["", c => c.room("desk").ins().big("sheet", { t: "smile" })], ["zoom", c => c.room("lab").ins().big("lens", { t: "saw" })], ["saw", c => c.room("lab").ins().big("sawedge", { from: "b", m: "shake" }).hit("saw", 0.7)]],
+  [["", c => c.room("lab").ins().big("knife", {}).pop("clean", "cross")], ["rips", c => c.room("skin").ins().big("finger", { t: "cut", m: "shake" }).pop("rips", "sheet", "r", "evil", 1.5).hit("rips", 0.8)]],
+  [["", c => c.room("skin").ins().big("finger", { t: "cut" })], ["nerves", c => c.room("skin").ins().big("finger", { t: "open", from: "no", m: "shake" }).pop("nerves", "bang")], ["bleeds", c => c.room("skin").ins().big("raindrop", { t: "meh", s: 0.35 }).pop("bleeds", "cross")]],
+  [["", c => c.room("skin").ins().big("finger", { t: "cut" }).pop("scab", "cross")], ["nerves", c => c.room("skin").ins().big("finger", { t: "open", from: "no", m: "shake" }).stream("breath", { a: [-0.8, 1.4], b: [0.8, 1.3], s: 0.3, n: 4 })]],
+  [["", c => c.room("desk").close().who("YOU", 0, "determined", { arm: "point" }).pop("everything", "phone", "r", "TAP")], ["keeps", c => c.room("desk").close().who("YOU", 0, "yell", { m: "shake" }).pop("again", "finger", "r", "open", 1.4).hit("opening", 0.6)]],
+  [["", c => c.room("lab").mid().who("SCI", -0.5, "plotting", { arm: "point" }).who("B", 0.5, "nervous").pop("paper", "sheet", "r", "evil").pop("worst", "magazine", "l")]],
+  [["", c => c.room("lab").ins().big("book", { m: "tilt" }).pop("can't", "cross")], ["thin", c => c.room("lab").ins().big("sheet", { t: "sleep", m: "tilt", rz: 0.5 }).pop("bends", "cross")]],
+  [["", c => c.room("lab").ins().big("tag", { t: "MOST|WANTED", y: 1.75, s: 0.7 }).big("magazine", { y: 1.1, s: 0.75, z: 1.65 })], ["magazine", c => c.room("lab").ins().big("magazine", { from: "no", m: "shake" }).hit("magazine", 0.6)]],
+  [["", c => c.room("bath").ins().big("finger", { t: "cut" }).stream("drop", { a: [0, 2.2], b: [0, 1.2], s: 0.18, w: 0.4, n: 6 })], ["bandage", c => c.room("bath").ins().big("finger", { t: "bandage", from: "no", m: "pulse" }).pop("brave", "medal", "r", "#1")]],
+  [["", c => c.room("class").mid().who("TEACH", 0.7, "unimpressed", { arm: "fold" }).who("YOU", -0.6, "sad", { arm: "up" }).pop("teacher", "finger", "l", "bandage")], ["dangerous", c => c.room("class").close().who("YOU", 0, "slygrin").pop("dangerous", "sheet", "r", "evil", 1.4)]],
+]);

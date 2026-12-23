@@ -1,0 +1,28 @@
+comp Poolsmell
+music 110 club
+0 strong pop
+0 doesn't error
+1 peed slam
+2 clean ding
+2 smells pop
+2 all ding
+3 kills hit
+3 chlorine ding
+4 stuck hit2
+4 new slam
+5 chloramines click
+5 smell slide 0 -5
+6 red pop
+7 water slam
+7 gross whoosh 0 -5
+8 liters thud
+8 pee pop
+8 scientists whoosh 0 -5
+10 busy insert
+10 germs slam
+10 it's whoosh 0 -5
+11 easy ding
+11 shower tick
+11 toilet ding
+12 clean pop
+12 keep slide 0 -5

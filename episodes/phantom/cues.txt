@@ -1,0 +1,31 @@
+comp Phantom
+music 114 club
+quiet 2
+0 buzzes slam
+0 grab tog
+0 nothing tog
+1 table thud
+1 text error
+1 call error
+2 buzzed scratch
+3 ten click
+4 brain slam
+4 phantom click
+4 phone whoosh 0 -5
+5 muscle whoosh 0 -5
+5 jeans slide 0 -5
+6 away pop
+7 buzz tog
+7 matters ding
+8 guard pop
+8 that boing
+8 asking slide 0 -5
+9 message slam
+10 alarm hit
+10 toast alarm
+11 vibrate error
+11 somewhere pop
+11 keep whoosh 0 -5
+12 nobody tog
+12 misses ding
+12 leg slide 0 -5

@@ -1,0 +1,18 @@
+// Why coffee makes you poop
+import data from "./words-coffeepoop.json";
+import { make, LAB } from "./kit";
+export default make(data, { disc: "#f0dcc4" }, { home: ["grey_home", [2.6, 0.75, 0.8, "#c98a4a", 0, 0.37, 0.1]], bath: ["grey_bath"], belly: ["foodcoma_inside"], lab: LAB, cafe: ["blush_cafe"], bed: ["ring_room"], office: ["twitch_room"] }, [
+  [["", c => c.close().who("YOU", -0.3, "content").big("mug", { x: 0.6, y: 1.3, s: 0.9 })], ["bathroom", c => c.room("home").mid().who("YOU", -1.2, "alarmed", { m: "walk", to: 1.4 }).pop("bathroom", "bang")], ["now", c => c.room("bath").close().who("YOU", -0.4, "terror", { m: "shake" }).big("toilet", { x: 0.6, y: 0.65, s: 1.1, from: "r", m: "still" }).hit("now", 0.8)]],
+  [["", c => c.room("cafe").close().who("YOU", 0, "sheepish").pop("you", "cross")], ["study", c => { c.room("cafe").mid(); ["GRN", "RED", "T", "P1", "P2", "W", "DJ", "P3", "P4", "P0"].forEach((k, i) => c.who(k, -1.3 + (i % 5) * 0.65, i < 3 ? "alarmed" : "content", { z: i < 5 ? 1.1 : 0.2, m: i < 3 ? "shake" : undefined })); return c.pop("ten", "tag", "t", "3 IN 10", 1.1); }]],
+  [["", c => c.room("office").close().who("YOU", 0, "nervous")], ["kick", c => c.room("office").ins().big("clock", { t: "4 MIN", m: "shake" }).hit("four", 0.5).pop("minutes", "mug", "r")]],
+  [["", c => c.room("belly").ins().big("belly", { t: "0.4" }).pop("stomach", "mug")], ["how", c => c.room("lab").close().who("SCI", 0, "thinking", { arm: "shrug" }).pop("how", "q")]],
+  [["", c => c.room("belly").ins().big("belly", { t: "0.4", from: "no" }).stream("drop", { a: [0, 2.2], b: [0, 1.5], s: 0.18, n: 3 })], ["message", c => c.room("belly").ins().big("mail", { m: "tilt", from: "t", to: [0, 1.0] })]],
+  [["", c => c.room("belly").ins().big("note5", { t: "NEW STUFF" })], ["clear", c => c.room("belly").ins().big("note5", { t: "MAKE|SPACE!", from: "no", m: "shake" }).pop("space", "bang")]],
+  [["", c => c.room("belly").ins().big("colon", {}).pop("pipe", "tag", "t", "COLON", 0.9)], ["gets", c => c.room("belly").ins().big("colon", { from: "no" }).big("mail", { y: 1.3, s: 0.35, z: 1.85, from: "t" })], ["starts", c => c.room("belly").ins().big("colon", { t: "go", from: "no", m: "shake" }).hit("squeeze", 0.7)]],
+  [["", c => c.room("lab").mid().who("SCI", -0.6, "smile", { arm: "point" }).big("colon", { t: "go", x: 0.6, y: 1.5, s: 1.3, m: "shake" })], ["much", c => c.room("lab").ins().big("mug", { x: -0.28, s: 0.5 }).big("sandwich", { x: 0.28, s: 0.5 }).pop("whole", "tag", "t", "SAME!", 0.9)]],
+  [["", c => c.room("cafe").close().who("YOU", 0, "thinking").pop("caffeine", "lightning")], ["decaf", c => c.room("cafe").ins().big("mug", { t: "DECAF", from: "l" }).pop("does", "bang")], ["bit", c => c.room("belly").ins().big("colon", { t: "go", m: "still" })]],
+  [["", c => c.room("lab").ins().big("mug", { t: "???" })], ["scientists", c => c.room("lab").mid().who("SCI", -0.5, "confused", { arm: "shrug" }).who("B", 0.6, "puzzled", { arm: "chest" }).pop("sure", "q", "r").pop("what", "q", "l")]],
+  [["", c => c.room("bed").close().who("YOU", 0, "sleepy", { arm: "up" }).pop("mornings", "sun")], ["colon", c => c.room("belly").ins().big("colon", { m: "still" })], ["wakes", c => c.room("belly").ins().big("colon", { t: "go", from: "no", m: "pulse" }).pop("do", "sun")]],
+  [["", c => c.room("home").close().who("YOU", -0.3, "smile").big("mug", { x: 0.6, y: 1.3, s: 0.9 })]],
+  [["", c => c.room("belly").ins().big("colon", { t: "go", x: -0.26, s: 0.55, m: "shake" }).big("poop", { x: 0.28, s: 0.5, y: 1.2 })], ["everybody", c => c.room("belly").ins().stream("poop", { a: [0, 0.7], b: [0, 2.0], s: 0.35, n: 6, w: 0.45, sp: 0.04 }).pop("everybody", "bell", "t").hit("everybody", 0.6)]],
+]);

@@ -1,0 +1,29 @@
+comp Petrichor
+music 102 bouncy
+quiet 1
+0 weeks pop
+0 amazing ding
+0 then slide 0 -5
+1 doesn't pop
+1 anything error
+1 what scratch
+2 burps slam
+2 seriously slide 0 -5
+3 geosmin click
+3 plants whoosh 0 -5
+3 tiny slide 0 -5
+4 lands slam
+4 bubbles slam
+4 traps whoosh 0 -5
+5 pop hit
+5 soda slide 0 -5
+7 before pop
+7 you pop
+8 good ding
+9 geosmin click
+9 pools pop
+9 two slide 0 -5
+10 water pop
+10 smell slide 0 -5
+11 petrichor ding
+12 burps slam

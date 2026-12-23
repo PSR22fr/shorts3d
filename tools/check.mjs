@@ -7,7 +7,7 @@ for (const e of process.argv.slice(2)) {
   const { ep, ART, CAST } = await import(pathToFileURL(path.resolve(`out/_${e}.mjs`)).href), bad = new Map(); let cards = 0, items = 0;
   for (let f = 0; f < ep.frames; f++) { let S; try { S = ep.shotAt(f); } catch (x) { bad.set(x.message, f); continue; }
     cards = Math.max(cards, S.actors.length); items = Math.max(items, S.items.length);
-    for (const i of [...S.items, ...(S.screen?.pics ?? [])]) if (!ART[i.k]) bad.set("art " + i.k, f);
+    for (const i of [...S.items, ...(S.screen?.pics ?? [])]) { if (/^(tag|sign|bubble)$/.test(i.k) && !i.t) bad.set("blank " + i.k, f); if (!ART[i.k]) bad.set("art " + i.k, f); }
     for (const a of [...S.actors, ...(S.screen?.men ?? [])]) { if (!CAST[a.kind]) bad.set("cast " + a.kind, f); if (a.o.expr && !EX.has(a.o.expr)) bad.set("expr " + a.o.expr, f); for (const v of [a.x, a.y, a.z ?? 0]) if (!Number.isFinite(v)) bad.set("NaN", f); } }
   const L = []; for (const w of ep.words) if (L[w.l] === undefined) L[w.l] = Math.round(w.s * 30); L.push(ep.frames);
   console.log(e, "frames", ep.frames, "cards", cards, "items", items, bad.size ? [...bad] : "ok"); console.log(L.slice(0, -1).map((a, i) => Math.round(a + (L[i + 1] - a) * 0.8)).join(","));

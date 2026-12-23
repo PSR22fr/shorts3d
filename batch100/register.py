@@ -1,0 +1,9 @@
+"""python batch100/register.py : lists every src/ep-*.ts made with the kit in src/batch.ts and in the render workflow"""
+import glob,re
+eps=sorted(re.sub(r".*ep-(.*)\.ts",r"\1",f.replace("\\","/")) for f in glob.glob("src/ep-*.ts") if 'from "./kit"' in open(f,encoding="utf8").read())
+open("src/batch.ts","w",encoding="utf8",newline="\n").write("// written by batch100/register.py\n"+"".join(f'import {e} from "./ep-{e}";\n' for e in eps)+"export const BATCH = { "+", ".join(f"{e.capitalize()}: {e}" for e in eps)+" };\n")
+p="src/index.tsx";s=open(p,encoding="utf8").read()
+if "BATCH" not in s:
+    s=s.replace('import earpop from "./ep-earpop";\n','import earpop from "./ep-earpop";\nimport { BATCH } from "./batch";\n').replace("  Earpop: staged(earpop),\n","  Earpop: staged(earpop),\n  ...Object.fromEntries(Object.entries(BATCH).map(([k, e]) => [k, staged(e)])),\n"); open(p,"w",encoding="utf8",newline="\n").write(s)
+p=".github/workflows/render.yml";s=open(p,encoding="utf8").read();m=re.search(r"options: \[(.*?)\]",s);o=m[1].split(", ");o+=[e.capitalize() for e in eps if e.capitalize() not in o]
+open(p,"w",encoding="utf8",newline="\n").write(s.replace(m[0],"options: ["+", ".join(o)+"]")); print(len(eps),"registered")

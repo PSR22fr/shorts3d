@@ -1,0 +1,23 @@
+comp Cereal
+music 98 bouncy
+0 hugging ding
+0 loops slide 0 -5
+1 pushed error
+1 other ding
+1 find slide 0 -5
+2 effect ding
+2 cheerios whoosh 0 -5
+3 skin click
+3 stretchy slide 0 -5
+4 hill slam
+5 light pop
+5 float slide 0 -5
+6 hill ding
+6 climbs whoosh 0 -5
+7 stick hit2
+8 edge pop
+8 stuck slide 0 -5
+9 land slam
+9 bend whoosh 0 -5
+10 lonely error
+11 together ding

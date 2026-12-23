@@ -1,0 +1,29 @@
+comp Nostril
+music 114 club
+0 blocked error
+0 nose whoosh 0 -5
+1 other crash
+1 over pop
+1 now whoosh 0 -5
+2 broken error
+2 turns tick
+2 taking slide 0 -5
+3 balloons whoosh 0 -5
+4 other slide 0 -5
+5 cycle click
+5 swap whoosh 0 -5
+6 completely hit
+6 cold pop
+6 everything slide 0 -5
+7 why scratch
+7 dries pop
+8 rests whoosh 0 -5
+8 works slide 0 -5
+9 smell pop
+9 slow slide
+9 fast whoosh 0 -5
+10 fills pop
+11 top ding
+12 lazy error
+12 job ding
+12 it's whoosh 0 -5

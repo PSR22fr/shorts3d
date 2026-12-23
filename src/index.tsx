@@ -66,6 +66,7 @@ import headrush from "./ep-headrush";
 import jerk from "./ep-jerk";
 import knuckles from "./ep-knuckles";
 import earpop from "./ep-earpop";
+import { BATCH } from "./batch";
 
 const staged = (e: { world: Episode["world"]; shotAt: Episode["shotAt"]; words: Episode["words"]; phrases: Episode["phrases"]; frames: number }) => ({ frames: e.frames, ep: { ...e, lift: 120, capTop: 1390 } });
 
@@ -133,6 +134,7 @@ const EPISODES: Record<string, { ep: Episode; frames: number }> = {
   Jerk: staged(jerk),
   Knuckles: staged(knuckles),
   Earpop: staged(earpop),
+  ...Object.fromEntries(Object.entries(BATCH).map(([k, e]) => [k, staged(e)])),
 };
 const VIDEO = Object.fromEntries(Object.entries(EPISODES).map(([id, { ep }]) => [id, () => <Video ep={ep} />]));
 

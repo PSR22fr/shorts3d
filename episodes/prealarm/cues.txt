@@ -1,0 +1,31 @@
+comp Prealarm
+music 106 bouncy
+quiet 1
+0 nine thud
+0 open whoosh 0 -5
+0 six slide 0 -5
+1 know scratch
+2 thousand click
+2 twenty whoosh 0 -5
+3 time pop
+4 pattern ding
+4 clock whoosh 0 -5
+5 warming whoosh
+5 climbs pop
+5 hormones click
+6 woken slide 0 -5
+7 climbing slam
+7 themselves ding
+7 hormones whoosh 0 -5
+8 surprise hit2
+8 all error
+8 early slide 0 -5
+9 asleep pop
+10 mornings alarm
+10 didn't error
+10 forget slide 0 -5
+11 often ding
+11 weekends ding
+11 bedtime whoosh 0 -5
+12 late hit2
+12 job scratch

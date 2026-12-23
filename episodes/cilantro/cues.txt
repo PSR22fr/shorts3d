@@ -1,0 +1,34 @@
+comp Cilantro
+music 98 bouncy
+quiet 3
+0 soap crash
+0 bite pop
+1 picky error
+1 different ding
+1 nose whoosh 0 -5
+2 aldehydes click
+2 molecules slide 0 -5
+3 what scratch
+3 bugs pop
+3 soap slide 0 -5
+4 chew pop
+4 smell slide 0 -5
+4 throat whoosh 0 -5
+5 smell scratch
+5 each slide 0 -5
+6 soapy hit
+6 catching slide 0 -5
+7 dna pop
+8 change slam
+8 tiny whoosh 0 -5
+8 sensor slide 0 -5
+9 dinner pop
+9 bath pop
+10 genes pop
+10 eating pop
+10 hate ding
+11 crush hit2
+11 taco pop
+11 soapy error
+12 no boing
+12 dna pop

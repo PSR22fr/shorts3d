@@ -1,0 +1,30 @@
+comp Toothpaste
+music 114 club
+0 betrayal slam
+0 teeth pop
+0 grab slide 0 -5
+1 fine ding
+1 hacked click
+2 sls click
+2 foam whoosh 0 -5
+3 sweet slide 0 -5
+3 bitter whoosh 0 -5
+4 rude slam
+5 missing scratch
+5 down slide 0 -5
+5 sugar whoosh 0 -5
+6 washes slide 0 -5
+6 quiet whoosh 0 -5
+7 screaming crash
+7 bitter whoosh 0 -5
+8 bitter pop
+9 off ding
+9 minutes pop
+9 give whoosh 0 -5
+10 hurt slam
+10 flip error
+10 juice whoosh 0 -5
+11 morning pop
+11 pick pop
+12 teeth ding
+12 breakfast ding

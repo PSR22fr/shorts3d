@@ -1,0 +1,27 @@
+comp Garlic
+music 102 bouncy
+0 garlic:1 hit
+0 twice pop
+0 still slide 0 -5
+1 blood slam
+1 anymore error
+1 it's slide 0 -5
+2 crush hit
+2 makes slide 0 -5
+3 away ding
+4 survivor ding
+4 fast error
+4 body whoosh 0 -5
+5 tour click
+6 hops whoosh 0 -5
+6 breathe slide 0 -5
+7 sweat pop
+8 day pop
+9 helps scratch
+9 raw whoosh 0 -5
+9 mint slide 0 -5
+10 down ding
+10 meal ding
+10 after error
+11 trick pop
+12 garlic whoosh 0 -5

@@ -1,0 +1,29 @@
+comp Pineapple
+music 110 bouncy
+0 sting hit2
+0 tongue whoosh 0 -5
+1 you crash
+1 eating pop
+1 pineapple:1 whoosh 0 -5
+3 bromelain click
+3 cut slide 0 -5
+4 scissors pop
+5 protein slam
+5 cheeks whoosh 0 -5
+6 slimy pop
+6 scissors whoosh 0 -5
+7 burns hit
+8 soft ding
+8 tough slide 0 -5
+9 win crash
+9 melt pop
+9 don't scratch
+10 wrecks error
+10 fast ding
+10 skin ding
+11 breaks slam
+11 stop scratch
+11 grill whoosh 0 -5
+12 stings ding
+12 barely whoosh 0 -5
+13 bit hit2
