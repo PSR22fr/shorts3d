@@ -1,2 +1,3 @@
 # Sources: mirror
-- Textbook physics; no source page was opened for this one.
+- https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html
+- https://wtamu.edu/~cbaird/sq/2013/01/05/why-do-mirrors-flip-left-to-right-and-not-up-to-down/

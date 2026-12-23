@@ -1,2 +1,3 @@
 # Sources: metalcold
-- Textbook physics; no source page was opened for this one.
+- https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html
+- https://van.physics.illinois.edu/ask/listing/1829

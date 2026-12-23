@@ -1,2 +1,3 @@
 # Sources: bubbles
-- Textbook physics; no source page was opened for this one.
+- https://annex.exploratorium.edu/ronh/bubbles/shape_of_bubbles.html
+- https://en.wikipedia.org/wiki/Soap_bubble

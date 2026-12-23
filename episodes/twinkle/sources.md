@@ -1,2 +1,3 @@
 # Sources: twinkle
-- Textbook physics; no source page was opened for this one.
+- https://www.scientificamerican.com/article/why-do-stars-twinkle/
+- https://www.universetoday.com/25345/why-do-stars-twinkle/
