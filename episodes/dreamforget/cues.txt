@@ -1,0 +1,27 @@
+comp Dreamforget
+music 110 bouncy
+quiet 1
+0 gone pop
+1 brain slam
+1 stole scratch
+2 busy pop
+3 quiet pop
+3 norepinephrine click
+4 save pop
+5 record error
+5 nobody slide 0 -5
+6 erase hit2
+6 mice pop
+6 cells slide 0 -5
+7 minutes tick
+8 phone crash
+8 out slide
+8 dream slide 0 -5
+9 move insert
+9 back whoosh
+10 sense scratch
+11 more pop
+12 boring error
+13 movie pop
+13 tape pop
+13 just slide 0 -5
