@@ -1,0 +1,24 @@
+comp Spaghetti
+music 114 sneaky
+quiet 3
+0 two click
+0 snap whoosh 0 -5
+1 can't hit
+1 three click
+1 four click
+2 crazy pop
+2 hours tick
+2 richard whoosh 0 -5
+3 why scratch
+4 five click
+5 break slam
+5 curved slam
+5 one click
+6 whip hit
+7 wave slam
+8 snap thud
+9 causes pop
+10 two ding
+10 twist whoosh 0 -5
+12 fifty tick
+13 bigger pop
