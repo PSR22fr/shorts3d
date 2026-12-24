@@ -1,0 +1,30 @@
+comp Candybugs
+music 98 bouncy
+0 bugs crash
+0 secret pop
+1 carmine hit2
+1 cactus slide 0 -5
+2 fat crash
+2 under slide 0 -5
+3 bright hit2
+3 blood pop
+4 alone hit
+4 weapon pop
+4 ants slide 0 -5
+5 great ding
+5 people pop
+5 it:1 slide 0 -5
+6 minds ding
+6 spanish slide 0 -5
+6 lost whoosh 0 -5
+7 silver click
+8 seed pop
+8 rock pop
+8 animal pop
+9 dyed slide 0 -5
+10 lipstick pop
+10 one whoosh 0 -5
+11 cochineal pop
+11 carmine slide 0 -5
+12 sorry ding
+13 eat hit2
