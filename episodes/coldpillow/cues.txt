@@ -1,0 +1,25 @@
+comp Coldpillow
+music 102 sneaky
+0 heaven ding
+0 why scratch
+1 head pop
+2 cool pop
+2 one click
+3 dump pop
+4 hands pop
+4 feet pop
+4 face whoosh
+5 rid insert
+6 warm whoosh
+7 flip slam
+7 face pop
+7 pulling whoosh 0 -5
+8 loves ding
+8 sleep pop
+9 good pop
+10 shower pop
+10 cool pop
+10 fast pop
+11 eighteen thud
+11 room pop
+12 science click
