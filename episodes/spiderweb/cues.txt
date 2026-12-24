@@ -1,0 +1,25 @@
+comp Spiderweb
+music 98 sneaky
+0 stuck pop
+0 why whoosh 0 -5
+1 first click
+1 sticky pop
+2 roads click
+3 trap thud
+3 drops pop
+3 glue slide 0 -5
+4 roads ding
+5 glue pop
+5 builds pop
+6 second click
+7 hairs pop
+8 slides pop
+8 off ding
+9 third click
+9 coating pop
+9 stuck insert
+11 eat pop
+11 new ding
+12 rent error
+12 waste pop
+12 delivered pop
