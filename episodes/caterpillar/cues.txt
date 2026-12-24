@@ -1,0 +1,26 @@
+comp Caterpillar
+music 102 club
+0 soup hit
+0 butterfly error
+1 open error
+1 please slide 0 -5
+2 digests crash
+2 wings error
+3 goodbye boing
+4 waiting tick
+4 don't slide 0 -5
+4 they've whoosh 0 -5
+5 one:1 slide 0 -5
+5 one:2 whoosh 0 -5
+6 lunch thud
+7 hate hit2
+7 caterpillars slide 0 -5
+8 came whoosh 0 -5
+9 hated hit
+10 not error
+10 brain slide 0 -5
+11 remember pop
+11 caterpillar ding
+12 nice ding
+12 wings slide 0 -5
+12 may whoosh 0 -5
