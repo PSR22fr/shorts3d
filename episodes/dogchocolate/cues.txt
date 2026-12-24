@@ -1,0 +1,28 @@
+comp Dogchocolate
+music 98 bouncy
+0 great pop
+0 die slam
+0 why scratch
+1 theobromine click
+1 cousin pop
+1 caffeine slide 0 -5
+2 buzz pop
+3 grabs pop
+3 out slide
+3 fast ding
+4 slow slide
+5 half pop
+6 piles slam
+6 buzz pop
+7 fast slam
+7 shake whoosh 0 -5
+8 darker slam
+8 milk slide 0 -5
+9 bad thud
+10 fatty pop
+11 wait error
+11 vet tog
+11 call slide 0 -5
+12 hide insert
+12 chocolate pop
+12 sister whoosh 0 -5
