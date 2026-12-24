@@ -1,0 +1,30 @@
+comp Fever
+music 102 bouncy
+0 burning whoosh
+0 blanket pop
+0 sense scratch
+1 breaking error
+1 plan pop
+2 brain pop
+3 alarm whoosh 0 -5
+4 purpose crash
+5 thirty click
+5 freezing pop
+6 shiver pop
+6 house pop
+6 blanket slide 0 -5
+7 better hit2
+7 hot whoosh
+7 slower slide
+8 down pop
+9 throw hit
+9 hot whoosh
+9 sweat slide 0 -5
+10 breaks ding
+11 dangerous slam
+11 doctor tog
+11 baby whoosh 0 -5
+12 water pop
+12 rest pop
+13 sick error
+13 driving slide 0 -5
