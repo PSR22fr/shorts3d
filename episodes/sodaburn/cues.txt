@@ -1,0 +1,30 @@
+comp Sodaburn
+music 106 bouncy
+quiet 2
+0 burn whoosh
+0 bubbles error
+1 poking hit2
+1 tiny slide 0 -5
+2 weird scratch
+2 they whoosh 0 -5
+2 gave slide 0 -5
+3 drink whoosh 0 -5
+4 burned hit2
+4 same pop
+5 happens pop
+5 gas whoosh 0 -5
+6 helper slide 0 -5
+7 pokes hit
+7 pay click
+7 soda slide 0 -5
+8 off hit2
+8 climbers pop
+8 pill slide 0 -5
+9 champagne hit
+9 and whoosh 0 -5
+10 cold whoosh
+10 warm pop
+10 less slide 0 -5
+11 win ding
+11 buying whoosh
+11 only whoosh 0 -5
