@@ -1,0 +1,26 @@
+comp Eyebrows
+music 98 bouncy
+quiet 1
+0 ponytail slide 0 -5
+1 stop pop
+1 tells scratch
+2 hair slide 0 -5
+2 timer whoosh 0 -5
+3 hair slide 0 -5
+4 rings crash
+5 zero whoosh
+5 hair whoosh 0 -5
+5 new slide 0 -5
+6 lazy error
+6 fired boing
+6 they whoosh 0 -5
+7 month click
+7 that's slide 0 -5
+8 limit slam
+8 six whoosh 0 -5
+8 even slide 0 -5
+9 why scratch
+9 talk whoosh 0 -5
+10 hello boing
+10 quickly slide 0 -5
+11 way slide 0 -5
