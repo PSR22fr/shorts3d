@@ -1,0 +1,21 @@
+comp Moth
+music 98 bouncy
+0 hate crash
+0 love ding
+0 wrong error
+2 moon pop
+3 four click
+4 weird slam
+4 backs pop
+5 sky pop
+6 rule pop
+6 up ding
+6 back whoosh 0 -5
+7 bulb slam
+8 loop whoosh
+9 crash hit
+10 love ding
+10 lost scratch
+11 sky pop
+12 off slam
+12 free ding
