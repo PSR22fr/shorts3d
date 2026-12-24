@@ -1,0 +1,27 @@
+comp Cricket
+music 102 sneaky
+0 find scratch
+0 three whoosh 0 -5
+1 voice pop
+1 wings pop
+2 teeth pop
+2 scraper ding
+4 love ding
+4 you error
+4 everyone whoosh 0 -5
+5 heads error
+5 ears pop
+5 legs pop
+6 coming slam
+6 feels whoosh 0 -5
+7 quiet pop
+8 thermometer pop
+9 hot whoosh
+9 faster pop
+10 forty click
+10 temperature click
+10 close whoosh 0 -5
+11 snowy pop
+11 tree pop
+12 weather pop
+12 delete pop
