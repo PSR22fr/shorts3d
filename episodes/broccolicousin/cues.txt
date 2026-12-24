@@ -1,0 +1,30 @@
+comp Broccolicousin
+music 106 bouncy
+0 same thud
+0 species click
+0 cabbage whoosh 0 -5
+1 sprouts slide 0 -5
+1 dog whoosh 0 -5
+2 cousin slide 0 -5
+3 lab pop
+3 picky pop
+3 farmers whoosh 0 -5
+4 leaves pop
+4 kale click
+4 kept slide 0 -5
+5 bigger:1 hit2
+5 bigger:2 slam
+5 top pop
+6 brussels whoosh 0 -5
+7 that's slide 0 -5
+7 alien whoosh 0 -5
+8 open error
+8 flowers slide 0 -5
+9 bursts hit
+10 giant hit2
+10 wolf slide 0 -5
+10 tiny slide 0 -5
+11 five click
+12 costumes hit2
+12 one click
+12 it whoosh 0 -5
