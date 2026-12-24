@@ -1,0 +1,29 @@
+comp Oceansalt
+music 114 bouncy
+0 salty pop
+1 rain crash
+1 there pop
+2 breaks thud
+2 sour pop
+2 salt pop
+3 taste pop
+3 little whoosh 0 -5
+4 floats pop
+4 fly pop
+4 salt slide 0 -5
+5 stays insert
+5 billions click
+5 over slide 0 -5
+6 hot hit2
+6 more pop
+7 building slam
+7 forty click
+8 saltier scratch
+8 rock pop
+8 same ding
+9 can't error
+9 more pop
+9 body slide 0 -5
+10 thirst pop
+11 biggest slam
+12 any error
