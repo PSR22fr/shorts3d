@@ -1,0 +1,27 @@
+comp Catpurr
+music 114 sneaky
+quiet 2
+0 hurt slam
+0 happy ding
+1 cozy pop
+1 pain slam
+1 vet whoosh 0 -5
+2 for scratch
+3 twenty click
+3 shakes slide 0 -5
+4 stops whoosh
+4 out whoosh 0 -5
+5 low pop
+5 pads slide 0 -5
+6 days tick
+6 mom boing
+7 you hit
+8 food pop
+8 cry pop
+9 ignore error
+9 harder boing
+10 heal ding
+10 good ding
+11 proved scratch
+12 love ding
+12 breakfast pop
