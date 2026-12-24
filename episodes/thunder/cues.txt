@@ -1,0 +1,30 @@
+comp Thunder
+music 106 bouncy
+0 lightning thud
+0 loud hit2
+0 sun pop
+1 thick error
+1 thumb crash
+2 thirty click
+3 blows hit
+4 exploding hit2
+4 thunder pop
+5 rumble pop
+5 bang slam
+6 miles click
+6 later slide
+6 bottom slide 0 -5
+7 sound slide
+7 see whoosh 0 -5
+8 flash thud
+8 counting tick
+9 kilometer click
+9 mile click
+9 five slide 0 -5
+10 hit crash
+10 inside ding
+11 worst thud
+11 tree error
+12 silent pop
+12 far ding
+12 you're whoosh 0 -5
