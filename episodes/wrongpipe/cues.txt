@@ -1,0 +1,25 @@
+comp Wrongpipe
+music 106 club
+quiet 4
+0 suddenly thud
+0 old whoosh 0 -5
+1 air slide 0 -5
+1 food whoosh 0 -5
+2 stomach slide 0 -5
+2 lungs whoosh 0 -5
+3 front slam
+3 sneak slide 0 -5
+4 strange scratch
+5 locks crash
+6 jumps thud
+6 slam hit2
+6 folds slam
+7 second tick
+7 times click
+8 jump hit2
+8 closing thud
+9 swallowing slide 0 -5
+10 cough thud
+10 crumb slide 0 -5
+11 manners error
+12 plumbing hit
