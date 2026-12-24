@@ -1,0 +1,31 @@
+comp Bananaclone
+music 110 bouncy
+quiet 4
+0 twin hit2
+0 same slam
+0 mine slide 0 -5
+1 copy slide 0 -5
+2 little hit2
+2 seeds pop
+3 seeds ding
+3 happy ding
+3 teeth slide 0 -5
+4 problem slam
+4 baby scratch
+4 seeds whoosh 0 -5
+5 off hit2
+5 again whoosh
+5 plant:1 slide 0 -5
+6 dots slide 0 -5
+6 left whoosh 0 -5
+7 they slam
+7 sick pop
+7 one whoosh 0 -5
+8 happened tick
+8 tastier ding
+8 grandparents whoosh 0 -5
+9 wiped slam
+10 now whoosh 0 -5
+11 tougher thud
+12 before slam
+12 eaten whoosh 0 -5
