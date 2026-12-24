@@ -1,0 +1,29 @@
+comp Stubtoe
+music 114 bouncy
+0 whole slam
+0 tiny whoosh 0 -5
+0 see slide 0 -5
+1 hurt pop
+3 ground pop
+3 balance ding
+4 bone hit2
+4 padding pop
+5 faster crash
+5 speed pop
+5 foot whoosh 0 -5
+6 force thud
+6 spot slam
+7 sharp hit2
+7 two click
+7 first slide 0 -5
+8 throbs crash
+8 slow tick
+9 coming slam
+9 know whoosh 0 -5
+10 help ding
+10 talk boing
+10 gives slide 0 -5
+11 swearing boing
+11 more ding
+11 tests whoosh 0 -5
+12 medicine click

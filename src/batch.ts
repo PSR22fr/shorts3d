@@ -24,6 +24,7 @@ import poolsmell from "./ep-poolsmell";
 import poprocks from "./ep-poprocks";
 import prealarm from "./ep-prealarm";
 import salty from "./ep-salty";
+import stubtoe from "./ep-stubtoe";
 import toastfall from "./ep-toastfall";
 import toothpaste from "./ep-toothpaste";
-export const BATCH = { Applebrown: applebrown, Asparagus: asparagus, Beans: beans, Birdwire: birdwire, Cereal: cereal, Cilantro: cilantro, Coffeepoop: coffeepoop, Dessert: dessert, Flamingo: flamingo, Flyswat: flyswat, Garlic: garlic, Honey: honey, Knead: knead, Mentos: mentos, Microwave: microwave, Nostril: nostril, Papercut: papercut, Petrichor: petrichor, Phantom: phantom, Pineapple: pineapple, Pizzaburn: pizzaburn, Poolsmell: poolsmell, Poprocks: poprocks, Prealarm: prealarm, Salty: salty, Toastfall: toastfall, Toothpaste: toothpaste };
+export const BATCH = { Applebrown: applebrown, Asparagus: asparagus, Beans: beans, Birdwire: birdwire, Cereal: cereal, Cilantro: cilantro, Coffeepoop: coffeepoop, Dessert: dessert, Flamingo: flamingo, Flyswat: flyswat, Garlic: garlic, Honey: honey, Knead: knead, Mentos: mentos, Microwave: microwave, Nostril: nostril, Papercut: papercut, Petrichor: petrichor, Phantom: phantom, Pineapple: pineapple, Pizzaburn: pizzaburn, Poolsmell: poolsmell, Poprocks: poprocks, Prealarm: prealarm, Salty: salty, Stubtoe: stubtoe, Toastfall: toastfall, Toothpaste: toothpaste };
