@@ -1,0 +1,29 @@
+comp Catland
+music 106 club
+quiet 2
+0 feet thud
+0 push scratch
+0 lands slide 0 -5
+1 don't error
+1 did pop
+1 scientists slide 0 -5
+2 nineties click
+2 smart scratch
+2 confused whoosh 0 -5
+3 spinning whoosh
+4 cheats slam
+4 two click
+4 bends slide 0 -5
+5 fast hit2
+5 front click
+6 catches crash
+6 swaps click
+7 bendy ding
+7 no error
+8 down pop
+9 second hit2
+10 weeks tick
+11 hurt slam
+11 close insert
+12 moves ding
+12 wings error
