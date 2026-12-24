@@ -1,0 +1,23 @@
+comp Stinkcheese
+music 114 bouncy
+0 now slide 0 -5
+0 same whoosh 0 -5
+1 probably slide 0 -5
+2 harmless pop
+2 eats whoosh 0 -5
+2 lets slide 0 -5
+3 party slam
+3 throws slide 0 -5
+4 washed whoosh 0 -5
+5 this slide 0 -5
+6 orange hit2
+6 starts slide 0 -5
+7 yells crash
+8 just whoosh 0 -5
+9 real hit2
+9 far slam
+9 germs slide 0 -5
+10 lunch error
+11 fresh ding
+12 aged hit2
+12 tell slide 0 -5
