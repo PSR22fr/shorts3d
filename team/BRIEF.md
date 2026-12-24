@@ -58,3 +58,6 @@ Finish one Short completely before the next one.
 
 ## Report back (short)
 For each Short: name, title, the script's first and last line, final check result, how many custom props, what you fixed, and anything you're still not happy with. Say plainly if something isn't finished.
+
+## After the pause (Dec 24, 12:00)
+All 40 drafts exist and pass check.mjs. What's left is step 5 for your five: preview, look, fix. Be economical: no new research, no rewriting what works, don't re-read big files you already know. Two preview rounds per Short, a third only if something is really broken. Only 4 agents run at once now, so previews come faster. Save art files only when they compile.
