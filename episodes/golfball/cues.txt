@@ -1,0 +1,25 @@
+comp Golfball
+music 98 club
+quiet 1
+0 twice click
+0 wrong scratch
+0 fly whoosh 0 -5
+1 faster scratch
+2 smooth pop
+3 noticed slam
+3 better ding
+3 beat whoosh 0 -5
+4 scratching hit2
+6 back slam
+6 early slam
+6 leaves slide 0 -5
+7 sticks pop
+8 less pop
+9 lift pop
+9 wing slide 0 -5
+10 three click
+11 clay pop
+11 tv pop
+11 gas pop
+12 best error
+13 dents ding
