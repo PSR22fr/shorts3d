@@ -1,0 +1,29 @@
+comp Chickenhead
+music 106 club
+0 glued pop
+0 head whoosh 0 -5
+1 doesn't error
+1 except slide 0 -5
+2 stops slam
+2 slow slide
+3 again whoosh
+3 then whoosh 0 -5
+4 it's slide 0 -5
+5 barely insert
+5 a whoosh 0 -5
+6 take slam
+6 hold whoosh 0 -5
+6 next whoosh 0 -5
+7 treadmill slide 0 -5
+8 stopped slam
+8 wasn't pop
+9 balance error
+9 dancing error
+9 sadly slide 0 -5
+10 sharp ding
+10 shake whoosh 0 -5
+10 thumb:1 slide 0 -5
+11 chicken crash
+12 taking hit
+12 it's whoosh 0 -5
+12 picture slide 0 -5
