@@ -1,0 +1,31 @@
+comp Wheelback
+music 114 bouncy
+0 backwards whoosh
+0 wheels slide 0 -5
+1 reverse error
+1 tricking pop
+1 camera whoosh 0 -5
+2 photos click
+2 twenty slide 0 -5
+3 click thud
+3 five click
+4 click slam
+4 almost pop
+5 tiny click
+5 back whoosh 0 -5
+6 shortest ding
+6 says slide 0 -5
+7 right ding
+7 frozen pop
+7 stops whoosh 0 -5
+8 fast whoosh 0 -5
+9 touch pop
+10 creepy slam
+10 sunlight scratch
+10 people whoosh 0 -5
+11 sure scratch
+11 brain slide 0 -5
+12 argue slam
+13 blame error
+13 camera pop
+13 you pop
