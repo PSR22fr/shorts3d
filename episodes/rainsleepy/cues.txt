@@ -1,0 +1,26 @@
+comp Rainsleepy
+music 114 bouncy
+quiet 1
+0 thousand click
+0 bed slide 0 -5
+1 why scratch
+2 sound pop
+2 blanket pop
+3 listening pop
+4 door thud
+4 bark hit2
+4 loud error
+5 over whoosh
+5 noises pop
+5 hides pop
+6 nothing ding
+6 safe insert
+7 less pop
+8 night pop
+9 cooler pop
+10 nowhere pop
+10 nice ding
+11 rain pop
+12 off crash
+12 lazy error
+12 nature's slide 0 -5
