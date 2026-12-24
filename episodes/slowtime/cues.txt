@@ -1,0 +1,24 @@
+comp Slowtime
+music 114 bouncy
+quiet 1
+0 trip slam
+0 motion tick
+1 tower hit
+1 slow scratch
+1 dropped whoosh 0 -5
+2 net hit2
+2 fine ding
+3 fast slam
+4 slower slide
+4 read pop
+5 couldn't thud
+6 long tick
+6 third click
+7 isn't error
+7 remember pop
+8 everything slam
+8 sound whoosh 0 -5
+9 wow boing
+10 summers pop
+11 new ding
+12 not error
