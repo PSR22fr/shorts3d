@@ -1,0 +1,37 @@
+comp Flytrap
+music 98 bouncy
+quiet 4
+0 count pop
+0 counting pop
+0 if slide 0 -5
+1 brain pop
+1 hairs whoosh 0 -5
+2 once pop
+2 rain slide 0 -5
+3 snap hit2
+3 twice pop
+3 twenty alarm
+4 remember scratch
+5 away pop
+6 over hit
+6 enough error
+6 one pop
+7 careful pop
+7 done pop
+7 trap slide 0 -5
+8 kicking crash
+8 counting pop
+8 plant whoosh 0 -5
+9 five thud
+9 juice whoosh 0 -5
+10 fights pop
+10 gets pop
+10 juice slide 0 -5
+11 shell crash
+11 week click
+11 all slide 0 -5
+12 don't error
+12 wasting pop
+13 plenty hit2
+13 five pop
+13 fly whoosh 0 -5
