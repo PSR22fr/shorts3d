@@ -1,0 +1,24 @@
+comp Cloudheavy
+music 102 bouncy
+0 elephants hit
+0 weighs whoosh 0 -5
+1 nothing pop
+2 cotton error
+2 steam error
+2 it's slide 0 -5
+4 thing error
+4 hair click
+4 billions slide 0 -5
+5 drops slam
+5 falling pop
+5 flour slide 0 -5
+6 pushing thud
+6 rising slide 0 -5
+7 thousand slam
+8 spread whoosh 0 -5
+9 each thud
+9 stick ding
+10 heavy whoosh 0 -5
+11 fog boing
+11 we slide 0 -5
+12 one whoosh 0 -5
