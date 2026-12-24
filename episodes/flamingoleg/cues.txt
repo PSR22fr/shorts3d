@@ -1,0 +1,27 @@
+comp Flamingoleg
+music 106 sneaky
+quiet 1
+0 ten tick
+0 try whoosh 0 -5
+1 fall scratch
+2 creepy slam
+2 dead click
+3 leg slam
+3 stand ding
+4 muscles error
+4 brain error
+4 up insert
+5 foot pop
+5 straight ding
+6 falls hit2
+7 easy pop
+8 asleep pop
+8 awake pop
+9 ankle click
+9 knee click
+9 up slide 0 -5
+10 energy pop
+10 warm whoosh
+10 water pop
+11 impressed error
+12 parked click
