@@ -1,0 +1,25 @@
+comp Mirror
+music 106 club
+0 flip whoosh
+0 down scratch
+1 trick slam
+1 either error
+2 same ding
+2 point slide 0 -5
+3 points pop
+4 back slam
+4 mirror pop
+5 front click
+6 inside hit
+6 through slam
+6 rubber slide 0 -5
+7 left scratch
+8 turn whoosh
+9 head whoosh
+10 backwards crash
+10 turned whoosh
+11 write pop
+11 fine ding
+11 reads whoosh 0 -5
+12 honest ding
+13 backwards whoosh
