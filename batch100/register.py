@@ -1,6 +1,7 @@
 """python batch100/register.py : lists every src/ep-*.ts made with the kit in src/batch.ts and in the render workflow"""
-import glob,os,re
-eps=sorted(re.sub(r".*ep-(.*)\.ts",r"\1",f.replace("\\","/")) for f in glob.glob("src/ep-*.ts") if 'from "./kit"' in open(f,encoding="utf8").read() and os.path.exists(f.replace('ep-','words-').replace('.ts','.json')))  # no voice yet = not built, or every render breaks
+import glob,os,re,subprocess,sys
+DONE=set(subprocess.run(["git","ls-files","src"],capture_output=True,text=True).stdout.split())|{f"src/words-{a}.json" for a in sys.argv[1:]}  # only episodes on GitHub plus the ones being added now: a half-finished one breaks every render
+eps=sorted(re.sub(r".*ep-(.*)\.ts",r"\1",f.replace("\\","/")) for f in glob.glob("src/ep-*.ts") if 'from "./kit"' in open(f,encoding="utf8").read() and f.replace(chr(92),'/').replace('ep-','words-').replace('.ts','.json') in DONE)  # no voice yet = not built, or every render breaks
 open("src/batch.ts","w",encoding="utf8",newline="\n").write("// written by batch100/register.py\n"+"".join(f'import {e} from "./ep-{e}";\n' for e in eps)+"export const BATCH = { "+", ".join(f"{e.capitalize()}: {e}" for e in eps)+" };\n")
 p="src/index.tsx";s=open(p,encoding="utf8").read()
 if "BATCH" not in s:
