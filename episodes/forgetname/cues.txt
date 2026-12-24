@@ -1,0 +1,35 @@
+comp Forgetname
+music 114 bouncy
+quiet 3
+0 gone boing
+0 still scratch
+0 two slide 0 -5
+1 got hit
+1 forget pop
+2 talked boing
+2 you ding
+2 your slide 0 -5
+3 say boing
+3 normal scratch
+3 is slide 0 -5
+4 turn thud
+4 lost error
+4 the whoosh 0 -5
+5 problem slam
+5 they're slide 0 -5
+6 a pop
+6 this whoosh 0 -5
+6 that slide 0 -5
+7 same click
+7 easier ding
+7 but whoosh 0 -5
+8 hat ding
+8 oven slide 0 -5
+9 it's slide 0 -5
+10 giant hit
+10 rose boing
+10 meet slide 0 -5
+11 loud boing
+11 leave boing
+12 late tick
+12 they whoosh 0 -5
