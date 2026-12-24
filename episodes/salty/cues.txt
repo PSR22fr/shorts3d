@@ -1,0 +1,23 @@
+comp Salty
+music 106 sneaky
+0 lake pop
+1 fight hit2
+1 mouth pop
+1 dry error
+2 salty pop
+2 right ding
+3 salt hit
+4 cells slide 0 -5
+5 freaks hit2
+6 salty pop
+7 percent click
+7 off ding
+8 thirsty pop
+9 pee pop
+9 stop error
+10 drink pop
+10 minutes tick
+10 blood slide
+11 guessing pop
+12 gift pop
+12 never error
