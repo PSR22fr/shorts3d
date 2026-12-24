@@ -1,0 +1,23 @@
+comp Bubbles
+music 98 club
+0 round crash
+0 star slide 0 -5
+1 lazy pop
+2 soapy pop
+2 air pop
+3 tight insert
+4 small pop
+4 can't error
+5 shape scratch
+5 least pop
+6 wins ding
+7 prove pop
+7 math error
+7 bubbles slide 0 -5
+8 colors pop
+8 bounces whoosh 0 -5
+9 pop thud
+10 freeze slam
+11 flat ding
+12 hard error
+13 doesn't ding
