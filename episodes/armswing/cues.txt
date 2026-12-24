@@ -1,0 +1,24 @@
+comp Armswing
+music 106 bouncy
+0 arms insert
+0 body scratch
+0 hiding slide 0 -5
+1 swing pop
+1 walking error
+1 arms whoosh 0 -5
+2 tested tick
+2 still insert
+3 wrong whoosh
+4 twelve click
+5 worse crash
+5 quarter click
+6 spinning error
+6 stopping slide 0 -5
+7 twists whoosh
+8 back whoosh
+9 wobbling thud
+9 straight ding
+10 free ding
+11 four click
+12 hanging error
+13 steering slam
