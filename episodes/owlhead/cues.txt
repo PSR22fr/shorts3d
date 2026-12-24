@@ -1,0 +1,30 @@
+comp Owlhead
+music 98 bouncy
+quiet 1
+0 around crash
+0 die slam
+0 you whoosh 0 -5
+1 need scratch
+1 eyes pop
+1 stuck insert
+2 tubes click
+2 roll error
+3 face pop
+4 you click
+4 fourteen click
+5 blood crash
+5 scary error
+6 squeeze slam
+6 brain pop
+7 fixed ding
+7 extra click
+7 holes slide 0 -5
+8 wider ding
+8 tank pop
+8 blood pop
+9 fed ding
+9 twist whoosh
+10 seventy click
+11 movie error
+12 feet pop
+12 back whoosh 0 -5
