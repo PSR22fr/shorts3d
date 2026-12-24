@@ -1,0 +1,27 @@
+comp Booksmell
+music 110 bouncy
+0 dying hit2
+0 amazing pop
+1 beautiful ding
+2 paper pop
+2 lignin pop
+2 cellulose slide 0 -5
+3 slowly slide
+3 tiny whoosh 0 -5
+4 vanilla thud
+4 almonds click
+4 sweet whoosh 0 -5
+5 cousin ding
+6 ink pop
+6 house whoosh 0 -5
+7 chocolate hit
+7 smell pop
+8 coffee ding
+9 sniffing pop
+9 old pop
+9 trouble slam
+10 new ding
+10 glue pop
+11 weird error
+11 sniff pop
+12 story pop
