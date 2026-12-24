@@ -1,0 +1,27 @@
+comp Moonbig
+music 106 club
+0 huge thud
+0 air pop
+0 shrinks slide 0 -5
+1 same ding
+2 cover pop
+2 later tick
+2 finger slide 0 -5
+3 same ding
+3 lying pop
+3 brain whoosh 0 -5
+4 moon click
+4 two click
+4 arguing slide 0 -5
+5 guess pop
+6 low pop
+6 trees whoosh 0 -5
+6 houses slide 0 -5
+7 huge hit
+8 nothing scratch
+9 tiny hit2
+9 picture pop
+10 upside whoosh
+10 shrinks slide 0 -5
+11 weird scratch
+12 weirder pop
