@@ -1,0 +1,25 @@
+comp Mountaincold
+music 110 sneaky
+0 freezing hit2
+0 closer slide 0 -5
+1 closer error
+1 million click
+1 five click
+2 three click
+2 walk slide 0 -5
+3 air error
+3 most whoosh 0 -5
+4 stove crash
+4 then whoosh 0 -5
+5 less error
+5 but whoosh 0 -5
+6 colder pop
+7 sunburn crash
+7 freeze slide 0 -5
+7 still whoosh 0 -5
+8 burning hit2
+8 less whoosh 0 -5
+9 warmer pop
+9 earth slide 0 -5
+11 stove ding
+11 stay whoosh 0 -5
