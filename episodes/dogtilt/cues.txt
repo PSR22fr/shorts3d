@@ -1,0 +1,26 @@
+comp Dogtilt
+music 114 club
+quiet 2
+0 this slam
+0 mad ding
+0 dog slide 0 -5
+1 tilt pop
+2 sound pop
+2 where scratch
+3 face pop
+3 nose slam
+3 mouth pop
+4 cooler ding
+5 name boing
+6 bad scratch
+6 geniuses ding
+6 names pop
+7 more crash
+8 hold boing
+9 word click
+9 picture pop
+10 aww boing
+10 treat pop
+11 fast pop
+12 dog pop
+12 might whoosh 0 -5
