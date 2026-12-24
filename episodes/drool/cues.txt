@@ -1,0 +1,25 @@
+comp Drool
+music 114 bouncy
+0 puddle slam
+0 face pop
+0 came whoosh 0 -5
+1 drool pop
+2 bottle's hit
+2 about whoosh 0 -5
+3 swallowing ding
+4 hardly error
+5 floppy pop
+6 out hit2
+6 gravity pop
+6 side whoosh 0 -5
+7 blocked insert
+7 breathe whoosh 0 -5
+8 less pop
+8 escape pop
+9 not ding
+9 relaxed ding
+10 suddenly slam
+10 doctor tog
+11 back ding
+12 flip slam
+12 everyone pop
