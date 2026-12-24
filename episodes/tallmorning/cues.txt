@@ -1,0 +1,22 @@
+comp Tallmorning
+music 102 club
+0 morning whoosh 0 -5
+1 centimeter click
+1 every slide 0 -5
+2 stole error
+2 hiding whoosh 0 -5
+3 soft slide 0 -5
+3 water whoosh 0 -5
+4 water slide 0 -5
+5 top pop
+6 half click
+6 hour tick
+8 cushions whoosh 0 -5
+8 grow slide 0 -5
+9 percent click
+9 astronauts whoosh 0 -5
+10 squashed thud
+11 tonight pop
+11 again slide 0 -5
+12 tall boing
+12 morning pop
