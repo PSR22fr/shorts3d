@@ -1,0 +1,30 @@
+comp Grapespark
+music 106 bouncy
+0 lightning thud
+0 kiss ding
+1 snack slide 0 -5
+2 lonely whoosh 0 -5
+3 worked hit
+3 skin pop
+3 they whoosh 0 -5
+4 sparks hit2
+5 microwaves pop
+5 grape slide 0 -5
+6 right ding
+6 bounce whoosh 0 -5
+6 just slide 0 -5
+7 second ding
+7 energy whoosh 0 -5
+7 one slide 0 -5
+8 light crash
+8 plasma hit
+8 starts whoosh 0 -5
+9 same ding
+9 stars slide 0 -5
+10 purpose slam
+10 don't error
+10 broke slide 0 -5
+11 melts thud
+12 keep slam
+12 into ding
+12 way whoosh 0 -5
