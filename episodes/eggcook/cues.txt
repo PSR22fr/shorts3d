@@ -1,0 +1,30 @@
+comp Eggcook
+music 98 club
+0 hard slam
+0 sense scratch
+0 egg whoosh 0 -5
+1 water pop
+1 protein whoosh 0 -5
+2 ball ding
+2 rolled slide 0 -5
+3 runny whoosh 0 -5
+4 shaking crash
+4 heat pop
+4 unroll slide 0 -5
+5 grab hit2
+6 net ding
+6 trapped insert
+6 water whoosh 0 -5
+7 boiled pop
+8 rubbery pop
+9 cool pop
+9 raw error
+9 strings whoosh 0 -5
+10 fifteen click
+10 apart slam
+10 pull slide 0 -5
+11 fast pop
+11 machine whoosh 0 -5
+12 uncook ding
+12 eat pop
+12 just slide 0 -5
