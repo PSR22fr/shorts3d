@@ -1,0 +1,30 @@
+comp Noisecancel
+music 102 bouncy
+0 fight hit
+0 block pop
+0 more slide 0 -5
+1 wave whoosh 0 -5
+2 listens slide 0 -5
+3 opposite whoosh 0 -5
+3 noise slide 0 -5
+4 still hit2
+4 other slide 0 -5
+4 so whoosh 0 -5
+5 teacher slam
+5 quiet slide 0 -5
+5 don't whoosh 0 -5
+6 nineteen hit2
+6 first whoosh 0 -5
+7 two crash
+7 time alarm
+7 if whoosh 0 -5
+8 hours tick
+8 one slide 0 -5
+9 scream hit2
+9 new click
+9 every slide 0 -5
+10 moved crash
+10 baby slide 0 -5
+11 hum whoosh 0 -5
+11 voices slide 0 -5
+12 nobody whoosh 0 -5
