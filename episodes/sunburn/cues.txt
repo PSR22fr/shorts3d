@@ -1,0 +1,26 @@
+comp Sunburn
+music 102 sneaky
+0 tomato hit
+1 cook error
+1 creepier whoosh 0 -5
+2 break slam
+2 dna slam
+3 check pop
+3 bad pop
+3 brave ding
+4 destroy thud
+4 dangerous error
+5 red pop
+5 heat whoosh
+6 dinner pop
+7 peeling slam
+8 warning slam
+8 umbrellas slide 0 -5
+9 save error
+9 right whoosh 0 -5
+10 hours pop
+11 peel error
+11 ready tick
+11 skin whoosh 0 -5
+12 scene hit
+12 toast error
