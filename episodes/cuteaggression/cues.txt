@@ -1,0 +1,29 @@
+comp Cuteaggression
+music 106 club
+quiet 4
+0 squish thud
+0 puppy ding
+0 wrong scratch
+1 nothing ding
+1 cute click
+2 pictures whoosh 0 -5
+3 bubbles thud
+3 popped hit2
+4 hurt error
+4 on scratch
+5 two pop
+5 brain pop
+6 feelings click
+6 wanting pop
+7 stuck insert
+8 balance ding
+9 happy ding
+9 nervous slam
+9 laughing whoosh 0 -5
+10 useful ding
+10 floor ding
+10 melt slide 0 -5
+11 charge ding
+12 feet pop
+12 eat pop
+13 don't error
