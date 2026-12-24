@@ -1,0 +1,26 @@
+comp Sausagephone
+music 110 club
+0 obey hit2
+0 but slide 0 -5
+1 snack ding
+1 cold whoosh 0 -5
+2 forty thud
+3 pushing error
+3 it slide 0 -5
+4 full whoosh 0 -5
+5 loves ding
+5 electricity slide 0 -5
+6 lands hit
+6 found boing
+6 and slide 0 -5
+7 blocks error
+7 so whoosh 0 -5
+8 phone slam
+8 finger ding
+9 calls boing
+9 lunch whoosh 0 -5
+10 every slide 0 -5
+11 metal ding
+12 know scratch
+12 snack ding
+12 it slide 0 -5
