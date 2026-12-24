@@ -1,0 +1,31 @@
+comp Stomachacid
+music 106 bouncy
+0 metal pop
+0 itself scratch
+0 stomach slide 0 -5
+1 trying slam
+2 battery hit2
+2 strong ding
+3 kills crash
+3 food pop
+4 slime thud
+4 armor pop
+5 mucus click
+6 baking ding
+6 down error
+6 any whoosh 0 -5
+7 beaten slam
+7 out whoosh
+7 swapping slide 0 -5
+8 new ding
+9 hole slam
+9 ulcer click
+10 stress slam
+10 spicy pop
+10 pills pop
+11 germ pop
+11 prize ding
+11 sick whoosh 0 -5
+12 thank ding
+13 only pop
+13 you pop
