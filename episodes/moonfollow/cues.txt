@@ -1,0 +1,24 @@
+comp Moonfollow
+music 98 bouncy
+0 following crash
+0 want pop
+1 stalker error
+1 away pop
+2 trees slide 0 -5
+2 houses whoosh 0 -5
+2 hills slide 0 -5
+3 slower slide
+4 three click
+5 five click
+6 change error
+7 rule pop
+7 moving:1 whoosh
+8 rule ding
+8 bikes slide 0 -5
+8 cars whoosh 0 -5
+9 doesn't error
+10 them slam
+10 different slide 0 -5
+11 isn't error
+12 left pop
+12 notice whoosh 0 -5
