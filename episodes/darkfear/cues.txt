@@ -1,0 +1,29 @@
+comp Darkfear
+music 106 bouncy
+0 off thud
+0 behind hit2
+0 run slide 0 -5
+1 dark pop
+2 see pop
+3 eating crash
+3 terrible pop
+3 great slide 0 -5
+4 hundreds pop
+4 dark pop
+5 alive ding
+6 grandkid pop
+7 lion pop
+7 message error
+7 brain slide 0 -5
+8 answers scratch
+8 guessing scratch
+9 monster crash
+9 never error
+10 loud pop
+11 calm ding
+11 fear pop
+12 baby pop
+12 survivor ding
+13 around hit2
+13 don't slam
+13 kidding whoosh 0 -5
