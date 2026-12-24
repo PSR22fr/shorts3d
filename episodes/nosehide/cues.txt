@@ -1,0 +1,34 @@
+comp Nosehide
+music 106 club
+quiet 3
+0 nose pop
+0 could slam
+1 there hit2
+1 big slide 0 -5
+2 movie whoosh 0 -5
+2 sunset slide 0 -5
+3 go scratch
+3 brain whoosh 0 -5
+4 covers pop
+4 see ding
+4 other slide 0 -5
+5 mixes crash
+5 ghost hit
+6 boring slide
+6 moves slide 0 -5
+6 new whoosh 0 -5
+7 face slam
+7 lose slide 0 -5
+8 nose pop
+8 helping ding
+8 secretly slide 0 -5
+9 fake hit2
+9 sick whoosh
+9 scientists slide 0 -5
+10 longer tick
+10 bad ding
+11 best pop
+11 noticed boing
+12 nice ding
+12 whole pop
+13 sorry boing
