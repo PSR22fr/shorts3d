@@ -1,0 +1,34 @@
+comp Shrimpsnap
+music 110 sneaky
+0 cannon hit2
+0 thumb slam
+1 pistol click
+1 huge whoosh 0 -5
+2 fast hit
+2 jet whoosh 0 -5
+3 crushes hit2
+3 bubble pop
+3 then whoosh 0 -5
+4 bang crash
+4 claw error
+4 bubble pop
+5 hot hit2
+5 sun pop
+5 surface slide 0 -5
+6 see pop
+6 weak whoosh 0 -5
+7 out hit
+7 fights ding
+8 two pop
+8 loud whoosh 0 -5
+8 submarine slide 0 -5
+9 see hit
+9 secret pop
+10 fish ding
+10 watch pop
+10 digs whoosh 0 -5
+11 flicks slam
+11 hide slide 0 -5
+12 cannon thud
+12 someone ding
+12 hold ding
