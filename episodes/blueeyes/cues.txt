@@ -1,0 +1,23 @@
+comp Blueeyes
+music 106 bouncy
+quiet 4
+0 blue:1 thud
+0 there's whoosh 0 -5
+1 one error
+1 brown slide 0 -5
+2 green whoosh 0 -5
+3 painter slide 0 -5
+4 where pop
+4 blue scratch
+5 crashes thud
+5 tiny slide 0 -5
+6 swallows crash
+7 flies slide 0 -5
+8 two whoosh 0 -5
+9 light pop
+9 window pop
+9 bathroom whoosh 0 -5
+10 ten click
+10 one slide 0 -5
+11 brown pop
+12 never whoosh 0 -5
