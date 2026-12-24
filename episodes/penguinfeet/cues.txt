@@ -1,0 +1,26 @@
+comp Penguinfeet
+music 110 bouncy
+0 freeze pop
+0 why slide 0 -5
+1 ten tick
+2 plumbing pop
+3 warm whoosh
+3 cold pop
+3 wrapped whoosh
+4 heat whoosh
+5 body whoosh
+5 ice error
+6 cold pop
+6 freezing click
+7 not error
+8 smaller ding
+9 lean ding
+9 break pop
+9 toes slide 0 -5
+10 dads click
+10 warm pop
+11 trick ding
+11 winter pop
+11 swim slide 0 -5
+12 magic ding
+12 good ding
