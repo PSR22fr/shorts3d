@@ -1,0 +1,29 @@
+comp Beedance
+music 106 club
+0 butts thud
+0 works ding
+1 great ding
+1 home slide 0 -5
+2 talk boing
+2 map error
+2 dances pop
+3 loops whoosh 0 -5
+4 arrow slam
+4 food pop
+4 points slide 0 -5
+5 bit crash
+5 sun pop
+6 one whoosh 0 -5
+7 off slide 0 -5
+8 watching pop
+8 wrong error
+8 not whoosh 0 -5
+9 headbutts crash
+10 stop thud
+10 jealous ding
+10 place slide 0 -5
+11 code pop
+11 prize ding
+11 dance pop
+12 laugh error
+13 location ding
