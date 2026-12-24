@@ -1,0 +1,28 @@
+comp Cocktail
+music 106 bouncy
+0 name thud
+0 hear pop
+0 somebody slide 0 -5
+1 on ding
+1 hides pop
+2 ten slide 0 -5
+3 one click
+3 down pop
+3 turns whoosh 0 -5
+4 cocktail click
+5 guard hit2
+5 doesn't error
+5 door thud
+6 name crash
+6 fire whoosh 0 -5
+7 one boing
+7 ignored boing
+8 name boing
+9 three click
+9 perfect pop
+10 asleep pop
+10 name boing
+11 five click
+12 heard pop
+12 you boing
+12 talking slide 0 -5
