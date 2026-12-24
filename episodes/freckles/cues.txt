@@ -1,0 +1,29 @@
+comp Freckles
+music 106 club
+0 dirt error
+0 umbrellas whoosh 0 -5
+1 drawing pop
+2 color pop
+2 sun pop
+2 blocks error
+3 evenly ding
+3 tan click
+4 hard crash
+4 anything pop
+4 rest whoosh 0 -5
+5 dots thud
+6 freckles error
+6 first ding
+6 sunlight whoosh 0 -5
+7 summer pop
+7 winter pop
+7 fade slide 0 -5
+8 one click
+8 red pop
+9 burns whoosh
+9 warning slam
+10 sunscreen boing
+11 harmless ding
+11 size slam
+11 doctor tog
+13 summer pop
