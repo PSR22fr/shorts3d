@@ -1,0 +1,24 @@
+comp Twinkle
+music 102 bouncy
+quiet 1
+0 twinkle error
+1 looking scratch
+1 messing pop
+1 air slide 0 -5
+2 hundreds click
+3 hits thud
+4 it's slide 0 -5
+5 bends whoosh
+6 many pop
+7 don't error
+7 tiny whoosh 0 -5
+8 trick pop
+8 planet ding
+8 probably slide 0 -5
+9 low pop
+9 more pop
+10 space pop
+11 laser hit
+12 song pop
+12 wrong error
+12 works ding
