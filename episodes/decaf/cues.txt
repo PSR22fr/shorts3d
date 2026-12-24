@@ -1,0 +1,24 @@
+comp Decaf
+music 114 club
+0 robbed slam
+0 somebody slide 0 -5
+0 left whoosh 0 -5
+1 when slide 0 -5
+2 swell whoosh 0 -5
+3 carbon slam
+3 you're whoosh 0 -5
+4 half whoosh 0 -5
+5 grabs hit2
+5 leaves slide 0 -5
+6 soaked hit
+6 load slide 0 -5
+7 coffee ding
+7 still whoosh 0 -5
+8 where scratch
+8 clean slide 0 -5
+8 sell whoosh 0 -5
+9 caffeine pop
+10 normal pop
+10 five slide 0 -5
+11 nice ding
+11 robbed slide 0 -5
