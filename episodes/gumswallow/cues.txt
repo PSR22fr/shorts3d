@@ -1,0 +1,30 @@
+comp Gumswallow
+music 102 bouncy
+0 gum pop
+0 seven click
+0 live slide 0 -5
+1 nope error
+1 days tick
+1 gone whoosh 0 -5
+2 story pop
+2 true click
+2 tiny slide 0 -5
+3 energy pop
+3 stomach whoosh 0 -5
+4 can't crash
+4 rubber click
+4 down error
+5 sugar pop
+5 mint pop
+5 up error
+6 keeping insert
+7 slow slide
+8 gum pop
+8 comes whoosh 0 -5
+9 corn ding
+10 stuck slam
+10 clump whoosh 0 -5
+11 seen pop
+12 fine ding
+12 meal error
+12 just slide 0 -5
