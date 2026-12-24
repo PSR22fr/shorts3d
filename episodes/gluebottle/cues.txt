@@ -1,0 +1,28 @@
+comp Gluebottle
+music 114 club
+0 paper slam
+0 sticks pop
+0 bottle scratch
+1 long whoosh 0 -5
+1 swimming slide 0 -5
+2 noodles whoosh 0 -5
+3 water slide 0 -5
+4 stuck thud
+4 that's click
+4 tangled slide 0 -5
+5 can't insert
+5 clocks tick
+6 clogged hit
+6 only slide 0 -5
+7 super hit2
+7 dry error
+7 it slide 0 -5
+8 skin hit
+8 water pop
+10 everything hit2
+10 gave slide 0 -5
+11 in hit
+11 one slide 0 -5
+12 squeeze slam
+12 hate ding
+12 it's whoosh 0 -5
