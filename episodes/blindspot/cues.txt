@@ -1,0 +1,28 @@
+comp Blindspot
+music 98 club
+0 hole crash
+0 each pop
+0 told pop
+1 nine click
+2 wall whoosh 0 -5
+3 brain pop
+4 straight hit
+4 no error
+4 right slide 0 -5
+5 yours pop
+5 left click
+5 close whoosh 0 -5
+7 hole crash
+7 vanish scratch
+7 didn't slide 0 -5
+8 black error
+8 wall ding
+8 just slide 0 -5
+9 builder pop
+9 copies whoosh 0 -5
+9 paints slide 0 -5
+10 other thud
+10 notice pop
+11 hole error
+11 behind ding
+11 should ding

@@ -19,7 +19,7 @@ export default make(data, { disc: "#ffe0d0" }, { park: ["parkbg"], eye: ["eyewal
 ]);
 /** the real blind-spot test: right eye on the cross, the cat about 15 degrees to the right when the phone is close */
 function test(c: import("./kit").C, near = false) {
-  c.room("bed").ins(0, 1.25); c.big("blankf7", { y: 1.3, s: 2.1, z: 1.5, m: "still", from: "no" }).big("plusf7", { x: -0.52, y: 1.3, s: 0.3, m: "still", from: "no" }).big("catf7", { x: 0.52, y: 1.27, s: 0.26, m: "still", from: "no", t: "sleep" });
+  c.room("bed").ins(0, 1.25); c.big("blankf7", { y: 1.3, s: 2.1, z: 1.5, m: "still", from: "no" }).big("plusf7", { x: -0.37, y: 1.3, s: 0.28, m: "still", from: "no" }).big("catf7", { x: 0.37, y: 1.27, s: 0.24, m: "still", from: "no", t: "sleep" });
   if (near) c.big("arrowdown", { x: 0, y: 0.95, s: 0.24 + 0.05 * Math.sin(c.f * 0.3), m: "still", from: "no" }).big("phone", { x: 0, y: 1.75, s: 0.24 + 0.05 * Math.sin(c.f * 0.3), m: "still", from: "no" });
   return c;
 }
