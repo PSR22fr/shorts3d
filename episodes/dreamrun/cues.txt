@@ -1,0 +1,26 @@
+comp Dreamrun
+music 106 bouncy
+quiet 1
+0 soup thud
+0 legs whoosh 0 -5
+1 run scratch
+2 off slam
+3 orders tog
+3 kick slide 0 -5
+4 blocks thud
+5 paralyzed insert
+5 good ding
+6 punch slam
+6 do ding
+6 some slide 0 -5
+7 idea pop
+7 run boing
+7 feet pop
+8 nothing scratch
+8 floor error
+9 slow slide
+10 proved scratch
+10 lots slide 0 -5
+11 free ding
+12 slow slide
+12 parked click
