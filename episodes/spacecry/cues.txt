@@ -1,0 +1,26 @@
+comp Spacecry
+music 110 bouncy
+quiet 2
+0 stay hit2
+0 tears whoosh 0 -5
+0 grow whoosh 0 -5
+1 gravity pop
+2 nowhere scratch
+2 fall pop
+2 everything whoosh 0 -5
+3 jelly crash
+4 stick ding
+4 every whoosh 0 -5
+5 drinking slide 0 -5
+6 other slam
+6 crawls slide 0 -5
+7 crying slide 0 -5
+8 soap hit2
+8 eleven click
+8 eye pop
+9 helmet hit
+10 nose pop
+10 rubbed whoosh 0 -5
+11 towel slam
+12 up:1 ding
+12 up whoosh 0 -5
