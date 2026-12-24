@@ -1,0 +1,22 @@
+comp Redeye
+music 110 bouncy
+0 photo hit2
+0 demon slam
+0 why scratch
+1 blood thud
+1 evil error
+2 retina click
+3 fed pop
+4 wide slam
+5 flash slam
+5 close error
+5 fast whoosh 0 -5
+6 camera pop
+6 bounces slide 0 -5
+8 shrink ding
+9 mirror ding
+10 important slam
+11 doctor tog
+11 serious slam
+12 demon pop
+13 lit pop
