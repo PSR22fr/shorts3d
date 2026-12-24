@@ -1,0 +1,29 @@
+comp Firefly
+music 110 sneaky
+quiet 3
+0 butt hit2
+0 yours pop
+0 better slide 0 -5
+1 heat pop
+2 none pop
+2 cook whoosh
+3 work scratch
+3 luciferin click
+3 mixes slide 0 -5
+4 glows thud
+4 cold pop
+5 why scratch
+5 flirting ding
+6 own click
+7 blinks ding
+8 evil slam
+8 copy pop
+9 eats thud
+9 date ding
+10 glow ding
+10 awful boing
+11 lights pop
+11 find scratch
+12 off hit
+12 text tog
+12 somebody whoosh 0 -5
