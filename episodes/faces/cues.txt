@@ -1,0 +1,28 @@
+comp Faces
+music 114 bouncy
+0 angry slam
+0 scared slam
+0 faces pop
+1 no error
+1 help pop
+1 brain whoosh 0 -5
+2 pareidolia click
+3 faces ding
+3 job pop
+3 excited slide 0 -5
+4 person slam
+4 line ding
+5 fast pop
+6 why scratch
+6 equal error
+6 mistakes whoosh 0 -5
+7 silly pop
+7 nothing slide 0 -5
+8 lunch hit2
+8 miss error
+9 wrong click
+9 one ding
+10 stare pop
+11 face pop
+12 isn't error
+13 smile ding
