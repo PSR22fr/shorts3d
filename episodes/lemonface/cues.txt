@@ -1,0 +1,32 @@
+comp Lemonface
+music 110 bouncy
+quiet 2
+0 leave hit2
+0 face pop
+1 shut crash
+1 tight hit
+1 stop error
+2 sour pop
+2 why scratch
+3 acid pop
+4 ripe error
+4 fruit slide 0 -5
+4 food whoosh 0 -5
+5 two click
+5 careful slam
+5 don't boing
+6 lemon pop
+6 taught pop
+7 floods slam
+7 protect ding
+7 teeth ding
+8 drooling pop
+9 sour pop
+10 humans pop
+10 kids whoosh 0 -5
+11 vitamin click
+11 make error
+11 bodies slide 0 -5
+12 no error
+12 more pop
+12 but whoosh 0 -5
