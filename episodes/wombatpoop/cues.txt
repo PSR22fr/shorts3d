@@ -1,0 +1,26 @@
+comp Wombatpoop
+music 102 bouncy
+0 cubes:1 hit
+0 real whoosh 0 -5
+0 corners slide 0 -5
+1 potato whoosh 0 -5
+2 night click
+2 hundred slide 0 -5
+3 square error
+3 hole whoosh 0 -5
+4 squeezes pop
+4 tube slide 0 -5
+5 sausage whoosh 0 -5
+6 stiff click
+6 stretchy click
+7 corners crash
+7 stretchy slide 0 -5
+8 why pop
+8 roll ding
+8 poop slide 0 -5
+9 nobody slide 0 -5
+10 blew whoosh 0 -5
+10 balloon slide 0 -5
+11 chocolate error
+12 message pop
+12 get slide 0 -5
