@@ -1,0 +1,25 @@
+comp Planewindow
+music 106 bouncy
+0 hole slam
+0 panic error
+0 purpose slide 0 -5
+1 ten click
+1 minute tick
+1 thin whoosh 0 -5
+2 hard slam
+2 balloon pop
+2 pushes whoosh 0 -5
+3 three click
+4 strong ding
+4 back pop
+5 backup click
+6 middle pop
+6 lets whoosh 0 -5
+7 fresh ding
+8 fog error
+9 ice pop
+10 inside scratch
+10 touching pop
+10 stop whoosh 0 -5
+11 isn't error
+12 clouds pop
