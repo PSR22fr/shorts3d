@@ -1,0 +1,27 @@
+comp Smellmemory
+music 102 bouncy
+0 six click
+0 how scratch
+1 front slide 0 -5
+2 sorts pop
+2 sends pop
+3 door slam
+3 wait error
+4 two click
+4 feelings whoosh 0 -5
+5 neighbors ding
+6 hit thud
+6 feeling ding
+6 is scratch
+7 saved pop
+8 ten click
+8 before slide 0 -5
+9 older tick
+9 words pop
+10 correct scratch
+10 real ding
+10 feel whoosh 0 -5
+11 hotels ding
+12 careful slam
+13 eighty click
+13 remember pop
