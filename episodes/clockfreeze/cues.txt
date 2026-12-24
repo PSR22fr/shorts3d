@@ -1,0 +1,32 @@
+comp Clockfreeze
+music 98 sneaky
+quiet 1
+0 first crash
+0 doing slam
+1 fine ding
+1 hiding scratch
+1 brain slide 0 -5
+2 glide error
+2 three click
+2 jump whoosh 0 -5
+3 smear crash
+3 photo pop
+4 cuts hit2
+4 blind pop
+4 moment slide 0 -5
+5 jump whoosh 0 -5
+6 moving error
+6 next pop
+7 gone thud
+7 added pop
+7 ninety click
+8 gaps scratch
+8 brain whoosh 0 -5
+9 land crash
+9 brain whoosh 0 -5
+10 stretches thud
+11 idea pop
+11 argue pop
+11 time pop
+12 never ding
+13 you crash
