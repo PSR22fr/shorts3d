@@ -1,0 +1,35 @@
+# Records the voices with Chatterbox (open source, MIT) on GitHub's CPUs. One job per group; results go to a release.
+name: voice
+on:
+  workflow_dispatch:
+    inputs:
+      groups: { description: 'JSON list, e.g. ["bananas salty","helium"]', required: true }
+      engine: { description: "turbo or full", default: turbo }
+      voice: { description: "file in voices/ without .wav", default: man-a }
+      tag: { description: "release tag", required: true }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}", ENGINE: "${{ inputs.engine }}", VOICE: "${{ inputs.voice }}" }
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$TAG" --notes "Voice files"
+  speak:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: { eps: "${{ fromJSON(inputs.groups) }}" }
+    env: { EPS: "${{ matrix.eps }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper soundfile "setuptools<81"
+      - run: |
+          for e in $EPS; do python tools/cbox.py "$ENGINE" "$VOICE" $e && gh release upload "$TAG" out-voice/$e.wav out-voice/$e.json --clobber; done
+          for e in $EPS; do [ -s out-voice/$e.wav ] || exit 1; done
