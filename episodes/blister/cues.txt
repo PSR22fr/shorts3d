@@ -1,0 +1,24 @@
+comp Blister
+music 106 sneaky
+0 balloon thud
+0 foot slide 0 -5
+1 water pop
+1 purpose ding
+1 you whoosh 0 -5
+4 rip crash
+4 thousand click
+5 gap slam
+5 fills slide 0 -5
+6 cushion ding
+6 new ding
+7 out error
+8 roof slam
+8 don't error
+8 ripping whoosh 0 -5
+9 wash pop
+9 cover ding
+10 worse slam
+11 red whoosh
+11 doctor tog
+12 alone ding
+13 never error
