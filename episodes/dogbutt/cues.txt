@@ -1,0 +1,26 @@
+comp Dogbutt
+music 102 sneaky
+quiet 4
+0 butt hit
+0 genius ding
+0 gross whoosh 0 -5
+1 page crash
+1 butt error
+2 two click
+4 who scratch
+4 feels ding
+5 file pop
+5 read slide 0 -5
+6 nose pop
+6 million click
+6 six click
+7 second pop
+7 messages pop
+7 mouth whoosh 0 -5
+8 straight tog
+9 remember pop
+9 time pop
+10 grabbing hit2
+10 phone slide 0 -5
+11 hi boing
+12 hand pop
