@@ -1,0 +1,32 @@
+comp Cutgrass
+music 102 bouncy
+0 cut hit
+0 cry boing
+1 open slam
+1 smelly whoosh 0 -5
+2 mower thud
+2 bite hit2
+3 run pop
+3 kick pop
+3 fights slide 0 -5
+4 shields thud
+4 own pop
+5 police whoosh 0 -5
+6 study pop
+6 caterpillars slide 0 -5
+6 smell whoosh 0 -5
+7 surprise thud
+7 nursery click
+8 couldn't pop
+8 no slide 0 -5
+9 snitches tog
+9 spit whoosh 0 -5
+9 hungry slide 0 -5
+10 yelling thud
+10 thousands boing
+11 beat hit2
+11 mower pop
+12 bottom pop
+12 back pop
+12 comes slide 0 -5
+13 sorry boing
