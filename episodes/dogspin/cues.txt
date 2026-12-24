@@ -1,0 +1,22 @@
+comp Dogspin
+music 102 bouncy
+quiet 2
+0 flop hit
+0 once whoosh
+1 loading click
+2 sure scratch
+2 ideas pop
+3 beds pop
+3 didn't error
+3 grass whoosh 0 -5
+4 nest ding
+5 snakes slam
+6 look pop
+7 smooth ding
+7 messy whoosh 0 -5
+8 more whoosh
+9 perfect ding
+10 sore slam
+10 vet slide 0 -5
+11 bag pop
+12 else hit
