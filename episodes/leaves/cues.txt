@@ -1,0 +1,29 @@
+comp Leaves
+music 98 bouncy
+0 don't error
+0 whole pop
+1 hiding pop
+2 chlorophyll click
+2 food pop
+2 catches whoosh 0 -5
+3 covers pop
+4 shorter tick
+4 cold pop
+4 math pop
+5 costs slam
+5 year ding
+5 breaks slide 0 -5
+6 finally hit
+6 show ding
+6 yellow whoosh 0 -5
+7 red hit2
+7 fresh ding
+8 protect pop
+9 cuts slam
+9 wall pop
+10 fired hit
+11 water pop
+11 snow pop
+11 catch whoosh 0 -5
+12 pretty ding
+12 fridge pop
