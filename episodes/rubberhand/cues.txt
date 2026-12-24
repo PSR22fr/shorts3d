@@ -1,0 +1,31 @@
+comp Rubberhand
+music 110 sneaky
+0 rubber ding
+0 minute tick
+0 less whoosh 0 -5
+1 wall slam
+1 rubber whoosh 0 -5
+2 same slide 0 -5
+3 feels slam
+4 mine hit2
+5 many pop
+5 rubber ding
+5 brush whoosh 0 -5
+6 panic crash
+7 hurt thud
+7 people whoosh 0 -5
+7 toy slide 0 -5
+8 furniture boing
+8 touched whoosh 0 -5
+9 easy scratch
+9 guesses pop
+9 list whoosh 0 -5
+10 matches hit2
+10 package ding
+10 signs whoosh 0 -5
+11 own ding
+11 feel slide 0 -5
+12 hand pop
+12 yours scratch
+12 sure whoosh 0 -5
+13 they pop
