@@ -1,0 +1,24 @@
+comp Heartskip
+music 102 club
+quiet 1
+0 thump hit
+0 thump:1 thud
+0 that scratch
+1 skipped scratch
+1 opposite slam
+2 extra click
+3 time tick
+4 hits hit2
+5 weak pop
+5 up error
+6 time ding
+6 drummer slide 0 -5
+8 thump hit
+9 everybody ding
+10 stress slam
+10 sleep pop
+11 dizzy whoosh
+11 hurts ding
+11 doctor tog
+12 didn't ding
+13 solo slam
