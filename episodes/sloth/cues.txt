@@ -1,0 +1,29 @@
+comp Sloth
+music 114 bouncy
+quiet 4
+0 risks slam
+0 poops pop
+1 safe ding
+2 slowly slide
+3 anything hit
+3 killed whoosh 0 -5
+4 there pop
+4 nobody scratch
+5 idea pop
+5 eggs pop
+5 fur whoosh 0 -5
+6 green pop
+6 see pop
+6 harder whoosh 0 -5
+7 disguise click
+8 dating ding
+8 here boing
+9 awful error
+9 days slide
+9 leaves whoosh 0 -5
+10 really slam
+10 third click
+11 shrink ding
+12 hurry pop
+12 worse pop
+12 somebody slide 0 -5
