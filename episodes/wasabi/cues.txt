@@ -1,0 +1,27 @@
+comp Wasabi
+music 102 club
+0 costume hit
+0 wearing slide 0 -5
+1 colour whoosh 0 -5
+2 ninety click
+2 sells ding
+2 says slide 0 -5
+3 diva whoosh 0 -5
+3 shade slide 0 -5
+4 strange pop
+4 isn't pop
+4 until whoosh 0 -5
+5 crash hit2
+5 grate whoosh 0 -5
+5 out whoosh 0 -5
+6 slaps thud
+6 this whoosh 0 -5
+7 fifteen tick
+8 job click
+8 less slide 0 -5
+9 fire hit
+10 nose pop
+10 except slide 0 -5
+11 hello boing
+12 hard ding
+12 costume slide 0 -5
