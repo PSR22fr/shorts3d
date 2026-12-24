@@ -1,0 +1,26 @@
+comp Scabitch
+music 110 sneaky
+0 crazy hit2
+0 itch pop
+1 ruin slam
+2 crew click
+3 skin ding
+3 build slide 0 -5
+4 help tog
+4 histamine click
+5 itch slam
+6 scratch hit2
+6 difference scratch
+6 yell whoosh 0 -5
+7 tug slam
+8 dry pop
+8 worse slam
+9 rip thud
+9 over tick
+9 crew slide 0 -5
+10 scar click
+11 moist pop
+11 press pop
+11 cool pop
+12 working ding
+12 cook whoosh
