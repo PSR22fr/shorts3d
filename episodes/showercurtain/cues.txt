@@ -1,0 +1,21 @@
+comp Showercurtain
+music 106 bouncy
+quiet 1
+0 hug ding
+1 why scratch
+2 argued pop
+3 hot whoosh
+3 cold whoosh 0 -5
+4 cold pop
+4 whole error
+5 fifty crash
+6 hiding pop
+7 tornado hit2
+8 in crash
+8 low pop
+8 sucks whoosh 0 -5
+9 award ding
+10 heavier pop
+10 magnets slide 0 -5
+11 stick ding
+12 trying ding
