@@ -1,0 +1,28 @@
+comp Astrofloat
+music 106 club
+quiet 3
+0 there thud
+0 no error
+0 except whoosh 0 -5
+1 ninety click
+1 gravity slide 0 -5
+2 float error
+2 tired pop
+3 right hit2
+3 float scratch
+3 because slide 0 -5
+4 butt hit
+4 over whoosh 0 -5
+7 ground scratch
+7 missing boing
+7 because slide 0 -5
+8 harder slam
+8 falls slide 0 -5
+9 throw pop
+9 hour whoosh
+9 still slide 0 -5
+11 missing boing
+11 falling slide 0 -5
+12 flying error
+12 missing ding
+12 falling slide 0 -5
