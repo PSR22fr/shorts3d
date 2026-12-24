@@ -1,0 +1,30 @@
+comp Stalechips
+music 106 bouncy
+quiet 1
+0 hard pop
+0 soft pop
+0 side slam
+1 what's scratch
+2 water crash
+3 crunch hit
+5 sponge pop
+5 gone error
+6 opposite slam
+6 water pop
+6 soft pop
+7 twist slam
+7 dries error
+7 bread slide 0 -5
+8 crystals hit
+8 locks insert
+8 water pop
+9 worst hit2
+9 fastest pop
+10 heat whoosh
+10 while tick
+10 crystals whoosh 0 -5
+11 dries ding
+11 hot whoosh 0 -5
+12 close insert
+12 begging boing
+12 both slide 0 -5
