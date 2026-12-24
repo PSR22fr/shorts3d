@@ -1,0 +1,28 @@
+comp Eyebooger
+music 102 sneaky
+0 who scratch
+1 you slam
+1 night pop
+2 tears pop
+2 water whoosh 0 -5
+3 junk ding
+4 windshield ding
+4 wipe slide 0 -5
+5 thousands click
+6 asleep pop
+6 off error
+6 wipers whoosh 0 -5
+7 drain click
+7 nose slide 0 -5
+8 dries pop
+8 boogers click
+9 normal ding
+9 crew pop
+10 green pop
+10 glued insert
+10 infection pop
+11 dirty pop
+11 don't error
+11 wet pop
+12 trash hit
+12 looking slide 0 -5
