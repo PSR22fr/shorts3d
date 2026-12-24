@@ -1,0 +1,31 @@
+comp Octopus
+music 102 sneaky
+0 blood pop
+0 think pop
+0 blue whoosh 0 -5
+1 arms pop
+2 million click
+2 head pop
+2 most whoosh 0 -5
+3 arms slam
+4 taste pop
+4 touch pop
+4 brain pop
+5 pain slam
+5 while tick
+6 two click
+6 third click
+7 stops thud
+7 tired pop
+7 crawl slide
+8 copper click
+8 iron click
+8 yours slide 0 -5
+9 cold pop
+9 air pop
+10 squeeze pop
+10 hard slam
+10 beak whoosh 0 -5
+11 escaped slide
+12 aliens thud
+12 octopus pop
