@@ -1,0 +1,28 @@
+comp Figwasp
+music 110 sneaky
+0 never hit2
+0 squeezing slide 0 -5
+1 hungry error
+1 flowers slide 0 -5
+2 fruit error
+2 ball whoosh 0 -5
+2 inside slide 0 -5
+3 rips slam
+4 worst click
+5 dies hit
+5 eggs slide 0 -5
+6 hatch slam
+6 wings pop
+6 boys whoosh 0 -5
+7 tunnel hit
+7 girlfriend ding
+8 home pop
+8 boys slide 0 -5
+9 certainly pop
+10 wasp slide 0 -5
+11 seeds ding
+11 breaks whoosh 0 -5
+11 crunch slide 0 -5
+12 hundreds whoosh 0 -5
+13 fruit pop
+13 bouquet pop
