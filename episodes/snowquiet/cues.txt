@@ -1,0 +1,29 @@
+comp Snowquiet
+music 106 club
+0 quiet pop
+0 real ding
+0 it's whoosh 0 -5
+1 snow hit2
+1 down pop
+2 solid error
+2 air ding
+3 tiny whoosh 0 -5
+4 stuck insert
+5 foam pop
+5 studio pop
+6 centimeters click
+6 sound pop
+6 soak whoosh 0 -5
+7 outside error
+7 fewer pop
+7 hiding pop
+8 hard hit
+8 melts pop
+8 smooth ding
+9 further slam
+10 fresh pop
+11 crunch hit2
+11 breaking slam
+11 thousands slide 0 -5
+12 city pop
+12 blanket whoosh 0 -5
