@@ -1,0 +1,31 @@
+comp Coldbattery
+music 102 sneaky
+0 dies hit
+0 lied pop
+1 leave error
+1 frozen pop
+2 power pop
+3 juice pop
+4 thick pop
+4 down pop
+4 everything whoosh 0 -5
+5 now hit
+5 fast slide
+5 battery whoosh 0 -5
+6 empty scratch
+6 safe insert
+6 shuts slide 0 -5
+7 twenty slam
+7 warm whoosh
+7 there ding
+8 body ding
+9 don't error
+9 hate slam
+9 batteries whoosh 0 -5
+10 break thud
+10 never error
+11 electric pop
+11 winter pop
+11 don't slide 0 -5
+12 dead error
+13 monday click
