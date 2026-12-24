@@ -1,0 +1,25 @@
+comp Giraffefaint
+music 114 bouncy
+0 imagine slide 0 -5
+1 two click
+2 twice hit
+2 and whoosh 0 -5
+3 thirsty pop
+3 down pop
+3 water slide 0 -5
+4 down slam
+6 fill crash
+6 drops pop
+6 so whoosh 0 -5
+7 scary slam
+7 back pop
+7 head whoosh 0 -5
+8 seconds tick
+8 really slide 0 -5
+8 heart whoosh 0 -5
+9 skin hit
+9 socks thud
+9 legs scratch
+10 any error
+10 stand whoosh 0 -5
+11 it's slide 0 -5
