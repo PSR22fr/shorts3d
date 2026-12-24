@@ -1,0 +1,29 @@
+comp Earwax
+music 110 bouncy
+0 trouble hit2
+0 gross pop
+1 dirt error
+1 purpose ding
+1 makes slide 0 -5
+2 skin click
+3 bugs pop
+3 stuck insert
+3 dust slide 0 -5
+4 dry pop
+5 clean pop
+6 slowly tick
+6 moving whoosh 0 -5
+7 out slide
+7 jaw slide 0 -5
+8 deeper crash
+8 swabs scratch
+8 push slide 0 -5
+9 plug click
+9 don't pop
+9 inside error
+10 gene click
+10 wet slide 0 -5
+11 smell pop
+12 alone pop
+12 born pop
+12 before whoosh 0 -5
