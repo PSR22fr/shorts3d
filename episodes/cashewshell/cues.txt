@@ -1,0 +1,32 @@
+comp Cashewshell
+music 102 club
+0 purpose hit
+0 shell scratch
+0 that's slide 0 -5
+1 itchy hit2
+1 oil click
+1 burn slide 0 -5
+2 related ding
+3 hugs error
+4 often crash
+4 hand pop
+4 crack slide 0 -5
+5 raw error
+5 off ding
+5 heated slide 0 -5
+6 weirder slam
+6 look slide 0 -5
+7 upside whoosh
+7 fruit whoosh 0 -5
+7 someone slide 0 -5
+8 one click
+8 twenty whoosh 0 -5
+9 day tick
+9 bother error
+9 spoil slide 0 -5
+10 job pop
+10 paint slide 0 -5
+10 car whoosh 0 -5
+11 back slide 0 -5
+12 armed slam
+12 shy error
