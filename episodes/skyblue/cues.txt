@@ -1,0 +1,23 @@
+comp Skyblue
+music 106 club
+0 blue scratch
+0 ocean error
+1 every hit2
+2 tiny slide 0 -5
+3 past ding
+4 crashes hit
+4 bounces slide 0 -5
+5 everywhere pop
+6 violet slam
+6 purple scratch
+7 less pop
+7 bad pop
+7 eyes slide 0 -5
+8 way pop
+9 make ding
+9 red whoosh 0 -5
+10 backwards whoosh
+10 blue pop
+10 sunset slide 0 -5
+11 painted error
+12 lost scratch
