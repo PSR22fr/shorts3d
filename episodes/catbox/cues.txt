@@ -1,0 +1,22 @@
+comp Catbox
+music 102 sneaky
+0 box hit
+0 sleeps slide 0 -5
+1 broken pop
+1 hiding whoosh 0 -5
+2 hunted slam
+2 bigger slide 0 -5
+3 perfect ding
+3 everything pop
+4 castle pop
+5 didn't pop
+6 calmed ding
+7 warm whoosh
+7 hotter pop
+9 weird slam
+9 isn't slide 0 -5
+10 fake scratch
+11 box pop
+11 enough ding
+12 stop error
+12 box ding
