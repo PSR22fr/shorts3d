@@ -1,0 +1,27 @@
+comp Humnose
+music 106 club
+0 pinch thud
+0 wait tick
+0 try slide 0 -5
+1 right pop
+1 squeak boing
+1 maybe slide 0 -5
+2 wind whoosh 0 -5
+3 shakes slide 0 -5
+4 and whoosh 0 -5
+5 pinch slam
+5 over pop
+5 traffic whoosh 0 -5
+6 mama boing
+6 baba boing
+6 it slide 0 -5
+7 cold boing
+7 funny slide 0 -5
+8 behind whoosh 0 -5
+8 caves slide 0 -5
+9 one whoosh 0 -5
+10 ninety slam
+10 six whoosh 0 -5
+11 stops scratch
+11 free click
+12 go whoosh 0 -5
