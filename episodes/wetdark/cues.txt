@@ -1,0 +1,28 @@
+comp Wetdark
+music 114 bouncy
+quiet 1
+0 spill pop
+0 knows pop
+0 darker scratch
+1 dark error
+1 weird scratch
+2 eye pop
+2 bounces whoosh 0 -5
+3 air pop
+4 lots pop
+5 gaps pop
+6 lost scratch
+7 darker hit2
+7 less pop
+8 sand pop
+8 roads pop
+8 hair pop
+9 white slam
+9 through pop
+9 light slide 0 -5
+10 dries pop
+10 air pop
+10 happened ding
+11 stain error
+11 hiding pop
+12 sink boing
