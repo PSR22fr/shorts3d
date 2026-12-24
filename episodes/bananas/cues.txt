@@ -1,0 +1,20 @@
+comp Bananas
+music 114 bouncy
+0 overnight slam
+1 bad slam
+2 ethylene click
+3 up slam
+4 sweet pop
+4 soft whoosh 0 -5
+5 everybody boing
+6 gossip boing
+6 fruit boing
+7 spoil slam
+8 blast hit
+9 slow slide
+9 away error
+10 stems ding
+11 avocado pop
+11 banana pop
+11 paper slide 0 -5
+12 sorry boing

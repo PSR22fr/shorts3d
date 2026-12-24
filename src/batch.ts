@@ -1,6 +1,7 @@
 // written by batch100/register.py
 import applebrown from "./ep-applebrown";
 import asparagus from "./ep-asparagus";
+import bananas from "./ep-bananas";
 import beans from "./ep-beans";
 import birdwire from "./ep-birdwire";
 import cereal from "./ep-cereal";
@@ -29,4 +30,4 @@ import salty from "./ep-salty";
 import stubtoe from "./ep-stubtoe";
 import toastfall from "./ep-toastfall";
 import toothpaste from "./ep-toothpaste";
-export const BATCH = { Applebrown: applebrown, Asparagus: asparagus, Beans: beans, Birdwire: birdwire, Cereal: cereal, Cilantro: cilantro, Coffeepoop: coffeepoop, Dessert: dessert, Earwax: earwax, Eyebooger: eyebooger, Flamingo: flamingo, Flyswat: flyswat, Garlic: garlic, Honey: honey, Knead: knead, Mentos: mentos, Microwave: microwave, Nostril: nostril, Papercut: papercut, Petrichor: petrichor, Phantom: phantom, Pineapple: pineapple, Pizzaburn: pizzaburn, Poolsmell: poolsmell, Poprocks: poprocks, Prealarm: prealarm, Salty: salty, Stubtoe: stubtoe, Toastfall: toastfall, Toothpaste: toothpaste };
+export const BATCH = { Applebrown: applebrown, Asparagus: asparagus, Bananas: bananas, Beans: beans, Birdwire: birdwire, Cereal: cereal, Cilantro: cilantro, Coffeepoop: coffeepoop, Dessert: dessert, Earwax: earwax, Eyebooger: eyebooger, Flamingo: flamingo, Flyswat: flyswat, Garlic: garlic, Honey: honey, Knead: knead, Mentos: mentos, Microwave: microwave, Nostril: nostril, Papercut: papercut, Petrichor: petrichor, Phantom: phantom, Pineapple: pineapple, Pizzaburn: pizzaburn, Poolsmell: poolsmell, Poprocks: poprocks, Prealarm: prealarm, Salty: salty, Stubtoe: stubtoe, Toastfall: toastfall, Toothpaste: toothpaste };
