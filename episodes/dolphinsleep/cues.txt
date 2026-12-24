@@ -1,0 +1,24 @@
+comp Dolphinsleep
+music 106 club
+quiet 2
+0 drown slam
+0 asleep whoosh 0 -5
+1 every hit2
+1 breathe pop
+1 breath pop
+2 half crash
+2 sleep scratch
+3 sleep pop
+3 up alarm
+4 air pop
+5 sharks thud
+5 open ding
+5 friends whoosh 0 -5
+6 switch whoosh
+7 time tick
+8 fifteen whoosh 0 -5
+9 month tick
+10 half pop
+11 night pop
+11 lighter pop
+12 dolphin ding
