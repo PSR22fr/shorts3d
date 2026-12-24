@@ -1,0 +1,31 @@
+comp Deadbug
+music 102 bouncy
+quiet 1
+0 back hit
+0 dramatic slide 0 -5
+1 proved scratch
+1 clues pop
+1 experts whoosh 0 -5
+2 limp slide 0 -5
+3 curl hit
+3 too ding
+3 dead slide 0 -5
+4 fold hit2
+4 straight ding
+5 over crash
+6 falls thud
+7 easy ding
+7 flips slide 0 -5
+8 nerves crash
+8 kicks:1 whoosh
+8 kicks whoosh 0 -5
+9 push click
+9 pump whoosh 0 -5
+10 curl thud
+10 stops error
+10 eight whoosh 0 -5
+11 really pop
+11 claw slide 0 -5
+12 weight pop
+13 dramatic error
+13 go pop
