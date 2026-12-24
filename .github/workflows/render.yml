@@ -18,7 +18,7 @@ env:
   TAG: render-${{ github.run_number }}
   COMP: ${{ inputs.video }}
 concurrency:
-  group: render
+  group: render-${{ inputs.video }}
   cancel-in-progress: false
 jobs:
   prepare:
