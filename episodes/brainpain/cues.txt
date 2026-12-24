@@ -1,0 +1,23 @@
+comp Brainpain
+music 110 bouncy
+0 awake pop
+0 won't error
+1 pain slam
+1 own error
+1 can't whoosh 0 -5
+2 shout boing
+4 any pop
+5 numb pop
+5 talk boing
+6 need slam
+7 don't hit
+7 count boing
+7 talking pop
+8 guitar pop
+9 headache slam
+9 hurts error
+9 isn't whoosh 0 -5
+10 vessels pop
+10 wrapping pop
+12 blame pop
+13 messenger pop
