@@ -1,0 +1,23 @@
+comp Zebra
+music 106 bouncy
+quiet 1
+0 stripes scratch
+0 yellow pop
+1 confuses scratch
+2 work error
+2 eat pop
+3 flies slam
+3 smaller pop
+4 nasty pop
+5 watched pop
+6 land error
+7 bumped hit2
+7 kept whoosh 0 -5
+8 eyes scratch
+8 slow slide
+8 forget slide 0 -5
+9 half click
+10 fingerprint pop
+11 lions error
+12 bug pop
+12 buy pop
