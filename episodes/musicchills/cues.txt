@@ -1,0 +1,29 @@
+comp Musicchills
+music 114 bouncy
+quiet 1
+0 up slam
+0 song pop
+0 arm whoosh 0 -5
+1 goosebumps scratch
+2 cold pop
+2 neither scratch
+2 scared slide 0 -5
+3 next scratch
+3 song pop
+4 drops slam
+4 up pop
+4 voice slide 0 -5
+5 treat thud
+5 surprise ding
+6 dopamine pop
+6 food pop
+7 before tick
+7 coming slam
+7 because whoosh 0 -5
+8 fear pop
+9 smiling ding
+10 everyone error
+10 half click
+11 stronger pop
+12 congratulations ding
+13 speakers pop
