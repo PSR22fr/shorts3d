@@ -1,0 +1,32 @@
+comp Sleepparalysis
+music 102 sneaky
+0 standing hit
+0 can't insert
+0 somebody slide 0 -5
+1 panic error
+1 paralysis click
+1 called whoosh 0 -5
+2 off slam
+2 switches whoosh 0 -5
+3 on ding
+4 locked hit
+4 first alarm
+4 body whoosh 0 -5
+5 leaking pop
+5 dream slide 0 -5
+6 makes slam
+6 reason scratch
+7 weight hit
+7 footsteps whoosh 0 -5
+8 demon slam
+8 witch whoosh 0 -5
+9 minute click
+10 stressed slam
+10 back pop
+11 breathe pop
+11 toe ding
+11 wiggle slide 0 -5
+12 doctor tog
+13 nobody error
+13 wrong pop
+13 just whoosh 0 -5
