@@ -1,0 +1,26 @@
+comp Woodpecker
+music 98 club
+0 slams crash
+0 damage slam
+0 why scratch
+1 padding pop
+2 wrong hit2
+3 two click
+4 soft pop
+4 gently pop
+5 hammer crash
+5 didn't error
+6 squishy pop
+6 terrible error
+7 saves scratch
+7 tiny click
+8 away ding
+9 hurt slam
+10 long slam
+10 wraps whoosh
+11 helmet error
+11 bugs pop
+11 grabbing whoosh 0 -5
+12 care hit2
+12 tough ding
+12 small whoosh 0 -5
