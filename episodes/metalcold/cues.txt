@@ -1,0 +1,28 @@
+comp Metalcold
+music 114 sneaky
+0 freezing slam
+0 fine ding
+0 same click
+1 feeling error
+1 yourself slide 0 -5
+2 can't error
+3 fast tick
+4 thief hit2
+4 grabs slide 0 -5
+5 cools pop
+5 cold boing
+5 brain whoosh 0 -5
+6 lazy slide
+6 warms whoosh
+7 warm ding
+7 speed tick
+7 same whoosh 0 -5
+8 wooden slide 0 -5
+9 first ding
+9 feeding whoosh 0 -5
+10 burns crash
+10 hot whoosh
+10 okay ding
+11 freeze hit2
+11 never error
+12 trap slam
