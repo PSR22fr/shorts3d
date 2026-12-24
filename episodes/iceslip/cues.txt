@@ -1,0 +1,26 @@
+comp Iceslip
+music 98 sneaky
+0 slippery crash
+0 hundred click
+1 weight pop
+2 heavy pop
+2 close error
+3 heat whoosh
+3 water pop
+4 still thud
+4 helps ding
+5 never error
+6 stuck insert
+7 roll slam
+7 nobody scratch
+7 wobble slide 0 -5
+8 marbles hit
+9 minus click
+9 love ding
+9 ice slide 0 -5
+10 stop insert
+10 grippy ding
+11 arguing pop
+12 fall slam
+12 hard scratch
+12 tell whoosh 0 -5
