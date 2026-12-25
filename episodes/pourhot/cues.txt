@@ -1,0 +1,25 @@
+comp Pourhot
+music 98 sneaky
+0 hot whoosh 0 -5
+1 tell error
+1 ears slide 0 -5
+2 seven thud
+3 sure error
+3 fail ding
+4 cold slide 0 -5
+4 hot whoosh 0 -5
+5 splashes slide 0 -5
+6 hot whoosh 0 -5
+6 bigger slide 0 -5
+7 bong crash
+7 tiny slide 0 -5
+8 secret pop
+8 sure scratch
+8 nobody whoosh 0 -5
+9 kids slide 0 -5
+10 learned ding
+10 tea whoosh 0 -5
+10 baths slide 0 -5
+11 pour slide 0 -5
+12 finger hit2
+12 safer slide 0 -5
