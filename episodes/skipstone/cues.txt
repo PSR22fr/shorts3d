@@ -1,0 +1,35 @@
+comp Skipstone
+music 106 bouncy
+quiet 1
+0 lake thud
+0 throw whoosh 0 -5
+0 runs slide 0 -5
+1 why scratch
+1 lake whoosh 0 -5
+2 shoves hit
+2 shoves:1 thud
+2 and slide 0 -5
+3 again slam
+4 flat hit
+4 nose thud
+4 back ding
+5 threw crash
+5 discs whoosh 0 -5
+6 twenty click
+6 open ding
+6 laptop slide 0 -5
+7 why scratch
+7 over scratch
+8 spinning crash
+8 keeps whoosh 0 -5
+9 just slide 0 -5
+10 record ding
+10 eighty click
+10 one slide 0 -5
+11 flick crash
+11 flat ding
+12 ducks thud
+12 sure pop
+13 fish slam
+13 sinks pop
+13 feeding slide 0 -5
