@@ -12,7 +12,7 @@ export default make(data, { disc: "#fbdce8" }, { party: ["voice_party"], throat:
   [["", c => c.room("lab").ins().big("weight", {}).pop("heavy", "gas")], ["monster", c => c.room("lab").ins().big("monster", {}).hit("monster", 0.7)]],
   [["", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("serious", "bang")], ["there's", c => c.room("lab").ins().big("lungs", {}).pop("no", "cross")]],
   [["", c => c.room("party").close().who("P5", 0, "dazed").pop("faint", "spin5")], ["tank", c => c.room("lab").ins().big("skull5", {}).pop("kill", "bang").alarm()]],
-  [["", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "up" }).pop("alone", "cross")]],
+  [["", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "up" }).pop("breathe", "cross").pop("balloon", "helballoon", "l", "", 1.2)]],
   [["", c => c.room("lab").ins().big("helballoon", {}).pop("easy", "q")], ["light", c => c.room("space").ins().big("helballoon", { y: 0.8, to: [0, 1.6], s: 0.6, from: "no" })]],
   [["", c => c.room("space").ins().big("helballoon", { t: "sad", m: "tilt" }).pop("goodbye", "bubble", "t", "BYE!", 1.2)]],
 ]);

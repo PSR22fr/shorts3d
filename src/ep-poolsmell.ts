@@ -3,7 +3,7 @@ import data from "./words-poolsmell.json";
 import { make, LAB } from "./kit";
 export default make(data, { disc: "#d8f0fa", day: "#cfeef8" }, { pool: ["shiver_pool"], lab: LAB, water: ["shower_head"], bath: ["shower_bath"], wc: ["grey_bath"] }, [
   [["", c => c.mid().who("YOU", -0.3, "content", { arm: "up" }).stream("steam", { a: [-1.2, 0.9], b: [1.0, 2.0], s: 0.4 }).pop("strong", "nose")], ["doesn't", c => c.ins().big("poolsign", { t: "CLEAN", m: "still" }).pop("doesn't", "cross")]],
-  [["", c => c.close().who("YOU", 0, "terror", { m: "shake" }).pop("peed", "peedrop", "r", "evil", 1.6).hit("peed", 1)]],
+  [["", c => c.close().who("YOU", 0, "terror", { m: "shake" }).pop("pee", "peedrop", "r", "evil", 1.6).hit("pee", 1)]],
   [["", c => c.ins().big("poolsign", { m: "still" }).pop("clean", "star")], ["barely", c => c.close().who("YOU", 0, "relief").pop("smells", "nose").pop("all", "tick", "l")]],
   [["", c => c.room("water").low().big("chlorine", { y: 1.4, s: 1.3 }).pop("chlorine", "medal")], ["kills", c => c.room("water").ins().big("chlorine", { t: "angry", x: -0.25, s: 0.6, m: "shake" }).stream("microbe", { a: [0.1, 1.3], b: [0.8, 1.6], s: 0.28, n: 3, t: "#5cc46a,shock", spin: true }).hit("kills", 0.6)]],
   [["", c => c.room("water").ins().big("chlorine", { x: -0.5, s: 0.55, to: [-0.22, 1.25], from: "no" }).big("peedrop", { x: 0.5, s: 0.55, to: [0.22, 1.25], from: "no" })], ["stuck", c => c.room("water").ins().big("chloramine", { m: "shake" }).hit("stuck", 0.6).pop("new", "bang")]],

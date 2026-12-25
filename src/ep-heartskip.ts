@@ -14,7 +14,7 @@ export default make(data, { disc: "#ffd4d8" }, { home: ["laugh_room"], chest: ["
   [["", c => c.room("chest").ins().big("heart", { m: "shake", s: 1.1 }).hit("thump", 1)]],
   [["", c => c.room("home").mid().crowd(["P0", "P1", "P2", "P3", "P4"], ["content", "smile"], undefined, undefined, 0.8).pop("everybody", "heart", "t")]],
   [["", c => c.room("home").ins().big("mug", {})], ["stress", c => c.room("home").close().who("YOU", 0, "overwhelmed", { m: "shake" }).pop("stress", "bang").pop("sleep", "moon", "l")]],
-  [["", c => c.room("lab").close().who("P5", 0, "dazed").pop("dizzy", "spin5").pop("hurts", "heart", "l")], ["see", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("doctor", "phone", "r", "DOCTOR")]],
+  [["", c => c.room("lab").close().who("P5", 0, "dazed").pop("dizzy", "spin5")], ["see", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("doctor", "phone", "r", "DOCTOR")], ["chest", c => c.room("lab").close().who("P5", 0, "terror").pop("hurts", "heart", "l").pop("help", "phone", "r", "HELP")]],
   [["", c => c.room("lab").ins().big("ecg", { m: "still" }).pop("didn't", "tick")]],
   [["", c => c.room("chest").mid().big("drum", { x: 0, y: 0.9, s: 1.3, t: Math.floor(c.f / 4) % 2 ? "hit" : "" }).big("heart", { y: 1.9, s: 0.9, z: 0.4 }).hit("solo", 0.8)]],
 ]);
