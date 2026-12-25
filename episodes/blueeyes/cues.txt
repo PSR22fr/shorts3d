@@ -2,7 +2,6 @@ comp Blueeyes
 music 106 bouncy
 quiet 4
 0 blue:1 thud
-0 there's whoosh 0 -5
 1 one error
 1 brown slide 0 -5
 2 green whoosh 0 -5
