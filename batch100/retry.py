@@ -9,8 +9,11 @@ def rescue(c, title):   # the video may be on GitHub although the download faile
         R = json.loads(subprocess.run(["gh", "release", "list", "-L", "40", "--json", "name,tagName,createdAt,publishedAt"], capture_output=True, text=True, encoding="utf8").stdout)
         R = [r for r in R if r["name"].startswith(c + " (") and time.mktime(time.strptime(r["publishedAt"], "%Y-%m-%dT%H:%M:%SZ")) - time.timezone > t0 - 60]
         if not R: return False
-        tag = max(R, key=lambda r: r["publishedAt"])["tagName"]; f = f"out/final/{title}.mp4"; tmp = f"out/_rescue-{c}.mp4"
-        if subprocess.run(["gh", "release", "download", tag, "-p", "short.mp4", "-O", tmp, "--clobber"], capture_output=True).returncode: return False
+        f = f"out/final/{title}.mp4"; tmp = f"out/_rescue-{c}.mp4"
+        for r in sorted(R, key=lambda r: r["publishedAt"], reverse=True):
+            tag = r["tagName"]
+            if not subprocess.run(["gh", "release", "download", tag, "-p", "short.mp4", "-O", tmp, "--clobber"], capture_output=True).returncode: break
+        else: return False
         d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", tmp], capture_output=True, text=True).stdout)
         os.replace(tmp, f); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf", f"fps=32/{d},scale=216:-1,tile=8x4", "-frames:v", "1", f"out/final-{c}.jpg"])
         print(time.strftime("%H:%M"), "rescued", c, tag, flush=True); return True
@@ -22,6 +25,8 @@ while not os.path.exists("batch100/STOP"):
     for c in now:
         new = now[c] > seen[c] or (first and c in Q and not os.path.exists(f"out/final/{Q[c]}.mp4"))
         if new and c in Q and used[c] < 3 and os.path.exists(f"out/tried/{c}"):
+            f = f"out/final/{Q[c]}.mp4"
+            if os.path.exists(f) and os.path.getmtime(f) > os.path.getmtime(f"out/tried/{c}"): continue   # already saved by hand
             if rescue(c, Q[c]): continue
             used[c] += 1; os.remove(f"out/tried/{c}"); print(time.strftime("%H:%M"), "back in line:", c, flush=True)
     seen, first = now, False; time.sleep(120)
