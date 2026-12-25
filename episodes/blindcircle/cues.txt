@@ -9,7 +9,6 @@ music 106 club
 5 lost error
 6 blame ding
 6 right slide 0 -5
-6 don't whoosh 0 -5
 7 straight slide 0 -5
 8 feet whoosh 0 -5
 9 wrong slide 0 -5
