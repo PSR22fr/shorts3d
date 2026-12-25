@@ -1,0 +1,21 @@
+comp Slowline
+music 106 sneaky
+0 now whoosh 0 -5
+0 coins slide 0 -5
+1 cursed error
+2 fastest slide 0 -5
+3 guess click
+3 two whoosh 0 -5
+4 lost slide 0 -5
+4 melon whoosh 0 -5
+5 win slide 0 -5
+6 winners whoosh 0 -5
+6 remember slide 0 -5
+7 math whoosh 0 -5
+8 hello slide 0 -5
+9 three slam
+10 beat whoosh 0 -5
+12 one slide 0 -5
+12 stop whoosh 0 -5
+13 one ding
+13 wrong slide 0 -5
