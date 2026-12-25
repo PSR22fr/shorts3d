@@ -8,7 +8,7 @@ export default make(data, { disc: "#a8b4a8", day: "#c0c8e4" }, { storm: ["storm"
   [["", c => c.room("lab").ins().big("cloud", { m: "pulse", s: 0.5 + 0.5 * c.e, from: "no" })], ["blows", c => c.room("storm").ins().big("boom5", { m: "shake" }).hit("blows", 1)]],
   [["", c => c.room("storm").ins().big("boom5", { m: "pulse" }).pop("thunder", "sound5")], ["exploding", c => c.room("storm").low().who("YOU", 0, "shock", { m: "shake" }).hit("exploding", 1)]],
   [["", c => c.room("lab").close().who("SCI", 0, "thinking").pop("rumble", "sound5").pop("bang", "bang", "l")]],
-  [["", c => c.room("storm").ins().big("bolt", { s: 1.1 }).pop("miles", "tag", "t", "MILES LONG", 1.3)], ["bottom", c => c.room("storm").ins().big("bolt", { from: "no", s: 1.1 }).stream("sound5", { a: [0, 0.8], b: [-0.8, 1.0], s: 0.25, n: 4, z: 1.8 }).pop("later", "snail")]],
+  [["", c => c.room("storm").ins().big("bolt", { s: 1.1 }).pop("miles", "tag", "t", "MILES LONG", 1.3)], ["bottom", c => c.room("storm").ins().big("bolt", { from: "no", s: 1.1 }).stream("sound5", { a: [0.1, 0.98], b: [0.4, 1.12], s: 0.2, w: 0.05, n: 3, z: 1.8 }).pop("later", "snail")]],
   [["", c => c.room("storm").ins().big("bolt", { from: "l" }).pop("sound", "snail")], ["see", c => c.room("storm").ins().big("eye", { x: -0.27, s: 0.5 }).big("bigear", { x: 0.27, s: 0.42 })]],
   [["", c => c.room("lab").close().who("SCI", 0, "smile", { arm: "up" })], ["flash", c => c.room("storm").ins().big("bolt", {}).hit("flash", 0.7).pop("counting", "clock")]],
   [["", c => c.room("lab").ins().big("clock", { t: "3 SEC" }).pop("kilometer", "tag", "t", "1 KM", 1)], ["five", c => c.room("lab").ins().big("clock", { t: "5 SEC" }).pop("mile", "tag", "t", "1 MILE", 1)]],

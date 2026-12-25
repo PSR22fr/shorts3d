@@ -2,7 +2,7 @@
 import data from "./words-cashewshell.json";
 import { make, LAB } from "./kit";
 const T: [number, number, number, string, number, number, number] = [2.6, 0.75, 0.8, "#c98a4a", 0, 0.37, 0.1];
-export default make(data, { disc: "#ffe2b8", day: "#ffe8c8" }, { home: ["coldhands_kitchen", T], lab: LAB, farm: ["orcharde7"], shop: ["bakery"] }, [
+export default make(data, { disc: "#ffe2b8", day: "#ffe8c8" }, { home: ["coldhands_kitchen", T], lab: LAB, farm: ["orcharde7"], shop: ["shops7"] }, [
   [["", c => c.room("home").mid().who("YOU", -0.6, "confused", { arm: "reach" }).big("cashewe7", { x: 0.45, y: 1.5, s: 1.2 }).pop("shell", "q", "t")], ["that's", c => c.room("home").ins().big("shelle7", { y: 1.3, s: 1, m: "shake" }).hit("purpose", 0.6)]],
   [["", c => c.room("lab").ins().big("shelle7", { t: "cut", y: 1.35, s: 1, m: "still" }).pop("oil", "tag", "t", "NASTY OIL", 1)], ["burn", c => c.room("lab").ins().big("rashe7", { t: c.after("rash") || c.after("itchy") ? "" : "ok", y: 1.15, s: 0.85, m: "still" }).big("oile7", { x: 0.1, y: 2.3, s: 0.34, z: 1.85, to: [0, 1.5], from: "no" }).hit("itchy", 0.7)]],
   [["", c => c.room("farm").ins().big("shelle7", { x: -0.24, y: 1.1, s: 0.52, from: "l" }).big("ivye7", { x: 0.24, y: 1.25, s: 0.56, from: "r" }).pop("related", "heart", "t")]],

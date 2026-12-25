@@ -2,7 +2,7 @@
 import data from "./words-bananaclone.json";
 import { make, LAB } from "./kit";
 const T: [number, number, number, string, number, number, number] = [2.6, 0.75, 0.8, "#c98a4a", 0, 0.37, 0.1];
-export default make(data, { disc: "#fff0b0", day: "#fff2c8" }, { home: ["coldhands_kitchen", T], lab: LAB, grove: ["grovee7"], wild: ["jungle"], shop: ["bakery"] }, [
+export default make(data, { disc: "#fff0b0", day: "#fff2c8" }, { home: ["coldhands_kitchen", T], lab: LAB, grove: ["grovee7"], wild: ["jungle"], shop: ["shops7"] }, [
   [["", c => c.room("home").close().who("YOU", 0, "smile", { arm: "reach" }).big("nanae7", { x: 0.38, y: 1.2, s: 0.7, z: 2 })], ["twin", c => c.room("home").ins().big("twinse7", { y: 1.3, s: 1 }).hit("twin", 0.4)], ["mine", c => c.room("lab").mid().who("SCI", -0.6, "smile", { arm: "up" }).big("nanae7", { t: "shock", x: 0.1, y: 1.6, s: 0.8 })], ["it's", c => c.room("lab").ins().big("nanae7", { t: "shock", y: 1.3, s: 1, m: "shake" }).pop("same", "bang")]],
   [["", c => c.room("shop").mid().who("YOU", -0.65, "nervous").big("rowse7", { x: 0.4, y: 1.55, s: 1.6, m: "still" })], ["copy", c => c.room("lab").ins().big("copye7", { y: 1.05, s: 0.9, m: "shake" }).stream("nanae7", { a: [0, 1.4], b: [0, 2.2], s: 0.26, n: 4, w: 0.3, z: 1.8 })]],
   [["", c => c.room("wild").ins().big("cutte7", { t: "wild", y: 1.3, s: 1, m: "still" }).pop("seeds", "stonee7", "r")], ["hard", c => c.room("wild").ins().big("toothe7", { t: c.after("little") ? "crack" : "", x: 0.18, y: 1.35, s: 0.55, m: "still" }).big("stonee7", { x: -0.5, y: 1.0, s: 0.4, z: 1.8, to: [-0.1, 1.25], from: "no" }).hit("little", 0.8)]],

@@ -14,6 +14,6 @@ export default make(data, { disc: "#ecd8f4" }, { party: ["voice_party"], brain: 
   [["", c => c.room("lab").close().who("P5", 0, "puzzled", {}).pop("name", "bubble", "r", "...YOU...", 1.2)]],
   [["", c => c.room("lab").mid().who("P0", -1.0, "bored").who("P2", 0, "shock").who("P4", 1.0, "bored").pop("three", "tag", "t", "1 IN 3", 1.2)], ["perfect", c => c.room("brain").ins().big("guard", { t: "" }).pop("perfect", "moon")]],
   [["", c => c.room("bed").mid().who("YOU", 0, "sleepy", { m: "lie" }).pop("asleep", "moon", "t")], ["name", c => c.room("brain").ins().big("brain", { m: "shake" }).pop("name", "bubble", "r", "YOU", 1.1)]],
-  [["", c => c.room("bed").ins().big("baby", {}).pop("five", "tag", "t", "5 MONTHS", 1.1)]],
+  [["", c => c.room("bed").ins().big("babys7", { t: "smile" }).pop("five", "tag", "t", "5 MONTHS", 1.1)]],
   [["", c => c.room("party").close().who("YOU", 0, "smug").pop("heard", "bigear")], ["talking", c => c.room("party").close().crowd(["P1", "P3"], ["slygrin", "laugh"], undefined, "chest", 1.1).pop("you", "bubble", "t", "SHHH", 1.2)]],
 ]);

@@ -14,6 +14,6 @@ export default make(data, { disc: "#ffe9b0", day: "#cfdcf5" }, { bed: ["bedside"
   [["", c => c.room("bed").ins().big("sleepeye", {}).pop("dries", "cactus")], ["boogers", c => c.room("bed").close().who("YOU", 0, "slygrin").pop("boogers", "tag", "r", "BOOGERS", 1.3)]],
   [["", c => c.room("lab").close().who("SCI", 0, "smile").pop("normal", "tick")], ["cleaning", c => c.room("eye").mid().who("P5", -0.6, "determined", { arm: "hips" }).who("W", 0.6, "determined", { arm: "hips" }).pop("crew", "sponge", "t", "", 1.2)]],
   [["", c => c.room("lab").ins().big("sleepeye", { m: "shake" }).pop("green", "slime").pop("glued", "lock", "l")], ["doctor", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("infection", "microbe", "r", "#5cc46a,evil")]],
-  [["", c => c.room("bath").ins().big("finger", {}).pop("dirty", "microbe", "r", "#5cc46a,evil").pop("don't", "cross", "l")], ["warm", c => c.room("bath").ins().big("sponge", {}).pop("wet", "drop")]],
+  [["", c => c.room("bath").ins().big("finger", {}).pop("dirty", "microbe", "r", "#5cc46a,evil").pop("don't", "cross", "l")], ["warm", c => c.room("bath").ins().big("cloths7", {}).pop("wet", "drop")]],
   [["", c => c.room("lab").ins().big("eye", {}).pop("trash", "trash")], ["looking", c => c.room("bath").ins().big("trash", { t: "smile", m: "bob" }).hit("trash", 0.4)]],
 ]);

@@ -14,7 +14,7 @@ export default make(data, { disc: "#ffd8c4", day: "#dcd8f0" }, { bed: ["bedside"
   [["", c => c.room("blood").mid().big("tcell", { x: -0.6, y: 1.4, s: 1.3 }).big("microbe", { x: 0.8, y: 1.1, s: 0.6, t: "#5cc46a,shock", m: "shake" })], ["down", c => c.room("brain").ins().big("thermostat", { t: "37" }).pop("down", "arrowdown")]],
   [["", c => c.room("bed").close().who("YOU", 0, "overwhelmed").pop("hot", "fire")], ["throw", c => c.room("bed").ins().big("blanket", { x: 0, to: [0.55, 1.6], from: "no", rz: c.e }).hit("throw", 0.7)], ["sweat", c => c.room("bed").close().who("YOU", 0, "relief").stream("drop", { a: [0, 1.9], b: [0, 0.8], s: 0.13, n: 6, w: 0.6 })]],
   [["", c => c.room("lab").ins().big("thermo", {}).pop("breaks", "tick")]],
-  [["", c => c.room("lab").ins().big("thermostat", { t: "41", m: "shake" }).pop("dangerous", "bang").alarm()], ["baby", c => c.room("bed").ins().big("baby", {}).pop("doctor", "phone", "r", "DOCTOR")]],
+  [["", c => c.room("lab").ins().big("thermostat", { t: "41", m: "shake" }).pop("dangerous", "bang").alarm()], ["baby", c => c.room("bed").ins().big("babys7", { t: "sad" }).pop("doctor", "phone", "r", "DOCTOR")]],
   [["", c => c.room("bed").ins().big("glass", {}).pop("water", "drop").pop("rest", "pillow", "l")]],
   [["", c => c.room("bed").close().who("YOU", 0, "smug").pop("sick", "cross")], ["driving", c => c.room("blood").mid().big("car6", { x: -0.8, y: 0.9, s: 1.5, to: [0.3, 0.9], from: "no" }).big("tcell", { x: -0.8, y: 1.7, s: 0.6, z: 0.8, to: [0.3, 1.7], from: "no", t: "smile" })]],
 ]);

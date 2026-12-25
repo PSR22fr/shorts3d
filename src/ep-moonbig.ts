@@ -12,7 +12,7 @@ export default make(data, { disc: "#b8bcd8", day: "#c0c8ec" }, { night: ["nighty
   [["", c => c.room("brain").ins().big("mountain", { y: 1.05, z: 1.7 }).big("moon5", { y: 1.8, x: 0.25, s: 0.6, z: 1.4 })], ["huge", c => c.room("brain").ins().big("moon5", { s: 0.6 + 0.6 * c.e, from: "no" }).hit("huge", 0.7)]],
   [["", c => c.room("space").ins().big("moon5", { s: 0.35 }).pop("nothing", "q")]],
   [["", c => c.room("night").ins().big("camera5", {}).pop("picture", "moon5")], ["tiny", c => c.room("night").ins().big("tinyphoto", {}).hit("tiny", 0.4)]],
-  [["", c => c.room("night").mid().who("YOU", 0, "sheepish", {}).pop("upside", "spin5")], ["shrinks", c => c.room("night").ins().big("moon5", { rz: Math.PI, m: "still", s: 1 - 0.5 * c.e, from: "no" })]],
+  [["", c => c.after("look") ? c.room("night").ins().big("bendkids7", { y: 1.3, s: 1, m: "still", from: "no" }).pop("upside", "spin5") : c.room("night").mid().who("YOU", 0, "sheepish", {})], ["shrinks", c => c.room("night").ins().big("moon5", { rz: Math.PI, m: "still", s: 1 - 0.5 * c.e, from: "no" })]],
   [["", c => c.room("night").mid().who("YOU", -0.6, "awkward").who("P1", 0.8, "suspicious").pop("weird", "q")]],
   [["", c => c.room("space").ins().big("moon5", { t: "evil" }).pop("weirder", "ufo")]],
 ]);
