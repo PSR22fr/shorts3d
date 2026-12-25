@@ -1,0 +1,34 @@
+# Makes copies under 10 MB of finished Shorts, for uploading. Input: "render-12:Comp render-13:Comp2 ..." -> release small-copies, one <Comp>.mp4 each
+name: small
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "tag:Comp pairs, separated by spaces"
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  LIST: ${{ inputs.list }}
+jobs:
+  encode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          set -e; i=0
+          for p in $LIST; do
+            if [ $((i++ % 15)) != ${{ matrix.part }} ]; then continue; fi
+            T=${p%%:*}; C=${p#*:}
+            gh release download $T -R $GITHUB_REPOSITORY -p short.mp4 -O in.mp4 --clobber
+            D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 in.mp4); K=$(python3 -c "print(int(9.3e6*8/$D/1000-135))")
+            ffmpeg -v error -nostdin -y -i in.mp4 -c:v libx265 -preset medium -b:v ${K}k -pix_fmt yuv420p -tag:v hvc1 -x265-params pass=1:log-level=error -an -f null /dev/null
+            ffmpeg -v error -nostdin -y -i in.mp4 -c:v libx265 -preset medium -b:v ${K}k -pix_fmt yuv420p -tag:v hvc1 -x265-params pass=2:log-level=error -c:a aac -b:a 128k -movflags +faststart $C.mp4
+            [ $(stat -c %s $C.mp4) -lt 10000000 ]
+            for t in 1 2 3 4 5; do gh release upload small-copies $C.mp4 -R $GITHUB_REPOSITORY --clobber && break; sleep $((t*7)); done
+          done
