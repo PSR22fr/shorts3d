@@ -1,0 +1,22 @@
+comp Blindcircle
+music 106 club
+0 can't error
+0 circles slide 0 -5
+1 blindfolds whoosh 0 -5
+2 twenty click
+3 hundred whoosh 0 -5
+4 longer slide 0 -5
+5 lost error
+6 blame ding
+6 right slide 0 -5
+6 don't whoosh 0 -5
+7 straight slide 0 -5
+8 feet whoosh 0 -5
+9 wrong slide 0 -5
+10 circle slam
+10 thousand slide 0 -5
+11 cloudy slide 0 -5
+11 circles whoosh 0 -5
+12 straight slide 0 -5
+12 look whoosh 0 -5
+13 wave slide 0 -5
