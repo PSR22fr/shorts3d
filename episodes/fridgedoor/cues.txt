@@ -1,0 +1,33 @@
+comp Fridgedoor
+music 102 sneaky
+0 close hit
+0 cream scratch
+0 won't insert
+1 weak error
+1 shut insert
+1 something slide 0 -5
+2 day tick
+2 pulls whoosh 0 -5
+3 cold slide 0 -5
+3 warm whoosh 0 -5
+4 shut hit2
+4 warm whoosh 0 -5
+4 very slide 0 -5
+5 cold whoosh 0 -5
+6 pushes slide 0 -5
+7 sky hit2
+7 freezer error
+7 arm slide 0 -5
+8 hundred hit
+8 tiny whoosh 0 -5
+9 little whoosh 0 -5
+9 through slide 0 -5
+10 same ding
+10 opens ding
+10 both whoosh 0 -5
+11 minute pop
+11 close whoosh 0 -5
+11 pull:1 whoosh 0 -5
+12 fight error
+12 just slide 0 -5
+12 ice whoosh 0 -5
