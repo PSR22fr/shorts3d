@@ -1,0 +1,33 @@
+comp Treeshy
+music 106 bouncy
+quiet 4
+0 cracks thud
+0 up pop
+0 sky whoosh 0 -5
+1 gaps click
+1 grow slide 0 -5
+1 stop whoosh 0 -5
+2 touches pop
+2 elevator slide 0 -5
+3 top thud
+3 shyness click
+3 crown:1 slide 0 -5
+4 shy scratch
+4 scientist whoosh 0 -5
+5 hitting crash
+6 snapped thud
+6 leaves whoosh 0 -5
+6 haircut slide 0 -5
+7 more whoosh 0 -5
+8 filled hit
+8 hitting error
+8 no whoosh 0 -5
+9 closed ding
+9 nope error
+9 another whoosh 0 -5
+10 stop hit
+10 knows scratch
+10 sure scratch
+11 straight pop
+12 not slam
+13 slow whoosh 0 -5
