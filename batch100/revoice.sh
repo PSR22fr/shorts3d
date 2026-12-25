@@ -10,7 +10,7 @@ todo="$*"; for round in $(seq 80); do rest=""
     rm -f src/words-$e.json; ffmpeg -y -v error -i out/cbox/$e.wav -af "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.32:stop_threshold=-42dB,loudnorm=I=-16:TP=-1.5" -ar 48000 -ac 1 episodes/$e/voice.wav </dev/null
     bash batch100/voices.sh $e >> $L 2>&1; r=$(node tools/check.mjs $e 2>&1 | grep -E 'frames|rror' | head -1); case "$r" in *" ok") ;; *) echo "$e NEEDS-FIX $r" >> $L; continue;; esac
     python batch100/cues.py $e >> $L 2>&1 && python tools/mix.py $e >> $L 2>&1 || { echo "$e MIX-FAILED" >> $L; continue; }
-    P="episodes/$e src/words-$e.json src/ep-$e.ts public/$C.m4a"; git add $P; git commit -qm "Corrected line and new voice: $e
+    echo "$C $(date +%s)" >> batch100/redone.txt;     P="episodes/$e src/words-$e.json src/ep-$e.ts public/$C.m4a"; git add $P; git commit -qm "Corrected line and new voice: $e
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" -- $P; git push -q >> $L 2>&1 || { echo "$e PUSH-FAILED" >> $L; continue; }
     rm -f out/tried/$C out/final-$C.jpg; echo "$e REQUEUED $(date +%H:%M)" >> $L; done
