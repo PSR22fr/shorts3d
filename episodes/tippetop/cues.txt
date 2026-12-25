@@ -1,0 +1,35 @@
+comp Tippetop
+music 98 sneaky
+quiet 3
+0 over crash
+0 head whoosh 0 -5
+1 up pop
+1 touches pop
+1 it error
+2 fifty click
+2 prize ding
+2 winners ding
+3 cut hit
+3 handle thud
+3 trick scratch
+4 heavy pop
+4 middle pop
+5 leans hit
+5 weight error
+5 under whoosh 0 -5
+6 rubs hit2
+7 more crash
+7 more:1 hit
+8 hits hit2
+8 up slam
+9 spin hit
+9 free pop
+9 climbing pop
+10 slower slide
+10 speed ding
+10 bought whoosh 0 -5
+11 up crash
+12 boil thud
+13 confuses pop
+13 confused scratch
+13 geniuses scratch
