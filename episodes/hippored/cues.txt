@@ -1,0 +1,27 @@
+comp Hippored
+music 114 club
+quiet 4
+0 blood slam
+0 isn't error
+0 relax slide 0 -5
+1 sweat error
+2 first slide 0 -5
+2 egg whoosh 0 -5
+3 red slam
+3 minutes tick
+4 why scratch
+4 scene pop
+5 burns hit2
+6 soaks crash
+6 burning whoosh 0 -5
+6 homemade slide 0 -5
+7 stopped hit2
+8 bite crash
+9 wipe whoosh 0 -5
+9 paper slide 0 -5
+10 study whoosh 0 -5
+11 can't error
+11 please slide 0 -5
+12 call error
+12 don't whoosh 0 -5
+13 beach pop
