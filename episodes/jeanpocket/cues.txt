@@ -1,0 +1,28 @@
+comp Jeanpocket
+music 98 bouncy
+0 gone crash
+0 fits whoosh 0 -5
+0 owner slide 0 -5
+1 watch hit2
+1 coins error
+1 gum slide 0 -5
+2 normal hit
+2 carrying whoosh 0 -5
+3 cut slam
+3 strong pop
+3 woman slide 0 -5
+4 rip thud
+4 right whoosh 0 -5
+5 blankets pop
+5 your slide 0 -5
+6 three crash
+6 butt hit
+6 four click
+7 nineteen slam
+8 scratched hit
+8 covered whoosh 0 -5
+9 tiny slide 0 -5
+9 save whoosh 0 -5
+10 told pop
+11 friend ding
+11 saving whoosh 0 -5
