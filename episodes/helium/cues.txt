@@ -21,7 +21,8 @@ quiet 2
 9 faint whoosh
 9 kill slam
 9 tank whoosh 0 -5
-10 alone error
+10 breathe error
+10 balloon pop
 11 easy scratch
 11 light slide 0 -5
 12 goodbye boing
