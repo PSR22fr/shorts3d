@@ -1,0 +1,28 @@
+comp Escabrush
+music 98 bouncy
+0 shoes error
+0 it's slide 0 -5
+0 toes whoosh 0 -5
+1 steps slide 0 -5
+2 thinner whoosh 0 -5
+3 eat slam
+3 favorite crash
+3 shoelaces slide 0 -5
+4 pulling slam
+4 bend slide 0 -5
+4 squeeze whoosh 0 -5
+5 nobody whoosh 0 -5
+6 brush slam
+6 gap error
+6 soft whoosh 0 -5
+7 skirt click
+7 deflector ding
+7 dance pop
+8 problem slam
+8 feels whoosh 0 -5
+9 against error
+9 one slide 0 -5
+10 middle ding
+10 tie whoosh 0 -5
+10 hold slide 0 -5
+11 both ding
