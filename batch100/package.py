@@ -15,6 +15,10 @@ for n,d in enumerate(B+[W],1):
         p=f"episodes/{e}/sources.md"; u=re.findall(r"https?://[^\s)>\]]+",open(p,encoding="utf8").read()) if os.path.exists(p) else []
         f=f"out/final/{t}.mp4"
         out.append(dict(day=n,comp=c,file=t+".mp4",src=os.path.abspath(f),rendered=os.path.exists(f) and os.path.exists(f"out/final-{c}.jpg"),title=t,description=h+("\n\nSources:\n"+"\n".join(u[:4]) if u else "")+"\n\nNarration: AI voice. Animation made in 3D.\n\n#science #shorts",tiktok=h.lower().rstrip(".")+" #science #learnontiktok #fyp"))
+O=json.load(open("batch100/overrides.json",encoding="utf8"))   # better titles/first lines, checked by hand
+for v in out:
+    x=O.get(v["comp"],{}); v["title"]=x.get("title",v["title"]); v["tiktok"]=x.get("tiktok",v["tiktok"])
+    if "description" in x: v["description"]="\n\n".join([x["description"]]+v["description"].split("\n\n")[1:])
 P="../studio-uploader/plans/batch100-after-dark"; os.makedirs(P,exist_ok=True)
 json.dump({"channel":"After Dark Animated","note":"DRAFT, no dates, not approved for upload","videos":out},open(P+"/draft.json","w",encoding="utf8"),indent=1,ensure_ascii=False)
 T=[v["title"] for v in out]; print(len(out),"rendered",sum(v["rendered"] for v in out),"dupes",len(T)-len(set(T)),"long",[t for t in T if len(t)>70],"no sources",[v["comp"] for v in out if "Sources" not in v["description"]])

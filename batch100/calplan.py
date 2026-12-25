@@ -15,6 +15,7 @@ o=[v for _,_,v in sorted(o,key=lambda x:x[:2])]; i=[v["comp"] for v in o]
 if "Newbed" in i and "Dolphinsleep" in i and abs(i.index("Newbed")-i.index("Dolphinsleep"))<30: a=i.index("Newbed"); b=(i.index("Dolphinsleep")+len(o)//2)%len(o); o[a],o[b]=o[b],o[a]
 for v,(day,k) in zip(o,free): old[v["comp"]]=dict({x:v[x] for x in("comp","file","src","title","description","tiktok")},date=day,time=S[k],tiktok_time=T[k])
 by={v["comp"]:v for v in V}
+for c,v in old.items(): v.update({x:by[c][x] for x in("file","src","title","description","tiktok")})   # text can change, dates cannot
 A=sorted(old.values(),key=lambda v:(v["date"],S.index(v["time"])))
 assert len({(v["date"],v["time"]) for v in A})==len(A)==len({v["title"] for v in A}) and all(by[v["comp"]]["rendered"] for v in A)
 json.dump({"channel":"After Dark Animated","note":"Not uploaded. Upload only after wave 5 is finished and checked.","videos":A},open(C,"w",encoding="utf8"),indent=1,ensure_ascii=False)
