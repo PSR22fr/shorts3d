@@ -1,0 +1,26 @@
+comp Lightningzag
+music 102 bouncy
+quiet 1
+0 crooked scratch
+0 why slide 0 -5
+1 idea scratch
+2 see pop
+3 leader click
+3 terrible whoosh 0 -5
+4 jumps crash
+4 jumps:1 hit
+4 then slide 0 -5
+6 family whoosh 0 -5
+7 reaches slam
+7 and whoosh 0 -5
+8 touch hit
+8 flash thud
+8 tower slide 0 -5
+9 strange slam
+9 bright slide 0 -5
+10 made ding
+11 down pop
+12 thunder pop
+12 go slide 0 -5
+13 ends hit2
+13 don't slide 0 -5
