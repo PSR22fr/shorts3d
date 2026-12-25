@@ -1,0 +1,31 @@
+comp Babypigeon
+music 102 bouncy
+quiet 1
+0 never hit
+1 in hit2
+1 where scratch
+1 do whoosh 0 -5
+2 hiding pop
+2 often slide 0 -5
+3 city hit
+3 with whoosh 0 -5
+4 bridges slide 0 -5
+4 you whoosh 0 -5
+5 pile slide 0 -5
+6 two click
+6 see whoosh 0 -5
+7 longer hit2
+7 month tick
+8 milk:1 pop
+8 yes slide 0 -5
+8 both whoosh 0 -5
+9 suit ding
+9 as whoosh 0 -5
+9 same slide 0 -5
+10 have crash
+10 pigeons:1 boing
+10 called slide 0 -5
+11 kid thud
+11 spot pop
+11 yet error
+13 baby hit
