@@ -1,0 +1,29 @@
+comp Fakeword
+music 102 club
+0 spoon:4 hit
+0 spoon:1 slide 0 -5
+0 spoon:2 whoosh 0 -5
+1 weird slide 0 -5
+2 brain whoosh 0 -5
+3 two slide 0 -5
+4 other whoosh 0 -5
+4 means slide 0 -5
+5 again:1 whoosh 0 -5
+5 again:2 slide 0 -5
+6 fast whoosh 0 -5
+6 sound slide 0 -5
+7 sound whoosh 0 -5
+7 alone slide 0 -5
+8 wears thud
+8 link slide 0 -5
+9 say whoosh 0 -5
+10 new crash
+10 tunes whoosh 0 -5
+10 notice slide 0 -5
+11 after whoosh 0 -5
+11 stopped slide 0 -5
+12 fork crash
+12 see whoosh 0 -5
+13 fork:2 hit2
+13 fork:1 whoosh 0 -5
+13 no whoosh 0 -5
