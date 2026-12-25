@@ -1,0 +1,33 @@
+comp Ketchupstuck
+music 98 bouncy
+quiet 2
+0 hit crash
+0 hit:1 hit
+0 everything thud
+1 deserve whoosh 0 -5
+2 fine ding
+2 decide scratch
+3 solid slam
+3 acts slide 0 -5
+4 hug ding
+4 holding whoosh 0 -5
+4 one slide 0 -5
+5 stronger ding
+5 gravity whoosh 0 -5
+6 hit crash
+6 breaks hit
+6 suddenly slide 0 -5
+7 thinner slam
+8 goodbye whoosh 0 -5
+9 moment tick
+9 stop click
+9 can't slide 0 -5
+10 early ding
+10 shake whoosh 0 -5
+10 breaks slide 0 -5
+11 tap crash
+11 drum error
+12 every slide 0 -5
+13 stubborn error
+13 hug ding
+13 walked whoosh 0 -5
