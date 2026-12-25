@@ -10,7 +10,7 @@ export default make(data, { disc: "#fff0b8" }, { home: ["breath_kitchen", T], in
   [["", c => c.ins().big("fire", { m: "shake" }).pop("heat", "thermo")], ["shaking", c => c.room("in").ins().big("protein", { t: "shock", m: "shake" }).hit("shaking", 0.5)], ["unroll", c => c.room("in").ins().big("protein", { t: "string", from: "no", m: "shake" })]],
   [["", c => c.room("in").ins().stream("protein", { a: [-0.6, 0.9], b: [0.6, 1.9], s: 0.5, n: 6, w: 0.5, t: "string" })], ["grab", c => c.room("in").ins().big("protein", { t: "net", s: 0.7, m: "pulse", from: "no" }).hit("grab", 0.6)]],
   [["", c => c.room("in").ins().big("protein", { t: "net", from: "no", m: "still" }).pop("net", "tick")], ["water", c => c.room("in").ins().big("protein", { t: "net", from: "no", m: "still", s: 1.05 }).big("raindrop", { t: "shock", y: 1.35, s: 0.3, z: 1.8 }).pop("trapped", "lock")]],
-  [["", c => c.ins().big("eggpan", {}).pop("boiled", "egg")]],
+  [["", c => c.ins().big("boiledt7", {}).pop("boiled", "egg")]],
   [["", c => c.room("in").ins().big("protein", { t: "net", s: 0.95 - 0.35 * c.e, from: "no", m: "shake" }).stream("drop", { a: [0, 1.3], b: [0, 0.6], s: 0.17, n: 6, w: 0.7 })], ["rubbery", c => c.ins().big("ball5", { m: "bob" }).pop("rubbery", "egg")]],
   [["", c => c.ins().big("eggpan", {}).pop("cool", "flake").pop("raw", "cross", "l")], ["strings", c => c.room("in").ins().big("protein", { t: "net", from: "no", m: "shake" })]],
   [["", c => c.room("lab").mid().crowd(["SCI", "P5"], ["joy", "awe"], undefined, "up", 0.9).pop("fifteen", "tag", "t", "2015", 1.1)], ["pull", c => c.room("lab").ins().big("eggpan", { t: "raw" }).pop("apart", "bang")]],

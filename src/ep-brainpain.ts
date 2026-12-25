@@ -8,7 +8,7 @@ export default make(data, { disc: "#ffdce0" }, { lab: LAB, doc: ["coldhands_doc"
   [["", c => c.room("lab").ins().big("nerve", { m: "shake" }).pop("shout", "bubble", "t", "OUCH!", 1.2)]],
   [["", c => c.room("lab").ins().big("hand", { x: -0.3, s: 0.42 }).big("tooth", { x: 0, y: 1.65, s: 0.4 }).big("stomach", { x: 0.3, s: 0.42 })]],
   [["", c => c.room("brain").ins().big("brain", {}).pop("any", "nerve").pop("aren't", "cross", "l")]],
-  [["", c => c.room("doc").mid().who("SCI", -0.6, "smile", { arm: "reach" }).who("P5", 0.6, "sleepy", { m: "sit" }).pop("numb", "flake", "t")], ["talk", c => c.room("doc").close().who("P5", 0, "smile").pop("talk", "bubble", "r", "HELLO", 1.2)]],
+  [["", c => c.room("doc").mid().who("SCI", -0.6, "smile", { arm: "reach" }).who("P5", 0.6, c.after("wake") ? "awe" : "sleepy", { m: "sit" }).pop("numb", "flake", "t")], ["talk", c => c.room("doc").close().who("P5", 0, "smile").pop("talk", "bubble", "r", "HELLO", 1.2)]],
   [["", c => c.room("doc").close().who("SCI", 0, "stern").pop("need", "bang")]],
   [["", c => c.room("brain").ins().big("brain", {}).big("finger", { x: 0.5, y: 1.7, s: 0.35, z: 1.8, from: "r" })], ["count", c => c.room("doc").close().who("P5", 0, "smile").pop("count", "bubble", "r", "1, 2, 3...", 1.3)], ["stop", c => c.room("doc").close().who("P5", 0, "dazed").pop("talking", "hush5")], ["don't", c => c.room("doc").ins().big("scalpel", {}).pop("don't", "cross").hit("don't", 0.6)]],
   [["", c => c.room("doc").mid().who("P1", -0.2, "biggrin", { m: "sit" }).big("guitar5", { x: 0.5, y: 0.9, s: 0.9 }).pop("guitar", "sound5", "t")]],

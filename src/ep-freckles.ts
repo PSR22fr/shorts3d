@@ -14,7 +14,7 @@ export default make(data, { disc: "#ffe0b4" }, { beach: ["timefly_beach"], skin:
   [["", c => c.room("lab").ins().big("dna", {}).pop("one", "tag", "t", "1 GENE", 1.1)], ["red", c => c.room("lab").ins().big("frecklef", { t: "none" }).pop("red", "dna")]],
   [["", c => c.room("beach").ins().big("tomato", { m: "shake" }).pop("burns", "fire")], ["warning", c => c.room("beach").ins().big("frecklef", {}).pop("warning", "bang")]],
   [["", c => c.room("beach").ins().big("sunscreen", {}).pop("sunscreen", "bubble", "t", "USE ME", 1.2)]],
-  [["", c => c.room("lab").ins().big("frecklef", {}).pop("harmless", "tick")], ["shape", c => c.room("lab").ins().big("lens", {}).pop("size", "bang")], ["doctor", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("doctor", "phone", "r", "DOCTOR")]],
+  [["", c => c.room("lab").ins().big("frecklef", {}).pop("harmless", "tick")], ["shape", c => c.room("lab").ins().big("lenst7", { t: c.after("size") ? "size" : c.after("color") ? "color" : c.k > 12 ? "shape" : "" }).pop("size", "bang")], ["doctor", c => c.room("lab").close().who("SCI", 0, "stern", { arm: "point" }).pop("doctor", "phone", "r", "DOCTOR")]],
   [["", c => c.room("home").ins().big("map5", {})]],
   [["", c => c.room("beach").mid().crowd(["P0", "P1", "P2", "P3"], ["joy", "laugh"], "jump", "up", 1.0).pop("summer", "sun", "t")]],
 ]);

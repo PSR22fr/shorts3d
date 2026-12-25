@@ -13,7 +13,7 @@ export default make(data, { disc: "#e4e0f4" }, { bath: ["shower_bath"], lab: LAB
   [["", c => c.room("brain").mid().who("YOU", -0.9, "thinking", { m: "walk" }).big("mirror5", { x: 0, y: 1.3, s: 1.2, z: 0.2 })], ["turn", c => c.room("brain").mid().who("YOU", 0, "aha").pop("turn", "spin5")]],
   [["", c => c.room("brain").ins().big("brain", { m: "spin" }).pop("head", "spin5")]],
   [["", c => c.room("bath").ins().big("mirrortext", {}).hit("backwards", 0.4)], ["turned", c => c.room("lab").ins().big("paper", { m: "tilt" }).pop("turned", "spin5")]],
-  [["", c => c.room("lab").ins().big("glass", {}).pop("write", "paint5")], ["reads", c => c.room("lab").ins().big("mirrortext", { t: "ok" }).pop("fine", "tick")]],
+  [["", c => c.room("lab").ins().big("panet7", { t: c.after("hold") ? "ok" : String(Math.min(5, Math.floor(c.k / 7))), m: "still" })], ["reads", c => c.room("lab").ins().big("panet7", { t: "ok" }).pop("fine", "tick")]],
   [["", c => c.room("bath").ins().big("mirror5", {}).pop("honest", "medal", "r", "HONEST")]],
   [["", c => c.room("bath").close().who("YOU", 0, "shock").pop("backwards", "spin5")]],
 ]);
