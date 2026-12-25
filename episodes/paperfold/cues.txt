@@ -1,0 +1,22 @@
+comp Paperfold
+music 106 sneaky
+0 eight click
+0 fold whoosh 0 -5
+1 strong slide 0 -5
+2 fight slam
+3 four crash
+3 eight hit
+3 sixteen thud
+4 hundred click
+4 book slide 0 -5
+5 little whoosh 0 -5
+6 outside slide 0 -5
+7 impossible thud
+8 math pop
+8 stronger error
+8 longer whoosh 0 -5
+10 hours tick
+10 twelve slide 0 -5
+11 moon hit
+11 fold slide 0 -5
+13 moon whoosh 0 -5
