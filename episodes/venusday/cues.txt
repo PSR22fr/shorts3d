@@ -1,0 +1,30 @@
+comp Venusday
+music 114 club
+quiet 4
+0 year slam
+0 longer whoosh 0 -5
+1 two click
+1 venus slide 0 -5
+2 two click
+2 that whoosh 0 -5
+3 before slide 0 -5
+4 slow scratch
+4 you whoosh 0 -5
+5 backwards slam
+5 weirder slam
+5 west click
+6 early thud
+6 seventeen click
+6 every whoosh 0 -5
+7 lasts crash
+8 slow scratch
+8 knows scratch
+8 sure scratch
+9 crashed hit2
+9 or slide 0 -5
+10 melt crash
+10 go error
+10 hot slide 0 -5
+11 crush thud
+12 relax ding
+13 still slide 0 -5
