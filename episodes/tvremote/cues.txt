@@ -1,0 +1,26 @@
+comp Tvremote
+music 102 bouncy
+0 flashlight hit
+0 see scratch
+1 button slam
+1 press slide 0 -5
+2 starts whoosh 0 -5
+3 eyes slide 0 -5
+4 one hit2
+4 flash slide 0 -5
+5 pattern click
+5 so slide 0 -5
+5 tv whoosh 0 -5
+6 infrared slide 0 -5
+6 change whoosh 0 -5
+7 that crash
+7 thirty click
+7 tv whoosh 0 -5
+8 confuse hit2
+8 other slide 0 -5
+9 mirror crash
+9 bounces pop
+9 work ding
+10 brother hit2
+11 shadow slam
+11 remote slide 0 -5
