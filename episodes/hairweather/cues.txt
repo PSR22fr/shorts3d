@@ -1,0 +1,19 @@
+comp Hairweather
+music 106 bouncy
+0 dandelion thud
+0 ten whoosh 0 -5
+1 raining pop
+1 wet whoosh 0 -5
+1 drinking slide 0 -5
+2 chains whoosh 0 -5
+3 cheap hit2
+4 grabs slam
+5 bends hit
+6 nobody whoosh 0 -5
+7 sponge slide 0 -5
+8 job whoosh 0 -5
+9 tied slide 0 -5
+10 moved thud
+10 dry slide 0 -5
+11 wet slide 0 -5
+13 weather slide 0 -5
