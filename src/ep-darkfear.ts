@@ -15,6 +15,6 @@ export default make(data, { disc: "#c8c6dc", day: "#b8c0e4" }, { hall: ["darkhal
   [["", c => c.room("hall").ins().big("monster", { m: "pulse" }).hit("monster", 0.8)], ["never", c => c.room("lab").ins().big("puppy", {}).pop("never", "cross")]],
   [["", c => c.room("hall").mid().who("P5", 0, "terror", { m: "jump", arm: "up" }).pop("loud", "speaker5", "t")]],
   [["", c => c.room("brain").ins().big("bulb", {}).pop("calm", "heart").pop("fear", "monster", "l", "sleep")]],
-  [["", c => c.room("lab").close().who("YOU", 0, "relief").pop("baby", "baby").pop("baby", "cross", "l")], ["survivor", c => c.room("lab").close().who("YOU", 0, "smug", { arm: "fist" }).pop("survivor", "medal", "r", "ALIVE")]],
+  [["", c => c.room("lab").close().who("YOU", 0, "relief").pop("baby", "babys7").pop("baby", "cross", "l")], ["survivor", c => c.room("lab").close().who("YOU", 0, "smug", { arm: "fist" }).pop("survivor", "medal", "r", "ALIVE")]],
   [["", c => c.room("hall").mid().who("YOU", 0.4, "alarmed").big("shadowman", { x: -0.8, y: 1.5, s: 1.6, z: -1 }).hit("around", 0.8)], ["kidding", c => c.room("lab").close().who("SCI", 0, "slygrin")], ["don't", c => c.room("hall").low().spot().big("shadowman", { s: 1.4, y: 1.5 }).hit("don't", 1).alarm()]],
 ]);
