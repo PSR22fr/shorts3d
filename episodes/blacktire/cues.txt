@@ -1,0 +1,26 @@
+comp Blacktire
+music 98 sneaky
+0 white crash
+0 really whoosh 0 -5
+1 milk pop
+2 stylish ding
+3 terrible crash
+3 thousand click
+3 wore whoosh 0 -5
+4 soot thud
+4 black whoosh 0 -5
+5 crayon whoosh 0 -5
+6 ten click
+7 mess whoosh 0 -5
+8 rips hit2
+8 road whoosh 0 -5
+9 together ding
+9 and slide 0 -5
+10 powder pop
+10 crack error
+10 blocks slide 0 -5
+11 black slam
+11 part whoosh 0 -5
+12 somebody slide 0 -5
+13 black thud
+13 well slide 0 -5
