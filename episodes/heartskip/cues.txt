@@ -18,7 +18,7 @@ quiet 1
 10 stress slam
 10 sleep pop
 11 dizzy whoosh
-11 hurts ding
 11 doctor tog
+11 hurts ding
 12 didn't ding
 13 solo slam
