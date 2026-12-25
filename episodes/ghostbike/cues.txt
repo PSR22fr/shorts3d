@@ -1,0 +1,29 @@
+comp Ghostbike
+music 98 bouncy
+0 push crash
+0 rides whoosh 0 -5
+1 rude slide 0 -5
+2 face hit2
+2 falls slide 0 -5
+3 hold crash
+3 hundred click
+3 spinning slide 0 -5
+4 cancel error
+4 extra slide 0 -5
+5 anyway ding
+5 awkward slide 0 -5
+6 tips hit
+6 turns slam
+7 up ding
+8 under ding
+8 tips whoosh 0 -5
+8 move slide 0 -5
+9 itself ding
+10 weight hit2
+10 wheel scratch
+10 spin whoosh
+11 simple thud
+11 scientists whoosh 0 -5
+12 explain scratch
+12 home pop
+12 it slide 0 -5
