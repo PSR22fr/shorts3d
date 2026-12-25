@@ -24,7 +24,7 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     steps:
-      - run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$COMP ($TAG)" --notes "Automatic render"
+      - run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --prerelease --title "$COMP ($TAG)" --notes "Automatic render"
   frames:
     needs: prepare
     runs-on: ubuntu-latest
