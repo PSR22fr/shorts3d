@@ -1,0 +1,22 @@
+comp Afterimage
+music 98 sneaky
+0 stare whoosh 0 -5
+0 eye:1 slide 0 -5
+1 second whoosh 0 -5
+2 three slide 0 -5
+3 tired whoosh 0 -5
+4 three slide 0 -5
+6 blue click
+6 it's whoosh 0 -5
+7 white whoosh 0 -5
+7 but slide 0 -5
+7 tired whoosh 0 -5
+8 green slide 0 -5
+9 ghosts thud
+9 after slide 0 -5
+9 see whoosh 0 -5
+10 hand slide 0 -5
+11 it's:1 whoosh 0 -5
+12 wake alarm
+12 bird slide 0 -5
+13 again whoosh
