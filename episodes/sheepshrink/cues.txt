@@ -1,0 +1,25 @@
+comp Sheepshrink
+music 110 bouncy
+0 cat hit2
+0 fits whoosh 0 -5
+1 same slide 0 -5
+1 fair whoosh 0 -5
+2 covered slide 0 -5
+2 pine whoosh 0 -5
+3 catches slam
+3 stroke:1 whoosh 0 -5
+4 mixed slide 0 -5
+5 shaking thud
+5 lots slide 0 -5
+6 hook slam
+7 tighter hit
+8 shake hit2
+8 shake:2 crash
+8 cat slide 0 -5
+9 nothing ding
+9 way whoosh 0 -5
+10 grease pop
+10 slide slide 0 -5
+11 spin error
+12 tumbling ding
+13 cat ding
