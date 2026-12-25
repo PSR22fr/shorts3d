@@ -1,0 +1,24 @@
+comp Coinridge
+music 110 bouncy
+quiet 4
+0 burglar hit2
+0 edge whoosh 0 -5
+2 off hit
+2 shaved slide 0 -5
+2 spent whoosh 0 -5
+3 thousand slide 0 -5
+3 pile whoosh 0 -5
+4 tell scratch
+5 half thud
+6 pattern slam
+6 busted crash
+6 shave whoosh 0 -5
+7 isaac slam
+7 apple crash
+7 hunt scratch
+9 silver error
+10 tell whoosh 0 -5
+11 bumpy slide 0 -5
+11 smooth whoosh 0 -5
+12 guarding slide 0 -5
+12 nothing whoosh 0 -5
