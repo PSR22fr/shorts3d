@@ -1,0 +1,25 @@
+comp Sinkbend
+music 102 bouncy
+quiet 1
+0 puddle hit
+1 down pop
+1 up pop
+1 straight scratch
+2 full slide 0 -5
+3 kitchen hit
+3 float slide 0 -5
+4 plug slam
+5 can't hit
+6 hire slide 0 -5
+7 toilet slam
+7 patented click
+7 fifty slide 0 -5
+8 nobody slide 0 -5
+8 slowly whoosh 0 -5
+9 back slam
+9 stink whoosh 0 -5
+9 run slide 0 -5
+10 ring slide 0 -5
+11 bent whoosh 0 -5
+11 everybody's slide 0 -5
+11 bathroom whoosh 0 -5
