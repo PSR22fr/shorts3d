@@ -3,7 +3,8 @@ import sys,re,json,os
 sys.path.insert(0,"batch100"); import day1,day2,day3,day4,day5
 Q=dict(l.strip().split("=",1) for l in open("batch100/queue.txt",encoding="utf8") if "=" in l); out=[]
 X="astrofloat bananaclone beedance broccolicousin candybugs cashewshell chickenhead deadbug flytrap mountaincold nosehide rainbowmine rubberhand shrimpsnap spacecry antfall blindspot blueeyes caterpillar clockfreeze cloudheavy cutgrass decaf eyebrows figwasp forgetname giraffefaint gluebottle grapespark humnose noisecancel nosmile sausagephone sodaburn stinkcheese tallmorning wasabi wheelback wombatpoop wrongpipe".split()   # the 40 extras, "day" 6
-for n,d in enumerate([list(d.S) for d in (day1,day2,day3,day4,day5)]+[X],1):
+B=[list(d.S) for d in (day1,day2,day3,day4,day5)]+[X]; W=[c.lower() for c in Q if c.lower() not in sum(B,[])]   # later waves: everything else in the queue, "day" 7
+for n,d in enumerate(B+[W],1):
     for e in d:
         c=e.capitalize(); t=open(f"src/ep-{e}.ts",encoding="utf8").readline()[3:].strip()
         t=Q.get(c) or " ".join(w[:1].upper()+w[1:] for w in t.split()).replace("?","").replace(":","")
