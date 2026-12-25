@@ -1,0 +1,21 @@
+comp Coinflip
+music 106 bouncy
+0 fair slide 0 -5
+0 win whoosh 0 -5
+1 heads slide 0 -5
+2 flipping whoosh 0 -5
+3 parties slide 0 -5
+4 tired whoosh 0 -5
+5 no error
+5 no:1 error
+6 up pop
+7 wobbles slide 0 -5
+7 dough whoosh 0 -5
+8 top pop
+8 side slide 0 -5
+9 fifty whoosh 0 -5
+10 one slide 0 -5
+11 call boing
+11 peek whoosh 0 -5
+12 hide thud
+13 slightly whoosh 0 -5
