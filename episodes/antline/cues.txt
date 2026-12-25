@@ -1,0 +1,30 @@
+comp Antline
+music 106 club
+quiet 4
+0 lost thud
+0 finger slide 0 -5
+0 suddenly whoosh 0 -5
+1 erased slide 0 -5
+2 food hit
+2 home slide 0 -5
+2 trail whoosh 0 -5
+3 stronger pop
+3 road slide 0 -5
+4 straight scratch
+4 so whoosh 0 -5
+5 feynman click
+5 tested slide 0 -5
+5 sugar whoosh 0 -5
+6 straight hit2
+7 boss error
+7 map error
+7 just slide 0 -5
+8 wrong hit
+9 blind slide 0 -5
+9 giant whoosh 0 -5
+10 two alarm
+10 night slide 0 -5
+11 stumbled whoosh 0 -5
+11 others slide 0 -5
+12 don't error
+13 ant ding
