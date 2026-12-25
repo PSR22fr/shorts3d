@@ -1,0 +1,23 @@
+comp Mirrorghost
+music 102 bouncy
+quiet 3
+0 goes slide 0 -5
+1 back thud
+1 staring whoosh 0 -5
+2 not error
+2 draw slide 0 -5
+3 fog scratch
+3 warm whoosh 0 -5
+3 thousands slide 0 -5
+4 soup hit2
+4 you slide 0 -5
+5 picky pop
+5 clean slide 0 -5
+6 trace whoosh 0 -5
+7 hello hit2
+8 breath slide 0 -5
+8 letter whoosh 0 -5
+9 fog error
+10 drops ding
+10 no whoosh 0 -5
+12 family slam
