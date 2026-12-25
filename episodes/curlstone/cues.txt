@@ -1,0 +1,31 @@
+comp Curlstone
+music 102 club
+quiet 3
+0 big pop
+0 ice whoosh 0 -5
+1 spin thud
+2 drift slide 0 -5
+2 sideways whoosh 0 -5
+3 upside hit
+3 wrong scratch
+3 try whoosh 0 -5
+4 left pop
+4 right pop
+4 cup slide 0 -5
+5 grips crash
+5 guess pop
+5 melts pop
+6 nice ding
+6 slowly slide
+6 but whoosh 0 -5
+7 rails slam
+7 scratches scratch
+7 maybe whoosh 0 -5
+8 made slide 0 -5
+9 closed thud
+9 nope hit2
+9 japan whoosh 0 -5
+10 arguing slam
+10 years tick
+11 yell thud
+12 telling pop
