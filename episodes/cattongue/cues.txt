@@ -1,0 +1,30 @@
+comp Cattongue
+music 98 bouncy
+0 sandpaper crash
+0 feels whoosh 0 -5
+1 hooks:1 thud
+1 hundreds whoosh 0 -5
+1 sharp slide 0 -5
+2 fingernails ding
+2 point whoosh 0 -5
+3 spoon pop
+3 hollow slide 0 -5
+4 spit thud
+4 fills slide 0 -5
+5 paint slam
+5 push slide 0 -5
+6 hairbrush error
+6 that's:1 whoosh 0 -5
+7 cools slide 0 -5
+7 sweat whoosh 0 -5
+8 problem slam
+8 loose slide 0 -5
+8 only whoosh 0 -5
+9 comes slide 0 -5
+9 carpet whoosh 0 -5
+10 please slide 0 -5
+10 kiss whoosh 0 -5
+11 sandpaper error
+11 don't slide 0 -5
+12 because whoosh 0 -5
+12 you slide 0 -5
