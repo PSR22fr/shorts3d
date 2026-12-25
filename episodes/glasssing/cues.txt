@@ -1,0 +1,32 @@
+comp Glasssing
+music 102 club
+0 sing hit
+0 glass:1 slide 0 -5
+1 magic error
+1 playing whoosh 0 -5
+2 sticks slam
+2 sticks:1 crash
+2 slips whoosh 0 -5
+3 push crash
+3 bends hit
+4 squeezed whoosh 0 -5
+4 other slide 0 -5
+5 nothing pop
+5 eyes whoosh 0 -5
+5 ears slide 0 -5
+6 water whoosh 0 -5
+7 up pop
+7 down pop
+8 down pop
+8 water pop
+8 wobbles slide 0 -5
+9 tiny whoosh 0 -5
+10 machine thud
+10 loved ding
+10 spinning slide 0 -5
+11 proved error
+11 mad whoosh 0 -5
+12 fine whoosh 0 -5
+13 band hit2
+13 one whoosh 0 -5
+13 started slide 0 -5
