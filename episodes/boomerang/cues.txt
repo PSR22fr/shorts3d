@@ -1,0 +1,31 @@
+comp Boomerang
+music 114 bouncy
+0 turns slide 0 -5
+0 you:1 whoosh 0 -5
+1 stuck hit
+1 magic error
+1 two whoosh 0 -5
+2 up pop
+2 wheel slide 0 -5
+3 flying slam
+3 top pop
+3 spinning slide 0 -5
+4 slower slide
+5 push thud
+6 weird pop
+6 but slide 0 -5
+7 push crash
+7 turns hit
+7 instead slam
+8 more slide 0 -5
+9 back slam
+9 still slide 0 -5
+10 return error
+10 never whoosh 0 -5
+11 back thud
+11 nobody whoosh 0 -5
+12 you slam
+12 coming whoosh 0 -5
+13 stick hit
+13 never tick
+13 congratulations whoosh 0 -5
