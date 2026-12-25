@@ -1,0 +1,24 @@
+comp Snaketongue
+music 110 bouncy
+quiet 4
+0 isn't slide 0 -5
+0 smelling whoosh 0 -5
+2 goes slide 0 -5
+3 drops hit
+3 roof slide 0 -5
+4 two scratch
+4 thought pop
+4 long whoosh 0 -5
+5 nope crash
+6 snake whoosh 0 -5
+7 more slide 0 -5
+7 turn whoosh 0 -5
+8 dinner crash
+9 hundred click
+9 catches slide 0 -5
+10 find whoosh 0 -5
+11 hit slam
+11 snake whoosh 0 -5
+12 back slide 0 -5
+13 question scratch
+13 are whoosh 0 -5
