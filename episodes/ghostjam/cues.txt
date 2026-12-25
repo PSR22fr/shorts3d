@@ -1,0 +1,34 @@
+comp Ghostjam
+music 102 sneaky
+0 traffic tick
+0 minutes click
+0 there scratch
+1 crash error
+1 roadwork error
+1 cow error
+2 japan click
+2 twentytwo slide 0 -5
+2 same whoosh 0 -5
+3 exits ding
+3 easiest pop
+3 life pop
+4 jammed hit2
+4 worked ding
+5 tiny pop
+6 brakes hit
+7 brakes hit2
+7 stop slam
+7 few whoosh 0 -5
+8 wave thud
+8 backward pop
+9 started scratch
+9 idea scratch
+9 home whoosh 0 -5
+10 gently pop
+10 gap slide 0 -5
+10 slow whoosh 0 -5
+11 circle ding
+11 smooth slide 0 -5
+11 calmed whoosh 0 -5
+12 boring slide
+13 proud ding
