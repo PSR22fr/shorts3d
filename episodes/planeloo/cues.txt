@@ -1,0 +1,28 @@
+comp Planeloo
+music 110 bouncy
+0 flush hit2
+0 screams slam
+1 eat whoosh 0 -5
+2 closely pop
+2 water slide 0 -5
+2 runs whoosh 0 -5
+3 tight slam
+3 outside whoosh 0 -5
+4 thin slide 0 -5
+5 opens thud
+5 cabin slide 0 -5
+5 pipe whoosh 0 -5
+6 three crash
+7 ride ding
+8 roar hit2
+8 pipe slide 0 -5
+9 utah click
+9 half pop
+9 longer whoosh 0 -5
+10 can't thud
+10 checked ding
+10 people slide 0 -5
+11 lid slam
+11 splash slide 0 -5
+12 you ding
+12 hurry tick
