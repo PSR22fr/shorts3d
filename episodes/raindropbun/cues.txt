@@ -1,0 +1,25 @@
+comp Raindropbun
+music 110 bouncy
+0 wrong hit2
+1 pointy error
+1 somebody slide 0 -5
+2 water whoosh 0 -5
+2 pulls slide 0 -5
+3 other hit2
+3 bumps slide 0 -5
+3 swallows whoosh 0 -5
+4 fat pop
+4 fall slide 0 -5
+5 bottom thud
+6 flat pop
+6 top whoosh 0 -5
+7 burger crash
+7 congratulations ding
+8 punches hit2
+10 bursts crash
+10 one slide 0 -5
+10 little whoosh 0 -5
+11 falls slide 0 -5
+11 long whoosh 0 -5
+12 draw:1 slide 0 -5
+13 nobody whoosh 0 -5
