@@ -1,0 +1,20 @@
+// Why you can't fold paper more than seven times
+import data from "./words-paperfold.json";
+import { make, LAB } from "./kit";
+const T: [number, number, number, string, number, number, number] = [3.4, 0.7, 0.9, "#a8662c", 0, 0.35, 0.1];
+export default make(data, { disc: "#dfe8ff" }, { home: ["bedwall"], lab: LAB, school: ["classwall"], hall: ["wires"], night: ["nightyard"] }, [
+  [["", c => c.room("home").close().who("YOU", -0.55, "smug", { arm: "reach" }).big("sheetp7", { t: "0,smile", x: 0.42, y: 1.5, s: 1.1 })], ["fold", c => c.room("home").ins().big("sheetp7", { t: `${Math.min(7, Math.floor(c.k / 5))},${c.k > 25 ? "evil" : "smile"}`, y: 1.2, s: 1.0, from: "no", m: c.k > 35 ? "shake" : "still" }).pop("eight", "tag", "t", "8 TIMES?", 1)]],
+  [["", c => c.room("home").ins().big("sheetp7", { t: `${Math.min(3, Math.floor(c.k / 10))},smile`, y: 1.35, s: 1.12, from: "no", m: "still" })], ["strong", c => c.room("home").close().who("YOU", -0.45, "slygrin", { arm: "up" }).big("sheetp7", { t: "3,meh", x: 0.45, y: 1.4, s: 1.0 })]],
+  [["", c => c.room("home").close().who("YOU", -0.55, "shock", { m: "shake", arm: "up" }).big("sheetp7", { t: "5,evil", x: 0.35, y: 1.45, s: 1.25, m: "shake" }).hit("fight", 0.8)]],
+  [["", c => c.room("lab").ins().big("sheetp7", { t: "0,smile", y: 1.35, s: 1.1 })], ["two", c => c.room("lab").ins().big("layp7", { t: c.after("sixteen") ? "16" : c.after("eight") ? "8" : c.after("four") ? "4" : "2", y: 1.35, s: 1.0, from: "no", m: "still" }).hit("four", 0.2).hit("eight", 0.3).hit("sixteen", 0.5)]],
+  [["", c => c.room("lab").ins().big("sheetp7", { t: "7,evil", y: 1.2, s: 1.0, m: "still" }).pop("hundred", "tag", "t", "128 LAYERS", 1.1)], ["book", c => c.room("lab").close().who("YOU", -0.5, "overwhelmed", { m: "shake", arm: "reach", z: 0.8 }).big("oldbook", { x: 0.3, y: 1.25, s: 1.05, z: 1.8, m: "shake" })]],
+  [["", c => c.room("home").ins().big("sheetp7", { t: `${Math.min(6, Math.floor(c.k / 6))},shock`, y: 1.35, s: 1.12, from: "no", m: "still" })], ["little", c => c.room("home").close().who("YOU", -0.4, "furious", { arm: "reach", m: "shake" }).big("sheetp7", { t: "7,evil", x: 0.4, y: 1.35, s: 0.6 })]],
+  [["", c => c.room("lab").ins().big("thiefp7", { y: 1.35, s: 1.0, from: "l" })], ["outside", c => c.room("lab").ins().big("bendp7", { t: String(Math.min(10, c.k / 5)), y: 1.35, s: 1.0, m: "still" })]],
+  [["", c => c.room("school").close().crowd(["TEACH", "B", "SCI"], ["bored", "unimpressed", "fake_smile"], undefined, "fold", 0.8).big("nopep7", { y: 2.2, s: 1.1, z: 1.7, from: "t", m: "still" }).hit("impossible", 0.6)]],
+  [["", c => c.room("school").close().who("P5", 0, "thinking", { arm: "chest" }).pop("math", "bulb", "r")], ["stronger", c => c.room("school").close().who("P5", -0.45, "determined", { arm: "up" }).big("weight", { x: 0.45, y: 1.4, s: 0.9 }).pop("stronger", "cross", "r")], ["longer", c => c.room("school").close().who("P5", -0.55, "aha", { arm: "point" }).big("rollp7", { x: 0.45, y: 1.5, s: 1.05 })]],
+  [["", c => c.room("hall").close().who("P5", 0.55, "delighted", { m: "walk", arm: "reach" }).big("rollp7", { t: "long", x: -0.3, y: 1.35, s: 1.25, m: "still" })]],
+  [["", c => c.room("hall").ins().big("crawlp7", { t: String(Math.floor(c.k / 5)), x: -0.15, y: 1.3, s: 1.0, from: "no", to: [0, 1.3], m: "still" }).pop("hours", "clock", "l")], ["twelve", c => c.room("hall").close().who("P5", -0.55, "joy", { m: "jump", arm: "up" }).big("twelvep7", { x: 0.4, y: 1.5, s: 1.1 })]],
+  [["", c => c.room("night").ins().big("towerp7", { t: "low", y: 1.32, s: 1.0, m: "still" })], ["fold", c => c.room("night").ins().big("towerp7", { t: "moon", y: 1.32, s: 1.0, from: "b", m: "still" }).hit("moon", 0.5)]],
+  [["", c => c.room("home").close().who("YOU", -0.45, "gloom", { arm: "hug" }).big("sheetp7", { t: "7,smile", x: 0.42, y: 1.3, s: 0.85 })]],
+  [["", c => c.room("night").close().who("YOU", -0.4, "awe", { arm: "point" }).big("moon5", { x: 0.45, y: 2.15, s: 0.85 }).big("sheetp7", { t: "7,smile", x: 0.4, y: 1.0, s: 0.6, z: 1.8 })], ["moon", c => c.room("night").ins().big("towerp7", { t: "low", y: 1.32, s: 1.0, from: "no", m: "still" })]],
+]);
