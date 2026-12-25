@@ -1,0 +1,23 @@
+comp Fingerprint
+music 106 bouncy
+0 nobody slide 0 -5
+1 lines whoosh 0 -5
+2 didn't slam
+3 third click
+3 flat slide 0 -5
+4 wrong error
+5 row whoosh 0 -5
+6 they slide 0 -5
+6 too:1 whoosh 0 -5
+6 grooves slide 0 -5
+7 dusty error
+7 dripping error
+7 grips ding
+8 buzz crash
+8 feel whoosh 0 -5
+9 identical slide 0 -5
+10 koalas slam
+10 who scratch
+11 hard whoosh 0 -5
+12 blamed slide 0 -5
+13 look whoosh 0 -5
