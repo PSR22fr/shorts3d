@@ -1,0 +1,24 @@
+comp Moonside
+music 106 bouncy
+quiet 2
+0 whole pop
+1 tonight pop
+1 face pop
+2 wrong slam
+2 right scratch
+3 walk slide 0 -5
+4 around whoosh
+4 face pop
+4 but whoosh 0 -5
+5 about slide 0 -5
+6 luck pop
+6 used whoosh 0 -5
+7 stretched crash
+7 egg pop
+8 pulled hit2
+9 stuck crash
+10 photos thud
+10 when slide 0 -5
+11 missing whoosh 0 -5
+12 anything error
+13 staring slide 0 -5
