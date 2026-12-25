@@ -5,7 +5,8 @@ old={v["comp"]:v for v in json.load(open(C,encoding="utf8"))["videos"]} if os.pa
 S=["5:45 AM","7:45 AM","5:45 PM","7:45 PM"]; T=["4:45 AM","6:45 AM","4:45 PM","6:45 PM"]; slots=[]; d=dt.date(2027,1,4)
 while len(slots)<400: slots+=[(d.isoformat(),k) for k in range(4) if not(k==0 and d<=dt.date(2027,1,10))]; d+=dt.timedelta(1)
 used={(v["date"],S.index(v["time"])) for v in old.values()}; free=[s for s in slots if s not in used]
-new=[v for v in V if v["rendered"] and v["comp"] not in old]; G={}
+X=[l.strip().capitalize() for l in open("batch100/wave6.txt",encoding="utf8")] if os.path.exists("batch100/wave6.txt") else []   # wave 6 is not approved for upload yet
+new=[v for v in V if v["rendered"] and v["comp"] not in old and v["comp"] not in X]; G={}
 for v in new: G.setdefault(v["day"],[]).append(v)
 o=[]
 for g,l in G.items():   # spread every topic group evenly over the calendar; stride so one team's five are apart
