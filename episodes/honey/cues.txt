@@ -16,8 +16,8 @@ quiet 2
 6 hate error
 6 orange whoosh 0 -5
 7 peroxide thud
-7 stomach pop
 7 enzyme slide 0 -5
+7 hydrogen whoosh 0 -5
 8 cuts pop
 10 lid error
 10 spoil slam
