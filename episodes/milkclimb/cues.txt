@@ -1,0 +1,30 @@
+comp Milkclimb
+music 110 bouncy
+0 out hit2
+1 never error
+1 good ding
+1 pot slide 0 -5
+2 pops hit
+2 swims slide 0 -5
+3 protein slide 0 -5
+4 hot pop
+4 make whoosh 0 -5
+4 skin slide 0 -5
+5 happy hit2
+5 locked insert
+6 pop error
+7 nobody whoosh 0 -5
+7 whole slide 0 -5
+8 over hit2
+8 stove slam
+8 onto whoosh 0 -5
+9 pops hit
+9 bit whoosh 0 -5
+10 now slide 0 -5
+11 heat ding
+11 bigger slide 0 -5
+12 burst hit
+12 grow slide 0 -5
+13 milk:1 slam
+13 wait slam
+13 look whoosh 0 -5
