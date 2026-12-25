@@ -1,0 +1,29 @@
+comp Qwerty
+music 114 bouncy
+quiet 3
+0 sneezed slam
+0 alphabet slide 0 -5
+1 typewriters thud
+1 piano slide 0 -5
+1 order whoosh 0 -5
+2 d slide 0 -5
+2 alphabet whoosh 0 -5
+3 who scratch
+3 story pop
+4 crash hit2
+4 press slide 0 -5
+5 pulled slide 0 -5
+6 nice pop
+6 but error
+6 e whoosh 0 -5
+7 blame scratch
+7 telegraph whoosh 0 -5
+8 top slide 0 -5
+8 certain whoosh 0 -5
+9 who's scratch
+9 fight slide 0 -5
+10 messy ding
+10 but whoosh 0 -5
+11 arms error
+11 zero slide 0 -5
+12 sneeze crash
