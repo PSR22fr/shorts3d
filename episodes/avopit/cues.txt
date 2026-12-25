@@ -1,0 +1,27 @@
+comp Avopit
+music 114 club
+0 open slam
+0 swallow scratch
+0 who whoosh 0 -5
+1 carry slide 0 -5
+2 free whoosh 0 -5
+3 don't error
+3 actually slide 0 -5
+4 giant crash
+4 thousand click
+5 avocado whoosh 0 -5
+6 guess scratch
+6 it error
+7 teeth whoosh 0 -5
+8 avocado slide 0 -5
+8 nobody whoosh 0 -5
+9 hungry scratch
+9 love slide 0 -5
+9 us whoosh 0 -5
+10 swallow error
+10 plant slide 0 -5
+10 everywhere whoosh 0 -5
+11 won't hit
+11 but whoosh 0 -5
+12 annoy slide 0 -5
+13 waiting whoosh 0 -5
