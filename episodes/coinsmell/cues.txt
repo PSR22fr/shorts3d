@@ -1,0 +1,24 @@
+comp Coinsmell
+music 102 bouncy
+0 metal hit
+0 smell whoosh 0 -5
+1 wrong slam
+1 coins slide 0 -5
+2 illusion whoosh 0 -5
+3 you thud
+4 oil pop
+5 free crash
+5 tiny slide 0 -5
+6 smash thud
+7 nose whoosh 0 -5
+7 mushrooms slide 0 -5
+8 coins hit
+8 amazing ding
+8 few slide 0 -5
+9 good scratch
+9 blood slide 0 -5
+9 same whoosh 0 -5
+10 hurt slide 0 -5
+12 sniff whoosh 0 -5
+13 somebody slide 0 -5
+13 enjoy whoosh 0 -5
