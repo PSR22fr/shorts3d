@@ -69,3 +69,9 @@ All 40 drafts exist and pass check.mjs. What's left is step 5 for your five: pre
 - Avoid a caption-height subject: keep things above y 0.75.
 - Budget: be economical. Read kit.ts and two example episodes, not everything. Two preview rounds per Short, a third only when something is broken.
 - A film agent shares this PC, so previews may wait longer. If a lock says busy, just run it again.
+
+## Wave 4 lessons (from reviewing wave 3)
+- Stay inside the limits: at most 160 words and 32 cuts. Every wave 3 script ran over.
+- The last preview comes AFTER your last edit. Use `N=40 bash team/preview.sh <ep>` for that one so the hook, the reveal and the last shot are all seen.
+- Never compare or claim more than the source says ("you could walk faster" was really a jog). If a claim rests on one weak source, soften it or drop it.
+- Previews can go to the background when they run long: wait for the result, don't start a second one.
