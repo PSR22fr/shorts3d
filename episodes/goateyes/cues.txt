@@ -1,0 +1,30 @@
+comp Goateyes
+music 98 sneaky
+0 wrong crash
+0 eye slide 0 -5
+1 coins hit2
+1 round error
+1 flat whoosh 0 -5
+2 scared whoosh 0 -5
+3 eaten thud
+3 great whoosh 0 -5
+4 wide:1 slam
+4 front whoosh 0 -5
+4 behind slide 0 -5
+5 down thud
+5 wait slam
+5 useless error
+6 hours tick
+6 stared slide 0 -5
+7 saw pop
+7 flat ding
+7 head whoosh 0 -5
+8 fifty click
+8 yours error
+8 ten whoosh 0 -5
+9 tall slide 0 -5
+9 help whoosh 0 -5
+10 trick pop
+10 food pop
+10 hungry pop
+12 just slide 0 -5
