@@ -1,0 +1,28 @@
+comp Tapehook
+music 114 club
+0 math slam
+0 broken scratch
+0 actually whoosh 0 -5
+1 rivets slide 0 -5
+2 exactly whoosh 0 -5
+3 slides slam
+3 pull whoosh 0 -5
+4 zero hit
+4 wood ding
+5 way slam
+5 counts click
+6 right crash
+6 number whoosh 0 -5
+7 short hit2
+7 hook slam
+7 room whoosh 0 -5
+8 broke hit
+8 congratulations ding
+8 wobble whoosh 0 -5
+9 grabs slam
+9 don't slide 0 -5
+10 otherwise hit
+10 noodle slide 0 -5
+11 cheap error
+11 wobbles whoosh 0 -5
+11 right slide 0 -5
