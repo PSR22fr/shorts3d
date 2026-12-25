@@ -1,9 +1,10 @@
-"""python batch100/package.py -> ../studio-uploader/plans/batch100-after-dark/draft.json : titles + descriptions for all 100. No dates: nothing is scheduled until the user says so."""
+"""python batch100/package.py -> ../studio-uploader/plans/batch100-after-dark/draft.json : titles + descriptions for the 100 and the 40 extras. No dates: nothing is scheduled until the user says so."""
 import sys,re,json,os
 sys.path.insert(0,"batch100"); import day1,day2,day3,day4,day5
 Q=dict(l.strip().split("=",1) for l in open("batch100/queue.txt",encoding="utf8") if "=" in l); out=[]
-for n,d in enumerate((day1,day2,day3,day4,day5),1):
-    for e in d.S:
+X="astrofloat bananaclone beedance broccolicousin candybugs cashewshell chickenhead deadbug flytrap mountaincold nosehide rainbowmine rubberhand shrimpsnap spacecry antfall blindspot blueeyes caterpillar clockfreeze cloudheavy cutgrass decaf eyebrows figwasp forgetname giraffefaint gluebottle grapespark humnose noisecancel nosmile sausagephone sodaburn stinkcheese tallmorning wasabi wheelback wombatpoop wrongpipe".split()   # the 40 extras, "day" 6
+for n,d in enumerate([list(d.S) for d in (day1,day2,day3,day4,day5)]+[X],1):
+    for e in d:
         c=e.capitalize(); t=open(f"src/ep-{e}.ts",encoding="utf8").readline()[3:].strip()
         t=Q.get(c) or " ".join(w[:1].upper()+w[1:] for w in t.split()).replace("?","").replace(":","")
         s=re.split(r"(?<=[.?!])\s+",open(f"episodes/{e}/script.txt",encoding="utf8").read().strip().replace("\n"," ")); h=""

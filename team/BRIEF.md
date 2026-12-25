@@ -61,3 +61,11 @@ For each Short: name, title, the script's first and last line, final check resul
 
 ## After the pause (Dec 24, 12:00)
 All 40 drafts exist and pass check.mjs. What's left is step 5 for your five: preview, look, fix. Be economical: no new research, no rewriting what works, don't re-read big files you already know. Two preview rounds per Short, a third only if something is really broken. Only 4 agents run at once now, so previews come faster. Save art files only when they compile.
+
+## Wave 3 (Dec 25). Everything above applies (sections 1-5), with these additions
+- Used topics: all of `ls episodes` AND every title in `batch100/queue.txt`. Read both before picking; nothing that is the same question in other words.
+- Art files for this wave: artI, artJ, artK, artL. They already exist and are imported; keep their header.
+- Labels must never touch the drawing under or over them (the bee Short had to be rendered again for this). Check every custom prop with text at full size.
+- Avoid a caption-height subject: keep things above y 0.75.
+- Budget: be economical. Read kit.ts and two example episodes, not everything. Two preview rounds per Short, a third only when something is broken.
+- A film agent shares this PC, so previews may wait longer. If a lock says busy, just run it again.
