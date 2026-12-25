@@ -1,0 +1,29 @@
+comp Crowgrudge
+music 102 sneaky
+0 whole hit
+0 for whoosh 0 -5
+1 caveman slam
+1 tested ding
+2 caught hit
+2 let slide 0 -5
+3 caveman slam
+3 sky crash
+4 head hit2
+4 screamed boing
+4 dived slide 0 -5
+5 guilty crash
+5 mask scratch
+6 check pop
+6 some slide 0 -5
+7 never slam
+7 creepy slam
+7 most slide 0 -5
+8 learned thud
+8 even slide 0 -5
+9 still crash
+9 born scratch
+9 crows slide 0 -5
+10 feeds ding
+10 crows slide 0 -5
+11 maybe whoosh 0 -5
+13 your crash
