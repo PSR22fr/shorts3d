@@ -1,0 +1,29 @@
+comp Panwater
+music 102 bouncy
+quiet 2
+0 doesn't slide 0 -5
+0 dances whoosh 0 -5
+1 something slam
+2 no scratch
+2 second tick
+2 cooler whoosh 0 -5
+3 drop whoosh 0 -5
+3 two slide 0 -5
+4 lands hit2
+4 turns whoosh 0 -5
+5 touching error
+5 water slide 0 -5
+6 hockey thud
+6 puck slide 0 -5
+7 why scratch
+7 two scratch
+7 nobody slide 0 -5
+8 wheel pop
+8 small whoosh 0 -5
+8 rolls slide 0 -5
+9 hot pop
+9 dance whoosh 0 -5
+10 oil slam
+10 everybody whoosh 0 -5
+11 floor slide 0 -5
+11 shoes whoosh 0 -5
