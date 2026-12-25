@@ -1,0 +1,25 @@
+comp Newbed
+music 114 sneaky
+0 garbage slam
+0 perfect pop
+1 guard thud
+1 pillow error
+2 watched pop
+2 strange pop
+3 deep:1 crash
+3 left slide 0 -5
+4 noises slam
+5 one slide 0 -5
+6 talks slam
+6 up crash
+6 right whoosh 0 -5
+7 bear hit2
+7 sense scratch
+8 hotel whoosh 0 -5
+8 breakfast slide 0 -5
+9 half:1 whoosh 0 -5
+9 you've slide 0 -5
+10 guard whoosh 0 -5
+11 might scratch
+11 scientists slide 0 -5
+12 brought whoosh 0 -5
