@@ -12,8 +12,8 @@ def waiting():
     for l in open("batch100/redone.txt", encoding="utf8"):
         c, t = l.split()
         if c in Q and os.path.exists(f"out/final/{Q[c]}.mp4") and os.path.getmtime(f"out/final/{Q[c]}.mp4") < int(t): W.add(c)
-    p = run("ps", "-ef"); W |= {"(rendering)"} if "tools/queue.sh" in p else set(); W |= {"(new voices)"} if "revoice.sh" in p or "chain.sh" in p else set()
-    return W
+    X = {l.split("=")[0].strip() for l in open("batch100/wave6.txt", encoding="utf8")} if os.path.exists("batch100/wave6.txt") else set()   # extras never hold up the plan
+    return W - X
 once, last = "--once" in sys.argv, None
 while not once:
     w = waiting()
