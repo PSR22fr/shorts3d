@@ -1,6 +1,7 @@
 #!/bin/bash
 # revoice.sh ep... : re-record finished Shorts whose script.txt changed. Dispatch voice.yml first (after deleting the old asset). Waits its turn, then words -> check -> cues -> mix -> push -> render again.
 cd /c/Users/rauna/Code/shorts3d; export PYTHONIOENCODING=utf8; L=out/revoice.log
+for i in $(seq 240); do n=0; A=" $(gh release view voices-man-e --json assets --jq '.assets[].name' 2>/dev/null | tr '\r\n' '  ') "; for e in $*; do case "$A" in *" $e.wav "*) ;; *) n=1;; esac; done; [ $n = 0 ] && break; sleep 45; done   # wait for every voice before taking the lock, so ready work is never blocked
 until mkdir out/chain.lock 2>/dev/null; do sleep 20; done; trap 'rmdir out/chain.lock' EXIT
 while ps -ef | grep "batch100/auto3.sh" | grep -qv grep; do sleep 20; done
 todo="$*"; for round in $(seq 80); do rest=""
