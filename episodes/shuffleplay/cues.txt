@@ -1,0 +1,22 @@
+comp Shuffleplay
+music 106 club
+0 same whoosh 0 -5
+0 row slide 0 -5
+1 broken slam
+1 people whoosh 0 -5
+2 wasn't ding
+2 random slide 0 -5
+3 rows error
+3 never whoosh 0 -5
+4 clumps slam
+6 flip slide 0 -5
+6 others whoosh 0 -5
+7 fakes error
+8 six hit2
+8 fakers slide 0 -5
+8 scared whoosh 0 -5
+9 changed slide 0 -5
+10 less hit2
+10 feel slide 0 -5
+11 apart crash
+13 honest ding
