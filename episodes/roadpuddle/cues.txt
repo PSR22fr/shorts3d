@@ -1,0 +1,26 @@
+comp Roadpuddle
+music 98 bouncy
+0 rained pop
+0 weeks error
+0 road scratch
+1 gone whoosh 0 -5
+1 further slide 0 -5
+2 water pop
+2 piece whoosh 0 -5
+3 down pop
+3 up pop
+4 and slide 0 -5
+5 bottom whoosh 0 -5
+6 curves hit
+6 eye pop
+6 right whoosh 0 -5
+7 floor hit2
+7 straight whoosh 0 -5
+7 puts slide 0 -5
+8 blue pop
+8 puddle pop
+8 must whoosh 0 -5
+9 photo thud
+9 head pop
+10 trick slide 0 -5
+13 sky crash
